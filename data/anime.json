@@ -1,7 +1,7 @@
 {
  "season": "2026-autumn",
  "name": "2026년 가을 애니",
- "src": "AniList 방영 정보 (11/28 기준)",
+ "src": "AniList 방영 정보 (11/29 기준)",
  "list": [
   {
    "t": "ONE PIECE",
@@ -13,7 +13,7 @@
    "pv": "",
    "site": "https://one-piece.com/",
    "x": "Eiichiro_Staff",
-   "w": 773553
+   "w": 773789
   },
   {
    "t": "薬屋のひとりごと 第3期",
@@ -49,7 +49,7 @@
    "pv": "",
    "site": "https://www.ytv.co.jp/conan/",
    "x": "conan_anime1000",
-   "w": 81903
+   "w": 81927
   },
   {
    "t": "追放された転生重騎士はゲーム知識で無双する",
@@ -459,7 +459,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/shinchan/",
    "x": "crayon_official",
-   "w": 20508
+   "w": 20522
   },
   {
    "t": "朱色の仮面",
@@ -692,28 +692,28 @@
    "w": 8167
   },
   {
-   "t": "超巡！超条先輩",
-   "d": 2,
-   "tm": "23:00",
-   "st": "カンテレ・フジテレビ系全国ネット",
-   "s": "2026-10-06",
-   "r": 76,
-   "pv": "https://www.youtube.com/watch?v=rYpXoCdTNQI",
-   "site": "https://chojun-anime.com/",
-   "x": "Chojun_Anime",
-   "w": 8160
-  },
-  {
    "t": "ドラえもん (2005)",
    "d": 6,
    "tm": "17:00",
    "st": "",
    "s": "2005-04-15",
-   "r": 77,
+   "r": 76,
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/doraemon/",
    "x": "doraemonChannel",
-   "w": 8159
+   "w": 8164
+  },
+  {
+   "t": "超巡！超条先輩",
+   "d": 2,
+   "tm": "23:00",
+   "st": "カンテレ・フジテレビ系全国ネット",
+   "s": "2026-10-06",
+   "r": 77,
+   "pv": "https://www.youtube.com/watch?v=rYpXoCdTNQI",
+   "site": "https://chojun-anime.com/",
+   "x": "Chojun_Anime",
+   "w": 8160
   },
   {
    "t": "魔法少女育成計画 restart",
@@ -942,7 +942,7 @@
    "pv": "",
    "site": "http://www.sazaesan.jp/",
    "x": "sazaesan68",
-   "w": 2584
+   "w": 2583
   },
   {
    "t": "忍たま乱太郎",
@@ -954,7 +954,7 @@
    "pv": "",
    "site": "",
    "x": "",
-   "w": 2266
+   "w": 2265
   },
   {
    "t": "Battle Spirits [Re] 絶界の空",
