@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-11-29T07:08:06.667029+09:00",
+ "updated": "2026-11-29T20:50:13.919010+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1161,13 +1161,18 @@
      "no": 7218789,
      "title": "번역) 호리데이 야스미 트위터 모음 246",
      "date": "2026-11-23T21:34"
+    },
+    {
+     "no": 7306327,
+     "title": "번역) 호리데이 야스미 트위터 모음 247",
+     "date": "2026-11-29T18:57"
     }
    ],
    "rec": 251,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767d8454b5ac3b4bbd654ac8b23e2d3f3f6475595d2008b8fb3e5bd3423be13ec52e93b2064ae9b0f5648c837797bdd6909200b6f5de",
-   "seenTo": 7298592,
-   "coverNo": "comic_new6/7218789",
-   "updatedAt": "2026-11-23T21:34"
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c66be24012af8ff320a599297584f462dceac7f7dfbab8627b8624acbb034fa0ac62c5b05fdbc019",
+   "seenTo": 7307362,
+   "coverNo": "comic_new6/7306327",
+   "updatedAt": "2026-11-29T18:57"
   },
   {
    "id": "나니와금융도|",
@@ -1989,16 +1994,26 @@
      "no": 7296465,
      "title": "번역) 나니와 금융도 161~162화",
      "date": "2026-11-29T01:45"
+    },
+    {
+     "no": 7303347,
+     "title": "번역) 나니와 금융도 163화",
+     "date": "2026-11-29T14:44"
+    },
+    {
+     "no": 7304791,
+     "title": "번역) 나니와 금융도 164화",
+     "date": "2026-11-29T16:54"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c36be54017a900d41865592a0cd237136b399dbaeb521f70d709",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c06ee34b17acd29c5c99741679c6543c4b858c1b3351abb6411b",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7298592,
-   "coverNo": "comic_new6/7296465",
-   "updatedAt": "2026-11-29T01:45"
+   "seenTo": 7307362,
+   "coverNo": "comic_new6/7304791",
+   "updatedAt": "2026-11-29T16:54"
   },
   {
    "id": "닌자슬레이어|",
@@ -5647,7 +5662,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-11-29T07:09",
+   "updatedAt": "2026-11-29T20:51",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7367,7 +7382,10 @@
   7279942,
   7281263,
   7285840,
-  7296465
+  7296465,
+  7303347,
+  7304791,
+  7306327
  ],
  "bad": [
   "comic_new6/6742384",
