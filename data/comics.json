@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-11-29T20:50:13.919010+09:00",
+ "updated": "2026-11-30T07:13:21.856910+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1170,7 +1170,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c66be24012af8ff320a599297584f462dceac7f7dfbab8627b8624acbb034fa0ac62c5b05fdbc019",
-   "seenTo": 7307362,
+   "seenTo": 7313702,
    "coverNo": "comic_new6/7306327",
    "updatedAt": "2026-11-29T18:57"
   },
@@ -2004,16 +2004,26 @@
      "no": 7304791,
      "title": "번역) 나니와 금융도 164화",
      "date": "2026-11-29T16:54"
+    },
+    {
+     "no": 7308396,
+     "title": "번역) 나니와 금융도 165화(10만 엔만 지르면~)",
+     "date": "2026-11-29T21:24"
+    },
+    {
+     "no": 7311393,
+     "title": "번역) 나니와 금융도 166화(쿠와타 출격)",
+     "date": "2026-11-30T00:56"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c06ee34b17acd29c5c99741679c6543c4b858c1b3351abb6411b",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e777e8454f705ee724f626cc257965188a382ebb75ccd4ab8a87ecd016c47a0a23df463f325bba495",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7307362,
-   "coverNo": "comic_new6/7304791",
-   "updatedAt": "2026-11-29T16:54"
+   "seenTo": 7313702,
+   "coverNo": "comic_new6/7311393",
+   "updatedAt": "2026-11-30T00:56"
   },
   {
    "id": "닌자슬레이어|",
@@ -5662,7 +5672,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-11-29T20:51",
+   "updatedAt": "2026-11-30T07:14",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7385,7 +7395,9 @@
   7296465,
   7303347,
   7304791,
-  7306327
+  7306327,
+  7308396,
+  7311393
  ],
  "bad": [
   "comic_new6/6742384",
