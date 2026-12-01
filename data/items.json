@@ -1,5 +1,1539 @@
 [
  {
+  "title": "「にじさんじ」VTuberユニット・VOLTACTIONが撮り下ろしショットで2度目表紙に♪「anan」12月9日発売",
+  "category": "goods",
+  "source": "アニメ!アニメ!",
+  "platform": "site",
+  "works": [
+   "にじさんじ"
+  ],
+  "eventDate": "2026-12-09T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-09T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://animeanime.jp/article/2026/12/01/105243.html",
+  "summary": "バーチャルライバーグループ「にじさんじ」所属のユニット・VOLTACTION が撮り下ろしビジュアルでスペシャルエディションの表紙を飾る、マガジンハウスが発行する女性グラビア週刊誌「anan」2523号が2026年12月9日に発売される。特集中面には4人へのソロQ&Aや座談会も掲",
+  "image": "https://animeanime.jp/imgs/rss/962200.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "セブンイレブンで「ちいかわ」コラボフェア　草むしり検定合格祝いのラーメン、ブロッコリーの森サラダなど発売",
+  "category": "goods",
+  "source": "アニメハック",
+  "platform": "rss",
+  "works": [
+   "ちいかわ"
+  ],
+  "eventDate": "2026-12-03T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/news/127959/",
+  "summary": "セブンイレブンと人気キャラクター「ちいかわ」のコラボレーションフェアが、全国のセブンイレブン店舗にて12月3日より順次開催される。 同フェアは、作中に登場する食べ物をイメージした商品、作品の世界...",
+  "image": "https://media.eiga.com/images/movie/gallery.gif",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・1回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-12T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174395/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・2回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-13T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174992/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・3回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-13T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174993/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・4回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-14T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174994/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "春咲暖「HAPPY NON DAY 2027 ～with Valentine～」",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-14T16:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "神田スクエアホール",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175012/",
+  "summary": "声優イベント",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.693471,
+   139.771217
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・5回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-14T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174995/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・6回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-16T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174996/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・7回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-16T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174997/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・8回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-17T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174998/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・9回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-18T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174999/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・10回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-19T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175000/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・11回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-20T12:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175001/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・12回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-20T17:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175002/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・13回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-21T12:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175003/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【東京・14回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-21T17:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "天王洲 銀河劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175004/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   35.623426,
+   139.751219
+  ],
+  "address": "東京都",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "銀河劇場先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【京都・1回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-27T13:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "京都劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/174396/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   34.985925,
+   135.760164
+  ],
+  "address": "京都府",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "オフィシャル先行（抽選）",
+    "s": "2026-12-10T12:00"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【京都・2回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-27T18:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "京都劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175005/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   34.985925,
+   135.760164
+  ],
+  "address": "京都府",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "オフィシャル先行（抽選）",
+    "s": "2026-12-10T12:00"
+   }
+  ]
+ },
+ {
+  "title": "舞台『ジョーカー・ゲームⅣ』【京都・3回目】",
+  "category": "event",
+  "source": "アニメハック イベント",
+  "platform": "ldjson",
+  "works": [],
+  "eventDate": "2027-02-28T12:00",
+  "endDate": "",
+  "ticketOpen": "2026-10-01T12:00",
+  "deadline": "2026-10-25T23:59",
+  "venue": "京都劇場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://anime.eiga.com/event/175006/",
+  "summary": "舞台・2.5D",
+  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
+  "geo": [
+   34.985925,
+   135.760164
+  ],
+  "address": "京都府",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "封入先行（抽選）",
+    "s": "2026-10-01T12:00",
+    "e": "2026-10-25T23:59"
+   },
+   {
+    "n": "公式X先行（抽選）",
+    "s": "2026-10-22T12:00",
+    "e": "2026-11-05T23:59"
+   },
+   {
+    "n": "ベラスメンバーズ先行（抽選）",
+    "s": "2026-11-06T12:00",
+    "e": "2026-11-16T23:59"
+   },
+   {
+    "n": "フレンズ先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "LEncore先行（抽選）",
+    "s": "2026-11-17T12:00",
+    "e": "2026-11-27T23:59"
+   },
+   {
+    "n": "オフィシャル先行（抽選）",
+    "s": "2026-12-10T12:00"
+   }
+  ]
+ },
+ {
+  "title": "『劇場版 薬屋のひとりごと』コラボカフェが12/11開催。猫猫の薬膳スープや“月の君の豆花”などや限定グッズが登場",
+  "category": "collab",
+  "source": "電撃オンライン",
+  "platform": "rss",
+  "works": [
+   "薬屋のひとりごと"
+  ],
+  "eventDate": "2026-12-11T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://dengekionline.com/article/202612/95688",
+  "summary": "",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://cimg.kgl-systems.io/camion/files/95688/ogp_suaX.jpg?x=1280"
+ },
+ {
+  "title": "「アーケードアーカイブス」冬のセール開催中。「サムライスピリッツ零SPECIAL」や「ソニックウィングス」など20作品が最大50％オフ",
+  "category": "other",
+  "source": "4Gamer",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2026-12-21T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://www.4gamer.net/games/801/G080129/20261201017/",
+  "summary": "ハムスターは，「アーケードアーカイブス冬のセール2026」を開催中だ。このセールでは，「餓狼伝説〜宿命の闘い〜」「サムライスピリッツ零SPECIAL」「ソニックウィングス」「スーパーバレーボール」など，計20作品を30〜50％オフで購入できる。期間は2026年12月21日まで。",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://www.4gamer.net/games/801/G080129/20261201017/SS/001.jpg"
+ },
+ {
+  "title": "キノコ大陸に巨人が襲来。「キノコ伝説：勇者と魔法のランプ」×TVアニメ「進撃の巨人」初のコラボが開幕。エレンやリヴァイの限定スキンが登場【PR】",
+  "category": "collab",
+  "source": "4Gamer",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2026-12-31T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://www.4gamer.net/games/777/G077792/20261127027/",
+  "summary": "JoyNetGamesは本日，放置系RPG「キノコ伝説：勇者と魔法のランプ」とTVアニメ「進撃の巨人」の初となるコラボを開始した。エレン，リヴァイ，ミカサの限定スキンのほか，作中のキャラクターや装備をモチーフにしたアイテムが多数登場する。開催期間は2026年12月31日までだ。",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://www.4gamer.net/games/777/G077792/20261127027/SS/001.jpg"
+ },
+ {
+  "title": "『ポケカ』30周年記念商品が抽選販売！激レアな拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象",
+  "category": "other",
+  "source": "インサイド",
+  "platform": "site",
+  "works": [
+   "ポケットモンスター"
+  ],
+  "eventDate": "",
+  "endDate": "",
+  "ticketOpen": "2026-12-01T14:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://www.inside-games.jp/article/2026/12/01/191851.html",
+  "summary": "『ポケモンカードゲーム』30周年記念の拡張パック「30th CELEBRATION」、「エーフィ・ブラッキーセット」、「FUTURISTIC BOX」が12月1日14時より抽選販売！",
+  "image": "https://www.inside-games.jp/imgs/rss/1739636.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "抽選販売",
+    "s": "2026-12-01T14:00"
+   },
+   {
+    "n": "抽選",
+    "s": "2026-12-16T15:00"
+   }
+  ]
+ },
+ {
+  "title": "「モンハンワイルズ」80%オフクーポンをゲット！ PS5/PS Portal購入キャンペーンが期間限定で開催年末年始にPS5購入検討者は必見！",
+  "category": "campaign",
+  "source": "GAME Watch",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-12-03T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://game.watch.impress.co.jp/docs/news/2160716.html",
+  "summary": "ソニー・インタラクティブエンタテインメントは、全国のPlayStation取扱店にてプレイステーション 5本体またはPlayStation Portal購入者にダウンロード版「モンスターハンターワイルズ」の80%オフクーポンを配布するキャンペーンを12月3日より2027年1月10",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/716/1.jpg"
+ },
+ {
+  "title": "「キングダム ハーツ コレクション」が初セール40％オフ！ Switch2/Switchで「スクエニ DECEMBER SALE」開催12月21日まで",
+  "category": "other",
+  "source": "GAME Watch",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-12-21T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2026-12-21T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://game.watch.impress.co.jp/docs/news/2160695.html",
+  "summary": "スクウェア・エニックスは、Nintendo Storeにてセール「スクエニ DECEMBER SALE」を12月21日まで開催している。",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/695/1.jpg"
+ },
+ {
+  "title": "毎年恒例「スタジオジブリ ウィンター・キャンペーン」が今年も開催！ ジブリ関連作品の購入でオリジナル卓上カレンダーがもらえる",
+  "category": "campaign",
+  "source": "GAME Watch",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-12-02T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://game.watch.impress.co.jp/docs/news/2160615.html",
+  "summary": "ウォルト・ディズニー・ジャパンは、スタジオジブリ関連のブルーレイやDVD、4K UHDを対象とした「スタジオジブリ ウィンター・キャンペーン」を12月2日より実施する。",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/615/0.jpg"
+ },
+ {
+  "title": "「ブルーピリオド 公式アートワーク」12月22日発売!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-22T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-22T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/blueperiod-artwork-release/",
+  "summary": "月刊アフタヌーン連載の人気漫画「ブルーピリオド」初の公式画集「ブルーピリオド 公式アートワーク」が2026年12月22日(火)に発売。コミックスカバーの原画や連載カラー扉絵、TVアニメ用の描き下ろし、コラボイラストなど10年分のアートを160ページに収録する。定価は4,950円(",
+  "image": "https://collabo-cafe.com/wp-content/uploads/blueperiod-official-artwork-release-cover-500x710.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "一番くじ サラブレッド 第1R 12月18日発売! あの名馬を立体化!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-18T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-18T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/ichibankuji-thoroughbred-1r-2026-pre-info/",
+  "summary": "競走馬をテーマにした「一番くじ サラブレッド 第1R」が、2026年12月18日よりローソンやミニストップなどで順次発売。全ラインナップの解禁に先駆け、日本ダービーを走るディープインパクトの「A賞 ディープインパクト フィギュア」が先行公開!",
+  "image": "https://collabo-cafe.com/wp-content/uploads/ichibankuji-thoroughbred-1r-kv-768x432.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "ペルソナ30th ポップアップストア in 新宿 12月10日より開催!",
+  "category": "official",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ペルソナ"
+  ],
+  "eventDate": "2026-12-10T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2026-12-27T00:00",
+  "venue": "新宿周辺",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/persona-30th-grapht-popup-keio-estation-shinjuku-2026/",
+  "summary": "「ペルソナ 30th POP UP STORE by GRAPHT」が、12月10日から12月27日まで新宿・京王モール内のKEIO eSTATION Shinjukuにて開催決定!東京ゲームショウで好評だったアイテムをはじめとするペルソナシリーズ×GRAPHTコラボアイテムが期",
+  "image": "https://collabo-cafe.com/wp-content/uploads/persona-30th-grapht-popup-eyecatch-768x432.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "ps": true,
+  "geo": [
+   35.6909,
+   139.7003
+  ],
+  "address": "東京都新宿区",
+  "placeGuess": true
+ },
+ {
+  "title": "ちいかわ シーサー超BIGぬいぐるみ 12月にプライズで登場!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ちいかわ"
+  ],
+  "eventDate": "",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2026-12-20T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/chiikawa-kuji-prize-parade-shisa-super-big-plush-2026/",
+  "summary": "「ちいかわ」のシーサーの超BIGぬいぐるみが、パレードのプライズとして2026年12月に全国のアミューズメント施設に登場する予定です。パレード公式Xでは、フォロー&リポストで超BIGぬいぐるみが抽選で3名に当たるプレゼントキャンペーンも12月20日まで実施されています。",
+  "image": "https://collabo-cafe.com/wp-content/uploads/chiikawa-kuji-prize-parade-shisa-super-big-plush-2026-featured-768x384.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "ドラクエモンスターズ4 × スクエニカフェ 12月3日より4店舗で開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ドラゴンクエスト",
+   "ドラクエ"
+  ],
+  "eventDate": "2026-12-03T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-28T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/dragonquest-monsters4-sqex-cafe-2026-2027/",
+  "summary": "12月3日発売「ドラゴンクエストモンスターズ4」のコラボカフェが、スクエニカフェ4店舗で開催決定。ビアンカやフローラ、モンスターをイメージしたメニューが、2026年12月3日から2027年1月28日まで新宿 / 横浜 / 大阪 / 名古屋に登場!",
+  "image": "https://collabo-cafe.com/wp-content/uploads/dqm4-sqexcafe-kv.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "グルーミー アパレルや雑貨 12月5日よりアベイルに登場!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-05T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/gloomy-dec-avail-goods-2026/",
+  "summary": "森チャック先生による「いたずらぐまのグルーミー（GLOOMY）」のグッズが、12月5日より全国のアベイルとオンラインストアにて発売!低反発シートクッションや円座クッション、ショルダーバッグ、フェイスポーチなどの雑貨に加え、ファーブルゾンやジップパーカ、プルオーバーなどのアパレルが",
+  "image": "https://collabo-cafe.com/wp-content/uploads/gloomy-dec-avail-goods-lineup-768x638.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "シマエナガカフェ in ことりカフェ上野本店 12月2日より開催!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-02T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-03-01T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/shimaenaga-cafe-kotoricafe-ueno-2026-2027/",
+  "summary": "上野のことりカフェ上野本店にて、冬の風物詩「シマエナガカフェ」の開催が決定。シマエナガをかたどったメニューや、ぴよ手帖さんの新作原画・グッズが登場するカフェが、2026年12月2日から2027年3月1日まで約3か月にわたって開催!",
+  "image": "https://collabo-cafe.com/wp-content/uploads/shimaenaga-cafe-kotoricafe-kv-768x541.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "ちいかわ POP UP STORE in 神奈川・栃木・青森 12月11日開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ちいかわ"
+  ],
+  "eventDate": "2026-12-11T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-10T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-mizonokuchi-sano-shimoda-2026/",
+  "summary": "「ちいかわ POP UP STORE」が、12月11日から2027年1月10日まで（会場により異なります）、マルイファミリー溝口・イオンモール佐野新都市・イオンモール下田の3会場にて開催決定!「ちいかわ」関連商品を税込2,200円以上購入するともらえるPOP UP STORE専用",
+  "image": "https://collabo-cafe.com/wp-content/uploads/bfa853d89ce4d029b4804d5e3b68b1b4-768x505.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "ピングー × PEZ POP UP STAND in ソラマチ 12月9日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-09T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-11T00:00",
+  "venue": "東京ソラマチ",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/pingu-pez-popup-stand-tokyo-solamachi-2026/",
+  "summary": "「ピングー」とPEZのコラボポップアップ「PINGU™ × PEZ POP UP STAND」が、12月9日から2027年1月11日まで東京ソラマチ 4階 12番地 特設会場にて開催決定!PEZのビンテージ広告をイメージしたレトロテイストのテーマアートで展開され、フィギュアキーホ",
+  "image": "https://collabo-cafe.com/wp-content/uploads/81ab72575d785e079e5da6e9316742d6-768x536.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "geo": [
+   35.7101,
+   139.8107
+  ],
+  "address": "東京都墨田区",
+  "placeGuess": true
+ },
+ {
+  "title": "NTE ネバエバ × 東京タワー 12月3日よりコラボ開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-03T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-13T00:00",
+  "venue": "東京タワー",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/nte-event-tokyo-tower-christmas-2026-2027/",
+  "summary": "オープンワールドRPG「NTE: Neverness to Everness」と東京タワーのコラボが、2026年12月3日から2027年1月13日まで東京タワー フットタウン2階で開催されます。描き下ろしスタンディパネルの展示、館内を巡るコラボラリー、輪投げのミニアトラクション、",
+  "image": "https://collabo-cafe.com/wp-content/uploads/nte-event-tokyo-tower-christmas-2026-2027-eyecatch-768x576.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "geo": [
+   35.6586,
+   139.7454
+  ],
+  "address": "東京都港区",
+  "placeGuess": true
+ },
+ {
+  "title": "D.Gray-man × サンリオ POP UP in 東京・大阪 12月9日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "サンリオキャラクターズ"
+  ],
+  "eventDate": "2026-12-09T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-19T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/d-gray-man-sanrio-characters-popup-tokyo-osaka-2026/",
+  "summary": "「D.Gray-man×サンリオキャラクターズ POP UP SHOP」が、東京・有楽町マルイにて12月9日から2027年1月19日まで、大阪・アベノラクバス（あべのHoop）にて2027年1月30日から2月21日まで開催決定!サンリオキャラクターズとお揃いのコラボ衣装を着たビジ",
+  "image": "https://collabo-cafe.com/wp-content/uploads/06259bb680a2ada587871b522e5f4286-768x512.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "【大阪】古舘春一 ハイキュー!!展 挑戦者たち：2027年4月24日（土）- 6月20日（日）",
+  "category": "exhibit",
+  "source": "原画展.info",
+  "platform": "site",
+  "works": [
+   "ハイキュー!!"
+  ],
+  "eventDate": "2027-04-24T00:00",
+  "endDate": "2027-06-20T00:00",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://gengaten.info/2027/04/11326/",
+  "summary": "青春バレー漫画の金字塔『ハイキュー!!』の3度目となる原画展です。日向翔陽と影山飛雄を中心としたキャラクターの歩みと成長を、古舘春一氏による貴重な原稿と本展のための新規描きおろしイラストとともに振り返ります。 古舘春一 […] 投稿 【大阪】古舘春一 ハイキュー!!展 挑戦者たち",
+  "image": "https://gengaten.info/wp-content/uploads/cocoon-resources/blog-card-cache/81885754d60c460fb181034b0651af6b.jpg",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "VTuber業界がついに10年の大台に　Kizuna AI、「11th Birthday Live “A.I.World” ver.2027」を豊洲PITで開催決定",
+  "category": "live",
+  "source": "PANORA",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2027-06-30T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-05T00:00",
+  "deadline": "2026-12-06T23:59",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://panora.tokyo/archives/165281",
+  "summary": "Kizuna AI株式会社 Kizuna AI株式会社（本社：東京都渋谷区、代表取締役：大坂武史）は、バーチャルタレント・アーティストの「Kizuna AI / キズナアイ」が、誕生日当日となる2027年6月30日(水) The post VTuber業界がついに10年の大台に ",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/01120339/56735-81-54139a33551f090844fa3c403a9f09b9-1920x1080-1.webp",
+  "phases": [
+   {
+    "n": "フィシャルSNS先行",
+    "s": "2026-12-05T00:00"
+   },
+   {
+    "n": "最速先行（抽選）",
+    "s": "",
+    "e": "2026-12-06T23:59"
+   },
+   {
+    "n": "プレイガイド一次先行",
+    "s": "2026-12-25T00:00"
+   }
+  ]
+ },
+ {
+  "title": "総勢40名のVTuberが「給食マスター！」で競い合う「『給食マスター！』ごちそうカップ！」が12/10より開催",
+  "category": "other",
+  "source": "PANORA",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-12-10T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://panora.tokyo/archives/165268",
+  "summary": "株式会社ゲームエイト 株式会社ゲームエイト（本社: 東京都渋谷区、代表取締役社長: 沢村俊介 以下、ゲームエイト）と株式会社中西製作所（本社: 大阪府大阪市北区、代表取締役社長: 中西一真 以下、中西製作所）は、総勢40 The post 総勢40名のVTuberが「給食マスター",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true,
+  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/01102809/58021-61-8263408316234a215ae0fd9e0793d734-1200x675-1.webp"
+ },
+ {
+  "title": "「にじさんじQUADRA BATTLE」詳細発表　総勢28人のVTuberが『LoL』『VALORANT』で激突",
+  "category": "event",
+  "source": "KAI-YOU",
+  "platform": "rss",
+  "works": [
+   "にじさんじ"
+  ],
+  "eventDate": "2026-12-05T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://kai-you.net/article/97300",
+  "summary": "バーチャルライバーグループ・にじさんじのゲームイベント「にじさんじQUADRA BATTLE」の詳細が発表された。にじさんじに所属するVTuber総勢28人が4チームに分かれ、ゲーム『League of Legends』『VALORANT』で戦う配信企画となっている。各チームのリ",
+  "image": "https://img.kai-you.net/storage/2026/12/257ea4d2-46ca-4eb3-bfe1-c9e31236461d/main/nijiquadra_main2.webp",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "LINE、相手の友だちリストから自分を非表示にできる新機能「プレミアムブロック」発表",
+  "category": "other",
+  "source": "KAI-YOU",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-12-02T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://kai-you.net/article/97302",
+  "summary": "LINEヤフー株式会社が、コミュニケーションアプリ「LINE」の新機能「プレミアムブロック」を発表した。通常のブロック機能に加え、ブロックした相手の「友だちリスト」から自分のプロフィールを非表示にできる機能となる。12月2日（水）から、LINEの新機能を試せる「LINEラボ」で順",
+  "image": "https://img.kai-you.net/storage/2026/12/3566801d-f04c-41b0-bed0-54ab4c1bfb12/main/line_premium_block.webp",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
+  "title": "巨匠ティム・バートンの脳内を巡ってきた──展覧会「ティム・バートンのラビリンス」レポート",
+  "category": "exhibit",
+  "source": "KAI-YOU",
+  "platform": "rss",
+  "works": [],
+  "eventDate": "2026-11-25T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-03-21T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://kai-you.net/article/97243",
+  "summary": "巨匠ティム・バートンの脳内を歩き回ろう──。体験型展覧会「ティム・バートンのラビリンス」が、11月25日から2027年3月21日（日）まで、東京・豊洲のCREVIA BASE Tokyoで開催されています。2022年にスペイン・マドリードで初開催された同展は、パリ、ベルリン、ミラ",
+  "image": "https://img.kai-you.net/storage/2026/11/406a2df3-91b6-4e33-a946-057a6786bee6/main/timberton_labyrinth.webp",
+  "addedAt": "2026-12-01T14:38:50.053536+09:00",
+  "scanned": true
+ },
+ {
   "title": "アベイルの「サンリオキャラクターズ」福袋がオンライン先行販売！ハローキティやクロミたちのお顔バック付きアパレル6点セットなど",
   "category": "other",
   "source": "アニメ!アニメ!",
@@ -175,28 +1709,6 @@
   "tg": "cffa"
  },
  {
-  "title": "『学マス』×ラウンドワンコラボ第2弾が12月1日より開催！ 限定ノベルティやスコア演出登場",
-  "category": "collab",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/95584",
-  "summary": "",
-  "addedAt": "2026-11-30T22:18:02.871813+09:00",
-  "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/95584/ogp_EzeB.jpg?x=1280",
-  "title_ko": "『학 매스』×라운드 원 콜라보레이션 제2탄이 12월 1일부터 개최! 한정 참신과 스코어 연출 등장",
-  "summary_ko": "",
-  "tg": "cffa"
- },
- {
   "title": "『鬼滅の刃』×丸亀製麺コラボが12/8開催。限定天ぷらやうどん札が登場",
   "category": "collab",
   "source": "電撃オンライン",
@@ -266,58 +1778,6 @@
   ],
   "address": "東京都江東区",
   "placeGuess": true
- },
- {
-  "title": "「ポケモン」ハッピーバッグ、しまむらパークの先行販売は12月1日11時から！ルームウェア同梱の3点セット、スイートレトロ/ゴーストタイプ5点セットを用意",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター"
-  ],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T11:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/30/191837.html",
-  "summary": "アベイルに「ポケットモンスター」ハッピーバッグ各種が登場！",
-  "phases": [
-   {
-    "n": "先行販売",
-    "s": "2026-12-01T11:00"
-   }
-  ],
-  "image": "https://www.inside-games.jp/imgs/rss/1810552.jpg",
-  "addedAt": "2026-11-30T22:18:02.871813+09:00",
-  "scanned": true,
-  "title_ko": "「포켓몬」해피백, 시마무라 파크의 선행 판매는 12월 1일 11시부터! 룸웨어 동봉의 3점 세트, 스위트 레트로/고스트 타입 5점 세트를 준비",
-  "summary_ko": "아베일에 「포켓몬스터」해피 가방 각종이 등장!",
-  "tg": "cffa"
- },
- {
-  "title": "お文具といっしょ」の描きおろし縁起物デザイン！アベイルにて、福袋・ハッピーバッグが12月1日から先行販売",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/30/191829.html",
-  "summary": "アベイルで「お文具といっしょ」福袋・ハッピーバッグ各種がオンライン・店頭販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810627.jpg",
-  "addedAt": "2026-11-30T22:18:02.871813+09:00",
-  "scanned": true,
-  "title_ko": "「문구와 함께」의 그려진 연기물 디자인! 아베일에서, 복주머니・해피 가방이 12월 1일부터 선행 판매",
-  "summary_ko": "어베일로 「문구와 함께」복주머니・해피 가방 각종이 온라인・매장 판매!",
-  "tg": "cffa"
  },
  {
   "title": "「HUNTER×HUNTER」グリードアイランド編にスポットを当てたグッズが熱い！作中のカードやゴン、キルアたちの描き下ろしイラストを使用",
@@ -582,28 +2042,6 @@
   "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/370/0.jpg",
   "title_ko": "PS5, PS4 타이틀이 이득! PS 스토어 「2,000엔 이하 세일」 12월 21일까지 개최 10주년을 맞이한 「FF15」추가 컨텐츠가 반액에!",
   "summary_ko": "소니 인터랙티브 엔터테인먼트(SIE)는 PlayStation Store(PS 스토어)에서 '2,000엔 이하 세일'을 개최하고 있다. 기간은 12월 21일까지.",
-  "tg": "cffa"
- },
- {
-  "title": "チョコ好き必見！ 「ファミマがチョコだらけ！」キャンペーンが12月1日から全国のファミマで開催チョコを贅沢に楽しめる過去最大の全15種類が展開",
-  "category": "campaign",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/news/2160295.html",
-  "summary": "ファミリーマートは、「ファミマがチョコだらけ！」キャンペーンを12月1日から全国のファミリーマート約16,500店にて実施する。",
-  "addedAt": "2026-11-30T22:18:02.871813+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/295/017.jpg",
-  "title_ko": "초콜릿 좋아 필견! 「파미마가 초콜렛 투성이!」 캠페인이 12월 1일부터 전국의 파미마에서 개최 초콜렛을 호화롭게 즐길 수 있는 과거 최대의 총 15종류가 전개",
-  "summary_ko": "패밀리마트는 '패미마가 초콜렛 투성이!' 캠페인을 12월 1일부터 전국 패밀리마트 약 16,500점에서 실시한다.",
   "tg": "cffa"
  },
  {
@@ -1444,7 +2882,8 @@
   "addedAt": "2026-11-30T22:18:02.871813+09:00",
   "title_ko": "장난감 RUS의 공식 VRChat 월드가 공개 타마고치와 베이 블레이드가 맞는 미니 게임도 전개!",
   "summary_ko": "소셜 VR·VRChat상에, 장난감 양판점·토이자 등의 특설 월드가 기간 한정으로 공개된다. 공개 기간은 11월 30일(월) 17시~12월 25일(금). 특설 월드에서는 미니 게임이 준비되어 있어 게임과 연동한 쿠폰 배포와 선물 추첨 캠페인도 실시 예정이다. 또한 장난감 등",
-  "tg": "cffa"
+  "tg": "cffa",
+  "scanned": true
  },
  {
   "title": "「雪花ラミィ」2027年2月26日に東京ガーデンシアターにてソロライブ開催決定！",
@@ -1751,28 +3190,6 @@
   "scanned": true,
   "image": "https://cimg.kgl-systems.io/camion/files/95492/ogp_QFZn.jpg?x=1280",
   "title_ko": "【영화러브라이브!】Bloom Garden Party, 1월 2일 지상파 첫 방송. YouTube에서 프리미어 공개도 실시",
-  "summary_ko": "",
-  "tg": "17214"
- },
- {
-  "title": "【アナデン×サガ】コラボ開催決定。12月1日の生放送で詳細発表",
-  "category": "collab",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/95468",
-  "summary": "",
-  "addedAt": "2026-11-29T20:44:31.389111+09:00",
-  "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/95468/ogp_Vqau.jpg?x=1280",
-  "title_ko": "【아나덴 × 사가】 콜라보레이션 개최 결정. 12월 1일 생방송에서 상세 발표",
   "summary_ko": "",
   "tg": "17214"
  },
@@ -2092,8 +3509,11 @@
   "ticketOpen": "",
   "deadline": "",
   "venue": "有明アリーナ",
-  "ticketUrl": "",
-  "ticketUrls": [],
+  "ticketUrl": "https://l-tike.com/ayafubumi/",
+  "ticketUrls": [
+   "https://l-tike.com/ayafubumi/",
+   "https://hololive-production.zaiko.io/item/386403"
+  ],
   "url": "https://hololivepro.com/news/20261113-01-314/",
   "summary": "カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、弊社が運営する「ホロライブ」所属タレントによるユニットの「いろはにほへっと あやふぶみ」において、AyaFubuMi 1st Live「百花繚乱あやふぶみ」 が2027年2月1 […]",
   "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261113_main.png",
@@ -2103,6 +3523,8 @@
    139.7917
   ],
   "address": "東京都江東区",
+  "scanned": true,
+  "ps": true,
   "placeGuess": true
  },
  {
@@ -2289,30 +3711,6 @@
   "tg": "12fdc"
  },
  {
-  "title": "ピザハット×『鳴潮』12月1日より開催！ 数量限定で限定アイテムをプレゼント",
-  "category": "other",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [
-   "鳴潮"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/95404",
-  "summary": "",
-  "addedAt": "2026-11-28T20:33:52.442450+09:00",
-  "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/95404/ogp_ONKz.jpg?x=1280",
-  "title_ko": "피자햇×『나루시오』 12월 1일부터 개최! 수량 한정으로 한정 아이템 선물",
-  "summary_ko": "",
-  "tg": "12fdc"
- },
- {
   "title": "GU×アニメ「ジョジョ」コラボが震えるアツさ！DIOのプルオーバー、柱の男たちTシャツなど歴代の“宿敵”が並び立つ",
   "category": "collab",
   "source": "インサイド",
@@ -2334,53 +3732,6 @@
   "scanned": true,
   "title_ko": "GU×애니메이션 「조조」 콜라보레이션이 떨리는 아츠사! DIO의 풀오버, 기둥의 남자들 티셔츠 등 역대의 “숙적”이 늘어선",
   "summary_ko": "GU에서, 애니메이션 「죠죠의 기묘한 모험」의 콜라보 상품이 2026년 12월 11일 발매! 같은 날 7시 15분부터 온라인 스토어에서도 취급됩니다.",
-  "tg": "12fdc"
- },
- {
-  "title": "グラニフが「UNIVERSAL映画」とコラボ！「E.T.」「バック・トゥ・ザ・フューチャー」など5作品をお洒落にアパレル化",
-  "category": "collab",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/28/191725.html",
-  "summary": "グラニフにて、「E.T.」「バック・トゥ・ザ・フューチャー」「ブルース・ブラザース」「大アマゾンの半魚人」「魔人ドラキュラ」とのコラボグッズが2026年12月1日発売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810968.jpg",
-  "addedAt": "2026-11-28T20:33:52.442450+09:00",
-  "scanned": true,
-  "title_ko": "그라니프가 「UNIVERSAL 영화」와 콜라보레이션! \"E.T.\" \"백 투 더 퓨처\"등 5 작품을 세련되게 의류화",
-  "summary_ko": "그라니프에서 「E.T.」 「백 투 더 퓨처」 「브루스 브라더스」 「대 아마존의 반어인」 「마인 드라큘라」와의 콜라보레이션 상품이 2026년 12월 1일 발매!",
-  "tg": "12fdc"
- },
- {
-  "title": "先行販売されるアベイル「福袋」まとめー「ポケモン」「サンリオキャラクターズ」「HUNTER×HUNTER」など多数ラインナップ",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター",
-   "サンリオキャラクターズ"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/28/191723.html",
-  "summary": "アベイルにて、「福袋」各種が12月1日よりオンラインストア先行販売実施！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810532.jpg",
-  "addedAt": "2026-11-28T20:33:52.442450+09:00",
-  "scanned": true,
-  "title_ko": "선행 판매되는 아베일 「복주머니」 정리 「포켓몬」 「산리오 캐릭터즈」 「HUNTER×HUNTER」 등 다수 라인업",
-  "summary_ko": "아베일에서, 「복주머니」 각종이 12월 1일부터 온라인 스토어 선행 판매 실시!",
   "tg": "12fdc"
  },
  {
@@ -2714,8 +4065,10 @@
   "ticketOpen": "",
   "deadline": "",
   "venue": "渋谷周辺",
-  "ticketUrl": "",
-  "ticketUrls": [],
+  "ticketUrl": "https://eplus.jp/pokopea_shibata/",
+  "ticketUrls": [
+   "https://eplus.jp/pokopea_shibata/"
+  ],
   "url": "https://kai-you.net/article/97263",
   "summary": "VTuberの甲賀流忍者！ぽんぽこさんおよびオシャレになりたい！ピーナッツくん（通称・ぽこピー）とシンガーソングライター／詩人の柴田聡子さんによるツーマン公演が開催される。タイトルは「ぽこピーと柴田聡子の新春うたはじめ」。2027年1月8日（金）に東京・渋谷WWW Xで開催される",
   "image": "https://img.kai-you.net/storage/2026/11/b193ccad-814f-4b81-98a2-16b222465435/main/pokopea-shibatasatoko.webp",
@@ -2728,6 +4081,8 @@
    139.7005
   ],
   "address": "東京都渋谷区",
+  "scanned": true,
+  "ps": true,
   "placeGuess": true
  },
  {
@@ -2751,26 +4106,8 @@
    139.7109
   ],
   "address": "東京都豊島区",
-  "placeGuess": true
- },
- {
-  "title": "『ホロじゃん』12/1よりロボ子さん、兎田ぺこらなどが登場するクリスマスイベント開催",
-  "category": "event",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/95371",
-  "summary": "",
-  "addedAt": "2026-11-28T08:19:56.002141+09:00",
   "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/95371/ogp_HWnP.jpg?x=1280"
+  "placeGuess": true
  },
  {
   "title": "「Suicaのペンギン」新作グッズがオシャレ！そのままフォルムのスマホショルダーなど全4アイテム",
@@ -2915,6 +4252,8 @@
    140.0346
   ],
   "address": "千葉県",
+  "scanned": true,
+  "ps": true,
   "placeGuess": true
  },
  {
@@ -2938,6 +4277,7 @@
    139.7109
   ],
   "address": "東京都豊島区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -2955,7 +4295,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96NDdIdUFTenZ2S1lKV1NjTTVlLWFUUUpYR09LOExHcTFVUHNXZzBVUzdfc3dWM1VQX2ItaXNJbmxQZk1CVlAxemJxQUdnMlVPNW9uZFUydzRXSldTUVk3Q183Zw?oc=5",
   "summary": "",
-  "addedAt": "2026-11-28T08:19:56.002141+09:00"
+  "addedAt": "2026-11-28T08:19:56.002141+09:00",
+  "scanned": true
  },
  {
   "title": "「マイマイ新子と千年の魔法」原画展が東京・池袋で27年2月5日まで開催中 入場は無料 : ニュース",
@@ -2978,6 +4319,7 @@
    139.7109
   ],
   "address": "東京都豊島区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -3226,28 +4568,6 @@
   "tg": "6618"
  },
  {
-  "title": "「スヌーピー」干支“羊”ハッピーバッグ2種と四季折々のプレートセットが、しまむらパーク（オンラインストア）にて12月1日予約販売！",
-  "category": "popup",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/27/191659.html",
-  "summary": "「スヌーピー」ハッピーバッグ2種、おすすめプレート４点セットがしまむらパーク（オンラインストア）にて予約販売実施！",
-  "image": "https://www.inside-games.jp/imgs/rss/1812751.jpg",
-  "addedAt": "2026-11-27T20:57:53.391860+09:00",
-  "scanned": true,
-  "title_ko": "「스누피」간지 “양” 해피백 2종과 사계절의 플레이트 세트가, 시마무라 파크(온라인 스토어)에서 12월 1일 예약 판매!",
-  "summary_ko": "「스누피」해피 가방 2종, 추천 플레이트 4점 세트가 시마무라 파크(온라인 스토어)에서 예약 판매 실시!",
-  "tg": "6618"
- },
- {
   "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが12月5日発売！はなまるおばけ、バッドばつ丸らのアパレルや雑貨など豊富なデザイン",
   "category": "goods",
   "source": "インサイド",
@@ -3269,30 +4589,6 @@
   "scanned": true,
   "title_ko": "시마무라・아베일로 「산리오 캐릭터즈」 상품이 12월 5일 발매! 하나 마루 귀신, 배드 둥근 의류 및 잡화 등 풍부한 디자인",
   "summary_ko": "아베일에서, 「산리오 캐릭터즈」의 상품이 2026년 12월 5일부터 발매! 같은 날 12시부터 시마무라 파크(온라인 스토어)에서도 취급됩니다.",
-  "tg": "6618"
- },
- {
-  "title": "ホロメンと遊園地クリスマスデート!?「ホロじゃん」初のシーズナルイベント「ウェルカムトゥ牌源郷」まもなく開催！",
-  "category": "event",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [
-   "ホロライブ"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/news/2160147.html",
-  "summary": "カバーとAimingは、Android/iOS/Windows用推しと楽しむ麻雀ゲーム「ホロライブ麻雀 -ホロじゃん-（以下、ホロじゃん）」において、初のシーズナルイベント「ウェルカムトゥ牌源郷」を12月1日より29日にかけて開催する。",
-  "addedAt": "2026-11-27T20:57:53.391860+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2160/147/5.jpg",
-  "title_ko": "홀로멘과 함께하는 놀이공원 크리스마스 데이트!? '홀로잔' 첫 번째 시즌 이벤트 '웰컴 투 파이 겐쿄'가 곧 개최됩니다!",
-  "summary_ko": "커버와 Aiming은, Android/iOS/Windows용 추측과 즐기는 마작 게임 「홀로라이브 마작 -홀로쨩-(이하, 호로짱)」에 있어서, 최초의 시즈널 이벤트 「웰컴 투패원향」을 12월 1일부터 29일에 걸쳐 개최한다.",
   "tg": "6618"
  },
  {
@@ -3760,7 +5056,8 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "리틀 트윈 스타즈 × SNIDEL HOME 첫 콜라보 선행 발매중!",
   "summary_ko": "룸웨어 브랜드 「SNIDEL HOME」과 리틀 트윈 스타즈의 첫 콜라보레이션으로, 눈의 요정이 된 키키&라라의 룸웨어나 잡화가 등장. 2026 년 12 월 2 일 전국의 SNIDEL HOME 점포에서 발매하기 전에 온라인 스토어에서 선발 발매 중!",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true
  },
  {
   "title": "クロミ クリスマスキャンペーン&POP-UP in 横浜 12月1日開催!",
@@ -3787,6 +5084,7 @@
    139.6223
   ],
   "address": "神奈川県",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -3808,7 +5106,8 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "무민 × 문명당 연하 카스텔라 11 월 26 일부터 발매!",
   "summary_ko": "「무민」과 「카스텔라의 문명당」의 콜라보로, 2027년의 간지・미(양)에 연관된 「무민 연하 카스텔라」가, 2026년 11월 26일부터 12월 23일까지 문명당 온라인 숍에서 판매됩니다. 꿀 카스텔라 위에 양을 소개하는 무민트롤과 리틀 미이를 그린 1호 사이",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true
  },
  {
   "title": "幼馴染コンプレックス POP UP SHOP in 池袋 12月22日より開催!",
@@ -3835,6 +5134,7 @@
    139.7109
   ],
   "address": "東京都豊島区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -3848,15 +5148,18 @@
   "ticketOpen": "",
   "deadline": "2027-01-11T00:00",
   "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
+  "ticketUrl": "https://livepocket.jp/t/vpkq-",
+  "ticketUrls": [
+   "https://livepocket.jp/t/vpkq-"
+  ],
   "url": "https://collabo-cafe.com/events/collabo/tsukiuta-cafe-oshiado-six-gravity-2026-2027/",
   "summary": "「ツキウタ。」Six Gravityと紅茶専門店オシアドのコラボカフェが、2026年12月1日から2027年1月11日まで、紅茶専門店オシアド原宿・テシエ代官山・テシエ金沢の3店舗で開催されます。タキシード姿の6人の描き下ろしイラストを使った、キャラクターのハーブティーソーダやモ",
   "image": "https://collabo-cafe.com/wp-content/uploads/tsukiuta-cafe-oshiado-six-gravity-2026-2027-eyecatch-768x631.jpg",
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "츠키우타. × 오시아드 3 점포 12 월 1 일부터 콜라보 카페 개최!",
   "summary_ko": "「츠키우타.」Six Gravity와 홍차 전문점 오시아드의 콜라보 카페가, 2026년 12월 1일부터 2027년 1월 11일까지, 홍차 전문점 오시아드 하라주쿠·테시에 다이칸야마·테시에 가나자와의 3 점포에서 개최됩니다. 턱시도 차림의 6 명의 신작 일러스트를 사용한 캐릭터의 허브 차 소다와 모",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true
  },
  {
   "title": "上伊那ぼたん POP UP SHOP in 東京・大阪 12月19日より開催!",
@@ -3877,7 +5180,8 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "카미이나 보탄 POP UP SHOP in 도쿄·오사카 12월 19일부터 개최!",
   "summary_ko": "TV 애니메이션 「카미이나 보탄, 취한 모습은 백합의 꽃」의 POP UP SHOP이, 12월 19일부터 2027년 1월 3일까지 보크스 아키하바라 취미 천국 2·보크스 오사카 쇼룸의 2 회장에서 개최 결정!신사의 무녀를 테마로 한 신작 일러스트의 BIG아크릴",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true
  },
  {
   "title": "わたなれ ロリータファッション POP UP in 4会場 12月19日開催!",
@@ -3898,7 +5202,8 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "와타나레 로리타 패션 POP UP in 4 회장 12 월 19 일 개최!",
   "summary_ko": "TV 애니메이션 「내가 연인이 될 수 없잖아, 무리무리!(※무리가 아니었다!?)」의 POP UP SHOP가, 12월 19일부터 2027년 1월 3일까지 AKIHABARA 게이머즈 본점・난바점・나고야점・센다이점에서 개최 결정!",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true
  },
  {
   "title": "『「New PANTY & STOCKING with GARTERBELT」×STELLAMAPCafe』秋葉原で12月4日から開催!",
@@ -3925,6 +5230,7 @@
    139.7713
   ],
   "address": "東京都千代田区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -3945,7 +5251,9 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "VTuber 에이전시 「e-VALT」, 코믹 마켓 109에 출전 결정 자세한 것은 순차 공개 예정",
   "summary_ko": "아날로그 ■코믹 마켓 109 개최 개요 주식회사 아날로그(본사:도쿄도 치요다구)는, 2026년 12월 29일(화)~2026년 12월 31일(목)에 도쿄 빅 사이트에서 개최되는 코믹 마켓 109에 기업 부스를 출전 The post VTuber 에이전시 「e-VALT",
-  "tg": "6618"
+  "tg": "6618",
+  "scanned": true,
+  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/11/27192922/78155-162-1b966f6b8b1d2b55140e8af5bad517c1-1920x1080-1.webp"
  },
  {
   "title": "VTuber事務所「ハコネクト」、コミックマーケット109に出展決定　描き下ろしイラストを使用したグッズを販売",
@@ -3991,28 +5299,6 @@
   "addedAt": "2026-11-27T20:57:53.391860+09:00",
   "title_ko": "Meta Quest와 「초 가구야 공주!」가 콜라보레이션 무료 온라인 라이브 「츠쿠요미 감사제」의 특제 스탠디가 1/17까지 전시중",
   "summary_ko": "카구야, 아야바, 야치요의 특제 스탠디의 전시가 전국의 가전 양판점의 Meta Quest 판매 지역에서 행해지는 것이 Meta Quest의 일본 공식 X 계정에서 발표되었다. 전시 기간은 2027년 1월 17일(일)까지가 되어 있는 The post Meta Quest와 「초 가구야 공주!」가",
-  "tg": "6618"
- },
- {
-  "title": "産業用ARグラス「SiNGRAY G2」、12/1より日本国内で受注開始",
-  "category": "goods",
-  "source": "PANORA",
-  "platform": "rss",
-  "works": [
-   "ウマ娘"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://panora.tokyo/archives/164879",
-  "summary": "HMS株式会社 HMS株式会社（本社：福岡市、以下「HMS」）は、産業用ARグラス「SiNGRAY G2（シングレイ ジーツー）」について、2026年12月1日（火）より日本国内での正式受注を開始します。 受注開始にあわ The post 産業用ARグラス「SiNGRAY G2」",
-  "addedAt": "2026-11-27T20:57:53.391860+09:00",
-  "title_ko": "산업용 AR 글라스 「SiNGRAY G2」, 12/1부터 일본 국내에서 수주 개시",
-  "summary_ko": "HMS 주식회사 HMS 주식회사(본사：후쿠오카시, 이하 「HMS」)는, 산업용 AR 글라스 「SiNGRAY G2(우마무스메이지투)」에 대해서, 2026년 12월 1일(화)부터 일본 국내에서의 정식 수주를 개시합니다. 수주 개시에 맞춰 The post 산업용 AR 글라스 「SiNGRAY G2」",
   "tg": "6618"
  },
  {
@@ -4107,46 +5393,6 @@
   "title_ko": "Reφilm, 신곡 「vestige」를 12/31에 디지털 릴리스",
   "summary_ko": "반다이 남코 뮤직 라이브가 운영하는 VTuber 프로덕션 'MEWLIVE PROJECT'에 소속된 남성 유닛 Reφilm(레필름)은 신곡 'vestige(베스테이지)'를, 2026년 12월 31일( The post Reφilm, 신곡 'vestige'를 1",
   "tg": "fe5d"
- },
- {
-  "title": "「名探偵プリキュア」ビアードパパではなまる解決！ 史上最上級にかわいい“プリキュアシュー”誕生♪",
-  "category": "collab",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/11/26/105088.html",
-  "summary": "『名探偵プリキュア！』とビアードパパのコラボレーション商品「プリキュアシュー」が登場。2026年12月1日から数量限定で販売され、新規描き下ろしイラストを使用した限定コースター付きセットと缶バッジ付きセットも展開される。",
-  "image": "https://animeanime.jp/imgs/rss/959800.jpg",
-  "addedAt": "2026-11-26T21:09:51.250584+09:00",
-  "scanned": true
- },
- {
-  "title": "Official髭男dism新曲は「ポケモン」コラボ！ 制作はMADHOUSE、監督は山田尚子のMVが公開控える",
-  "category": "collab",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター"
-  ],
-  "eventDate": "2026-11-30T23:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/11/26/105084.html",
-  "summary": "ポケモン30周年を記念した「Pokémon Special Music Video」が2026年11月30日23時にポケモン公式YouTubeチャンネルでプレミア公開される。Official髭男dismの新曲「エバーグリーン」とコラボレーションしている。",
-  "image": "https://animeanime.jp/imgs/rss/959830.jpg",
-  "addedAt": "2026-11-26T21:09:51.250584+09:00",
-  "scanned": true
  },
  {
   "title": "「魔法使いの夜」公開御礼舞台挨拶～生徒会＆木乃美編～【1回目】",
@@ -4414,24 +5660,6 @@
   "addedAt": "2026-11-26T21:09:51.250584+09:00"
  },
  {
-  "title": "「マンダロリアン・アンド・グローグー」しまむらハッピーバッグが12月1日オンライン先行予約販売！Tシャツやバッグ、ポーチなど豪華8点セット",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/26/191588.html",
-  "summary": "「レディース ハッピーバッグ ８点セット（Disney/STAR WARS）」がオンラインストア・店頭にて販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1811835.jpg",
-  "addedAt": "2026-11-26T21:09:51.250584+09:00"
- },
- {
   "title": "横浜のVR体験施設「イマーシブジャーニー」新作『ライフクロニクルズ』12月15日公開",
   "category": "other",
   "source": "MoguLive",
@@ -4489,24 +5717,6 @@
   "url": "https://collabo-cafe.com/events/collabo/frieren-jr-east-tohoku-campaign-2027-pre-info/",
   "summary": "アニメ「葬送のフリーレン」とJR東日本のコラボキャンペーン「勇者一行トーホク旅の記録」が、2027年1月7日〜5月31日に開催! 全15スポットのエキタグスタンプラリーや東北新幹線の車内限定コンテンツが登場!",
   "image": "https://collabo-cafe.com/wp-content/uploads/frieren-jr-east-tohoku-2027-keyvisual-768x1087.jpg",
-  "addedAt": "2026-11-26T21:09:51.250584+09:00"
- },
- {
-  "title": "たんプリ × ビアードパパ プリキュアシュー 12月1日より限定販売!",
-  "category": "collab",
-  "source": "コラボカフェ",
-  "platform": "wpjson",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://collabo-cafe.com/events/collabo/meitantei-precure-beardpapa-2026/",
-  "summary": "「名探偵プリキュア!」× ビアードパパのコラボ商品「プリキュアシュー」が、2026年12月1日より全国のビアードパパで数量限定販売! 描き下ろしイラストの紙製コースター付きに続き、12月10日からは缶バッジ付きも登場!",
-  "image": "https://collabo-cafe.com/wp-content/uploads/meitantei-precure-beardpapa-2026-poster-yoko-768x544.jpg",
   "addedAt": "2026-11-26T21:09:51.250584+09:00"
  },
  {
@@ -4976,25 +6186,6 @@
   "addedAt": "2026-11-26T08:31:59.170233+09:00"
  },
  {
-  "title": "ヒグチユウコの描き下ろしイラスト＆大島依提亜デザイン！ UNIVERSAL映画×グラニフの豪華コラボ登場 “猫ドラキュラ”など全17種を発売！",
-  "category": "goods",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-11-25T00:00",
-  "endDate": "2026-11-30T00:00",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/11/25/105078.html",
-  "summary": "グラニフがヒグチユウコと大島依提亜と合作、UNIVERSAL映画の名作5作から全17種を発売。先行予約は11/25～11/30、12/1正式発売。",
-  "image": "https://animeanime.jp/imgs/rss/960055.jpg",
-  "addedAt": "2026-11-25T21:29:54.074726+09:00",
-  "scanned": true
- },
- {
   "title": "星街すいせい、ついにメジャーデビュー！ 第1弾シングル「だって僕は」12月9日リリース―JOYSOUNDコラボキャンペーンも同時開幕！",
   "category": "collab",
   "source": "アニメ!アニメ!",
@@ -5125,25 +6316,6 @@
    }
   ],
   "image": "https://www.inside-games.jp/imgs/rss/1798978.jpg",
-  "addedAt": "2026-11-25T21:29:54.074726+09:00",
-  "scanned": true
- },
- {
-  "title": "グラニフより「UNIVERSAL映画」コラボグッズが12月1日発売！「E.T.」「バック・トゥ・ザ・フューチャー」など5作品をお洒落にアパレル化",
-  "category": "goods",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/25/191510.html",
-  "summary": "グラニフにて、「E.T.」「バック・トゥ・ザ・フューチャー」「ブルース・ブラザース」「大アマゾンの半魚人」「魔人ドラキュラ」とのコラボグッズが2026年12月1日発売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810968.jpg",
   "addedAt": "2026-11-25T21:29:54.074726+09:00",
   "scanned": true
  },
@@ -5667,24 +6839,6 @@
   "addedAt": "2026-11-25T21:29:54.074726+09:00"
  },
  {
-  "title": "Pretty Chuuとのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の 開催が決定！",
-  "category": "collab",
-  "source": "スイーツパラダイス",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.sweets-paradise.jp/collaboration/prettychuu?utm_source=rss&utm_medium=rss&utm_campaign=31269-2",
-  "summary": "アイドルグループ『Pretty Chuu』とのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の開催が決定！2026年12月1日(火)から、S-PiCK CAFE(東京）にて開催致します。 ※お客様および従業員 […] The post Pretty Chuuとのコラボ",
-  "image": "https://www.sweets-paradise.jp/wp-content/uploads/2026/10/kv_fix_ol_1009_赤衣装.jpg",
-  "addedAt": "2026-11-25T21:29:54.074726+09:00"
- },
- {
   "title": "「バーチャルマーケット2026 Winter」にサンセイR&Dが出展　「牙狼＜GARO＞」のバーチャル体験コンテンツを展開",
   "category": "exhibit",
   "source": "PANORA",
@@ -6026,74 +7180,6 @@
   "placeGuess": true
  },
  {
-  "title": "ビアードパパ×「名探偵プリキュア！」コラボシュークリームが可愛すぎる！コースターや缶バッジセットが12月1日より数量限定発売",
-  "category": "goods",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/24/191488.html",
-  "summary": "ビアードパパが「名探偵プリキュア！」とコラボした「プリキュアシュー」を12月1日より数量限定で販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810779.jpg",
-  "addedAt": "2026-11-24T22:29:18.977731+09:00",
-  "scanned": true,
-  "title_ko": "비어드 아빠×「명탐정 프리큐어!」콜라보슈 크림이 너무 귀엽다! 코스터나 캔 배지 세트가 12월 1일부터 수량 한정 발매",
-  "summary_ko": "비아드 아빠가 「명탐정 프리큐어!」라고 콜라보한 「프리큐어 슈」를 12월 1일부터 수량 한정으로 판매!",
-  "tg": "104eb"
- },
- {
-  "title": "『ポケモン』名作MV「GOTCHA！」に続く新作が30周年記念で登場！ヒゲダン新曲「エバーグリーン」とコラボ、11月30日23時にプレミア公開",
-  "category": "collab",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター"
-  ],
-  "eventDate": "2026-11-30T23:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/24/191477.html",
-  "summary": "Official髭男dismの新曲「エバーグリーン」とコラボレーションした「Pokémon Special Music Video」が11月30日23時に公開決定！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810770.jpg",
-  "addedAt": "2026-11-24T22:29:18.977731+09:00",
-  "scanned": true,
-  "title_ko": "「포켓몬」명작 MV 「GOTCHA!」에 이어지는 신작이 30주년 기념으로 등장! 히게단 신곡 '에버그린'과 콜라보레이션, 11월 30일 23시 프리미어 공개",
-  "summary_ko": "Official 수염남 dism의 신곡 「에버그린」과 콜라보레이션한 「Pokémon Special Music Video」가 11월 30일 23시에 공개 결정!",
-  "tg": "104eb"
- },
- {
-  "title": "「お文具といっしょ」縁起物デザインは描きおろし限定アート！アベイルにて、福袋・ハッピーバッグ4商品が12月1日よりオンライン先行販売",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/24/191472.html",
-  "summary": "アベイルで「お文具といっしょ」福袋・ハッピーバッグ各種がオンライン・店頭販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810627.jpg",
-  "addedAt": "2026-11-24T22:29:18.977731+09:00",
-  "scanned": true,
-  "title_ko": "「문구와 함께」연기물 디자인은 그려내기 한정 아트! 아베일에서, 복주머니・해피백 4 상품이 12월 1일부터 온라인 선행 판매",
-  "summary_ko": "어베일로 「문구와 함께」복주머니・해피 가방 각종이 온라인・매장 판매!",
-  "tg": "104eb"
- },
- {
   "title": "セブン‐イレブン×「ちいかわ」コラボが12月3日開催！草むしり検定お祝いラーメン、三ツ星オムライスなど作中イメージのフード・グッズを多数展開",
   "category": "collab",
   "source": "インサイド",
@@ -6118,30 +7204,6 @@
   "tg": "104eb"
  },
  {
-  "title": "「ポケモン」ハッピーバッグが、しまむらパークで12月1日先行販売！ルームウェア同梱の3点セット、スイートレトロ/ゴーストタイプ5点セットを用意",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター"
-  ],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/24/191460.html",
-  "summary": "アベイルに「ポケットモンスター」ハッピーバッグ各種が登場！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810552.jpg",
-  "addedAt": "2026-11-24T22:29:18.977731+09:00",
-  "scanned": true,
-  "title_ko": "「포켓몬」해피백이, 시마무라 파크에서 12월 1일 선행 판매! 룸웨어 동고의 3점 세트, 스위트 레트로/고스트 타입 5점 세트를 준비",
-  "summary_ko": "아베일에 「포켓몬스터」해피 가방 각종이 등장!",
-  "tg": "104eb"
- },
- {
   "title": "「ちいかわクリスマスマーケット」限定グッズまとめ！サンタ衣装のマスコットやスノードームなど80種超え、一部はオンライン販売も",
   "category": "goods",
   "source": "インサイド",
@@ -6163,31 +7225,6 @@
   "scanned": true,
   "title_ko": "「치이카와 크리스마스 마켓」한정 상품 정리! 산타 의상 마스코트와 스노우 돔 등 80종 이상, 일부는 온라인 판매도",
   "summary_ko": "11월 24일~12월 25일까지 「치이카와 크리스마스 마켓」이 개최! 일부 상품은 공식 온라인 스토어에서도 취급됩니다.",
-  "tg": "104eb"
- },
- {
-  "title": "アベイル「福袋」がオンラインストア先行販売実施！「ポケモン」「サンリオキャラクターズ」「HUNTER×HUNTER」など多数ラインナップ",
-  "category": "popup",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ポケットモンスター",
-   "サンリオキャラクターズ"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/24/191453.html",
-  "summary": "アベイルにて、「福袋」各種が12月1日よりオンラインストア先行販売実施！",
-  "image": "https://www.inside-games.jp/imgs/rss/1810532.jpg",
-  "addedAt": "2026-11-24T22:29:18.977731+09:00",
-  "scanned": true,
-  "title_ko": "아베일 「복주머니」가 온라인 스토어 선행 판매 실시! 「포켓몬」「산리오 캐릭터즈」「HUNTER×HUNTER」 등 다수 라인업",
-  "summary_ko": "어베일에서, 「복주머니」 각종이 12월 1일부터 온라인 스토어 선행 판매 실시!",
   "tg": "104eb"
  },
  {
@@ -7474,42 +8511,6 @@
   "placeGuess": true
  },
  {
-  "title": "「デスティニーガンダムSpecII」が最終決戦時カラーリングで商品化！METAL ROBOT魂がCTM全会員向け事後抽選販売",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "機動戦士ガンダム"
-  ],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-11-27T10:00",
-  "deadline": "2026-11-23T23:00",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/21/191377.html",
-  "summary": "「TAMASHII NATION 2026」の開催記念商品として「METAL ROBOT魂 ＜SIDE MS＞ デスティニーガンダムSpecII 最終決戦 Ver.」がCTM全会員向け事後抽選販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1765273.jpg",
-  "addedAt": "2026-11-21T19:51:41.690840+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "抽選",
-    "s": "",
-    "e": "2026-11-23T23:00"
-   },
-   {
-    "n": "抽選販売",
-    "s": "2026-11-27T10:00",
-    "e": "2026-11-30T23:00"
-   }
-  ],
-  "title_ko": "「데스티니 건담 SpecII」가 최종 결전시 컬러링으로 상품화! METAL ROBOT혼이 CTM 전 회원을 위한 사후 추첨 판매",
-  "summary_ko": "「TAMASHII NATION 2026」의 개최 기념 상품으로서 「METAL ROBOT혼 <SIDE MS> 데스티니 건담 SpecII 최종 결전 Ver.」가 CTM 전 회원 전용 사후 추첨 판매!",
-  "tg": "1546a"
- },
- {
   "title": "「Suicaのペンギン」新作グッズが先行販売！そのままフォルムのスマホショルダーなど全4アイテム",
   "category": "collab",
   "source": "インサイド",
@@ -8142,29 +9143,6 @@
   "tg": "d341"
  },
  {
-  "title": "スポーツの正答率34％，そして肉球に完敗。「クイズアクションRPG ウィズジェネレーション」体験会で，ゴー☆ジャスさんのLIVEクイズに本気で挑んできた［プレイレポ］",
-  "category": "live",
-  "source": "4Gamer",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.4gamer.net/games/036/G103653/20261113030/",
-  "summary": "コロプラが12月1日にリリース予定のスマホ向け「クイズアクションRPGウィズジェネレーション」のメディア体験会に参加した。黒猫のウィズとの冒険から，クイズで戦うバトル，ゴー☆ジャスさんのLIVEクイズまで，遊んで感じた魅力をお伝えしたい。",
-  "addedAt": "2026-11-20T20:14:30.678567+09:00",
-  "scanned": true,
-  "image": "https://www.4gamer.net/games/036/G103653/20261113030/SS/003.jpg",
-  "ps": true,
-  "title_ko": "스포츠의 정답률 34%, 그리고 육구에 완패. 「퀴즈 액션 RPG 위즈 제네레이션」체험회에서, 고☆재스씨의 LIVE 퀴즈에 진심으로 도전해 온 [플레이 리포]",
-  "summary_ko": "콜로플라가 12월 1일 출시 예정인 스마트폰용 '퀴즈 액션 RPG 위즈 제너레이션'의 미디어 체험회에 참가했다. 검은 고양이의 위즈와의 모험에서, 퀴즈로 싸우는 배틀, 고☆재스씨의 LIVE 퀴즈까지, 놀고 느낀 매력을 전하고 싶다.",
-  "tg": "d341"
- },
- {
   "title": "ムッワァァァ…「ゴールデンカムイ」×極楽湯・RAKU SPAコラボ「湯上黄金郷」開催！鶴見店は「鶴見中尉」が店舗をジャック",
   "category": "collab",
   "source": "インサイド",
@@ -8239,28 +9217,6 @@
   "scanned": true,
   "title_ko": "체중계로 친숙한 타니타로부터 공식 VTuber가 데뷔! 관리영양사 신입사원, 12월 3일부터 라이브 전달 개시",
   "summary_ko": "타니타는, 동사 최초가 되는 공식 VTuber의 관리 영양사 「마에노 하카리」가 12월 3일부터 YouTube에서 라이브 전달을 개시한다고 발표했습니다.",
-  "tg": "d341"
- },
- {
-  "title": "アクションとクイズが融合！ コロプラの新作「ウィズジェネレーション」を先行体験ゴー☆ジャスさんによる“クイズ生配信”も体験",
-  "category": "stream",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/preview/2156780.html",
-  "summary": "コロプラより、12月1日に配信が予定されているスマートフォン向けクイズアクションRPG「クイズアクションRPG ウィズジェネレーション」（以下、「ウィズジェネレーション」）。本作は、クイズとアクションを融合させた新たなゲーム体験が特徴のタイトルだ。リアルタイムで進行するバトルの中",
-  "addedAt": "2026-11-20T20:14:30.678567+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2156/780/7.jpg",
-  "title_ko": "액션과 퀴즈가 융합! 코로프라의 신작 「위즈 제네레이션」을 선행 체험 고☆재스씨에 의한 “퀴즈 생 전달”도 체험",
-  "summary_ko": "코로프라에서 12월 1일에 전달이 예정되어 있는 스마트폰용 퀴즈 액션 RPG 「퀴즈 액션 RPG 위즈 제네레이션」(이하, 「위즈 제네레이션」). 본작은 퀴즈와 액션을 융합시킨 새로운 게임 체험이 특징인 타이틀이다. 실시간으로 진행되는 전투 중",
   "tg": "d341"
  },
  {
@@ -8946,27 +9902,6 @@
   ],
   "address": "東京都千代田区",
   "placeGuess": true
- },
- {
-  "title": "TVアニメ『WIND BREAKER』とのコラボレーションカフェ第2弾が開催決定！",
-  "category": "collab",
-  "source": "スイーツパラダイス",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.sweets-paradise.jp/collaboration/wb2?utm_source=rss&utm_medium=rss&utm_campaign=tv%25e3%2582%25a2%25e3%2583%258b%25e3%2583%25a1%25e3%2580%258ewind-breaker%25e3%2580%258f%25e3%2581%25a8%25e3%2581%25ae%25e3%2582%25b3%25e3%2583%25a9%25e3%2583%259c%25e3%2583%25ac%25e3%2583%25bc%25e3%2582%25b7%25e3%2583%25a7%25e3%2583%25b3%25e3%2582%25ab%25e3%2583%2595%25e3%2582%25a7%25e7%25ac%25ac2%25e5%25bc%25be-2",
-  "summary": "2026年12月1日(火)より、TVアニメ『WIND BREAKER』とのコラボレーションカフェ第2弾が開催決定しました！ コラボメニューやノベルティ、スイーツパラダイス限定グッズをお楽しみください♪ ※お客様および従業 […] The post TVアニメ『WIND BREAK",
-  "image": "https://www.sweets-paradise.jp/wp-content/uploads/2026/10/2609_ウィンブレ2_KV_等身_RGB.jpg",
-  "addedAt": "2026-11-20T20:14:30.678567+09:00",
-  "title_ko": "TV 애니메이션 “WIND BREAKER”와의 콜라보레이션 카페 제2탄이 개최 결정!",
-  "summary_ko": "2026년 12월 1일(화)부터, TV 애니메이션 “WIND BREAKER”와의 콜라보레이션 카페 제2탄이 개최 결정했습니다! 콜라보레이션 메뉴나 참신, 스위트 파라다이스 한정 상품을 즐기세요♪ ※고객 및 종업 […] The post TV 애니메이션 “WIND BREAK",
-  "tg": "d341"
  },
  {
   "title": "『にじさんじ』とのコラボカフェ第17弾開催決定！！",
@@ -10264,27 +11199,6 @@
   "scanned": true
  },
  {
-  "title": "ホロライブ二次創作の推理パズルADV『ホロデスロワイヤル』は『Return of the Obra Dinn』ライク！12月1日より1か月限定で無料公開―テストプレイヤーも募集中",
-  "category": "other",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [
-   "ホロライブ"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/11/18/191168.html",
-  "summary": "Libragamesは、ホロライブ二次創作の推理パズルADV『ホロデスロワイヤル』を12月1日から1か月限定で無料公開！",
-  "image": "https://www.inside-games.jp/imgs/rss/1809176.png",
-  "addedAt": "2026-11-18T20:26:23.020161+09:00",
-  "scanned": true
- },
- {
   "title": "マウスコンピューター、「ブラックフライデーセール」を11月18日より開催Ryzen 7 9800X3D、RTX 5070 Ti搭載モデルが14万円オフに",
   "category": "other",
   "source": "GAME Watch",
@@ -10859,27 +11773,6 @@
   "scanned": true
  },
  {
-  "title": "「ハイキュー!!」“俺たちは血液だ”トマトハンバーグや、星海光来の星型のペッパーライスも！「ジョイフル」コラボ☆ 限定グッズや店内パネル設置も【12月1日～】",
-  "category": "collab",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [
-   "ハイキュー!!"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/11/17/104855.html",
-  "summary": "アニメ『ハイキュー!!』のコラボレーション企画が、2026年12月1日より全国のファミリーレストラン「ジョイフル」店舗にて開催される。作品の世界観やキャラクターの個性を表現したオリジナルコラボメニューや、限定の描き下ろしビジュアルを使用したオリジナルグッズが販売されるほか、ドリン",
-  "image": "https://animeanime.jp/imgs/rss/957236.jpg",
-  "addedAt": "2026-11-18T03:22:41.998242+09:00",
-  "scanned": true
- },
- {
   "title": "「待ち遠しい」「楽しみ～!!」「原神×マクドナルド」初コラボがいよいよ11月18日開始！歓喜の声＆“BGMに癒されながら”X投稿にはツッコミも多数!?",
   "category": "collab",
   "source": "アニメ!アニメ!",
@@ -10965,46 +11858,6 @@
     "e": "2026-06-28T23:59"
    }
   ]
- },
- {
-  "title": "【ハイキュー×ジョイフル】限定コラボメニューや描き下ろしグッズが登場。“繋げジョイフル飯！”が12/1より開催",
-  "category": "collab",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [
-   "ハイキュー!!"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/94284",
-  "summary": "",
-  "addedAt": "2026-11-18T03:22:41.998242+09:00",
-  "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/94284/ogp_BXgX.jpg?x=1280"
- },
- {
-  "title": "『三國志 戦棋版』12/1正式リリース決定。『FFT』コラボで武将“ディリータ・ハイラル”や限定乗騎チョコボなど登場",
-  "category": "collab",
-  "source": "電撃オンライン",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://dengekionline.com/article/202611/94254",
-  "summary": "",
-  "addedAt": "2026-11-18T03:22:41.998242+09:00",
-  "scanned": true,
-  "image": "https://cimg.kgl-systems.io/camion/files/94254/ogp_utyK.jpg?x=1280"
  },
  {
   "title": "アニメ「ジョジョ」から、“宿敵”が揃い踏み！GUコラボ全7種のデザインを一気にチェック",
@@ -11340,25 +12193,6 @@
   "scanned": true
  },
  {
-  "title": "Pretty Chuuとのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の 開催が決定！",
-  "category": "collab",
-  "source": "スイーツパラダイス",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.sweets-paradise.jp/collaboration/prettychuu?utm_source=rss&utm_medium=rss&utm_campaign=pretty-chuu%25e3%2581%25a8%25e3%2581%25ae%25e3%2582%25b3%25e3%2583%25a9%25e3%2583%259c%25e3%2583%25ac%25e3%2583%25bc%25e3%2582%25b7%25e3%2583%25a7%25e3%2583%25b3%25e3%2582%25ab%25e3%2583%2595%25e3%2582%25a7%25e3%2580%258c%25e3%2583%2597%25e3%2583%25aa%25e3%2583%2581%25e3%2583%25a5%25e3%2583%25bc%25e3%2583%25ac-2",
-  "summary": "アイドルグループ『Pretty Chuu』とのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の開催が決定！2026年12月1日(火)から、S-PiCK CAFE(東京）にて開催致します。 ※お客様および従業員 […] The post Pretty Chuuとのコラボ",
-  "image": "https://www.sweets-paradise.jp/wp-content/uploads/2026/10/kv_fix_ol_1009_赤衣装.jpg",
-  "addedAt": "2026-11-18T03:22:41.998242+09:00",
-  "scanned": true
- },
- {
   "title": "物語の登場人物になって「推し」と一緒に青春を体験！「VTuberおしゃべりフェス〜メモリアル〜」12/5開催",
   "category": "live",
   "source": "PANORA",
@@ -11540,28 +12374,6 @@
   "tg": "60b"
  },
  {
-  "title": "「三國志 戦棋版」，日本を含む8つの地域で12月1日に正式サービスを開始。「FFタクティクス - イヴァリースクロニクルズ」とのコラボ内容も明らかに",
-  "category": "collab",
-  "source": "4Gamer",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.4gamer.net/games/045/G104580/20261116023/",
-  "summary": "QookkaGamesは本日（2026年11月16日），スマートフォン向け新作アプリ「三國志戦棋版」の正式サービスを，日本を含む8つの地域で12月1日に開始すると発表した。また，スクウェア・エニックスの「ファイナルファンタジータクティクス-イヴァリースクロニクルズ」とのコラボ内容",
-  "addedAt": "2026-11-16T19:37:48.529492+09:00",
-  "scanned": true,
-  "image": "https://www.4gamer.net/games/045/G104580/20261116023/SS/001.jpg",
-  "title_ko": "「미쿠니시 전기판」, 일본을 포함한 8개의 지역에서 12월 1일에 정식 서비스를 개시. \"FF 택틱스 - 이버리스 크로니클스\"와의 콜라보레이션 내용도 분명히",
-  "summary_ko": "QookkaGames는 오늘(2026년 11월 16일) 스마트폰용 신작 앱 '삼국지전기판'의 정식 서비스를 일본을 포함한 8개 지역에서 12월 1일에 개시한다고 발표했다. 또한 스퀘어 에닉스의 \"파이널 판타지 택틱스 - 이버리스 크로니클스\"와의 협업 내용",
-  "tg": "60b"
- },
- {
   "title": "「サカつく2026」，公式大会「第2回 サカつく2026 最強監督決定戦 in Japan」を12月6日に開催",
   "category": "other",
   "source": "4Gamer",
@@ -11625,52 +12437,6 @@
   "image": "https://game.watch.impress.co.jp/img/gmw/list/2156/830/1.jpg",
   "title_ko": "「파라파라빠」팝업 스토어가 시부야에서 개최 결정 12월 2일부터. 30주년 기념 아이템이 등장 외, 새로운 프로젝트 「PARAPPA FRIENDS」가 시동",
   "summary_ko": "리듬게임 '파라파라빠'를 테마로 한 팝업 스토어가 12월 2일부터 시부야 PARCO 6층에 오픈한다. 기간은 12월 8일까지.",
-  "tg": "60b"
- },
- {
-  "title": "スクエニ、対象作品追加のブラックフライデーセール第2弾を開催11月30日まで。「FFX/X-2」「ドラクエ HD-2D」ロト3部作などが対象",
-  "category": "other",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [
-   "ドラクエ"
-  ],
-  "eventDate": "2026-11-30T23:59",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2026-11-30T00:00",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/news/2156813.html",
-  "summary": "スクウェア・エニックスは、セール「スクエニ BLACK FRIDAY SALE Part 2」を11月30日23時59分頃まで開催する。",
-  "addedAt": "2026-11-16T19:37:48.529492+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2156/813/1.jpg",
-  "title_ko": "스쿠에니, 대상 작품 추가의 블랙 프라이데이 세일 제2탄을 개최 11월 30일까지. 「FFX/X-2」「드라쿠에 HD-2D」로토 3부작 등이 대상",
-  "summary_ko": "스퀘어 에닉스는 세일 '스퀘니 BLACK FRIDAY SALE Part 2'를 11월 30일 23시 59분경까지 개최한다.",
-  "tg": "60b"
- },
- {
-  "title": "チョコ食べる武蔵のイラスト公開！ 「鬼武者」×「明治ミルクチョコ」限定パッケージチョコ当たるキャンペーン開催",
-  "category": "collab",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-11-16T11:00",
-  "endDate": "2026-11-30T23:59",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/news/2156723.html",
-  "summary": "明治の「明治ミルクチョコレート」とカプコンの「鬼武者 Way of the Sword」がコラボレーションしたキャンペーンが、11月16日11時～11月30日23時59分まで実施されている。",
-  "addedAt": "2026-11-16T19:37:48.529492+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2156/723/0.jpg",
-  "title_ko": "초콜릿 먹는 무사시의 일러스트 공개! 「귀무자」×「메이지 밀크 초콜릿」한정 패키지 초콜릿 당첨 캠페인 개최",
-  "summary_ko": "메이지의 '메이지 밀크 초콜릿'과 캡콤의 '귀무자 Way of the Sword'가 콜라보레이션한 캠페인이 11월 16일 11시~11월 30일 23시 59분까지 실시되고 있다.",
   "tg": "60b"
  },
  {
@@ -14334,30 +15100,6 @@
   "scanned": true,
   "title_ko": "VIVANT 카페 in 브랜치 파크 12월 2일부터 개최!",
   "summary_ko": "일요일 극장 「VIVANT」의 콜라보 카페 「VIVANT CAFE ~THE FINAL JOURNEY~」가 도쿄 아카사카의 브랜치 파크에서 2026년 12월 2일부터 12월 27일까지 개최됩니다. 극중의 장면을 이미지 한 마파 두부 정식이나 키마 카레, 스위트와 음료가 등장해, 사전 예약",
-  "tg": "14a6a"
- },
- {
-  "title": "呪術廻戦 × ZONe ENERGY 12月1日よりコラボ缶発売!",
-  "category": "goods",
-  "source": "コラボカフェ",
-  "platform": "wpjson",
-  "works": [
-   "呪術廻戦"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-01T00:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://collabo-cafe.com/events/collabo/jujutsukaisen-goods-zone-energy-2026/",
-  "summary": "TVアニメ「呪術廻戦」とエナジードリンク「ZONe ENERGY」のコラボが決定し、呪力をイメージした新商品「ZONe ENERGY MAXIMUM CURSE」と、乙骨憂太や禪院真希ら5人のオリジナルデザインラベル缶が2026年12月1日から全国で発売されます。コラボ缶のデザイ",
-  "image": "https://collabo-cafe.com/wp-content/uploads/jujutsukaisen-goods-zone-energy-2026-keyvisual2-768x542.jpg",
-  "addedAt": "2026-11-12T18:55:45.685957+09:00",
-  "scanned": true,
-  "title_ko": "주술회전 × ZONe ENERGY 12월 1일부터 콜라보 캔 발매!",
-  "summary_ko": "TV애니메이션 「주술회전」과 에너지 음료 「ZONe ENERGY」의 콜라보레이션이 결정해, 저주력을 이미지한 신상품 「ZONe ENERGY MAXIMUM CURSE」라고, 을골 우타나 요노인 마키 등 5명의 오리지날 디자인 라벨 캔이 2026년 12월 1일부터 전국에서 발매됩니다. 콜라보 캔 디자이",
   "tg": "14a6a"
  },
  {
@@ -18007,30 +18749,6 @@
   "placeGuess": true
  },
  {
-  "title": "【ぽこポケ】「カジッチュ」と“ともだち”になれる！11月16日よりイベントが開催決定",
-  "category": "event",
-  "source": "GAME Watch",
-  "platform": "rss",
-  "works": [
-   "ポケットモンスター"
-  ],
-  "eventDate": "2026-11-16T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2026-12-01T04:59",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://game.watch.impress.co.jp/docs/news/2153788.html",
-  "summary": "ポケモンは、Nintendo Switch 2用スローライフ・サンドボックス「ぽこ あ ポケモン」において、イベント「カジッチュのみついりりんごあつめ」を11月16日より開催する。期間は12月1日4時59分まで。",
-  "addedAt": "2026-11-05T12:51:33.017776+09:00",
-  "scanned": true,
-  "image": "https://game.watch.impress.co.jp/img/gmw/list/2153/788/1.png",
-  "title_ko": "【포코 포켓】 「카지치」와“토모다치”가 될 수 있다! 11월 16일부터 이벤트 개최 결정",
-  "summary_ko": "포켓몬은 Nintendo Switch 2용 슬로우 라이프 샌드박스 '포코아 포켓몬'에서 이벤트 '카지치만 츠리 사과 아츠메'를 11월 16일부터 개최한다. 기간은 12월 1일 4시 59분까지.",
-  "tg": "cc4"
- },
- {
   "title": "薬屋のひとりごと × グラッテ ハロウィン 11月14日より開催!",
   "category": "event",
   "source": "コラボカフェ",
@@ -19071,28 +19789,6 @@
   "tg": "4b8a"
  },
  {
-  "title": "カードゲーム特化のVTuber事務所「かどげブイ！」3期生を募集　メインは『ディズニーロルカナ』",
-  "category": "other",
-  "source": "KAI-YOU",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-11-02T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2026-11-30T23:59",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://kai-you.net/article/97033",
-  "summary": "トレーディングカードゲーム（TCG）に特化したVTuber事務所・かどげブイ！が11月2日（月）、第3期生オーディションの募集を開始した。今回のオーディションでは、特に『ディズニー・ロルカナ・トレーディングカードゲーム』（以下、『ディズニーロルカナ』）プレイヤーを募集。経験者はも",
-  "image": "https://img.kai-you.net/storage/2026/11/eb843675-5635-41fd-bc54-292226f76d93/main/kadogeV.webp",
-  "addedAt": "2026-11-02T18:57:26.250765+09:00",
-  "scanned": true,
-  "title_ko": "카드 게임 특화의 VTuber 사무소 「카도게 부이!」3기생을 모집 메인은 「디즈니 로르카나」",
-  "summary_ko": "트레이딩 카드 게임(TCG)에 특화한 VTuber 사무소·카도게 부이! 가 11월 2일(월), 제3기생 오디션의 모집을 개시했다. 이번 오디션에서는 특히 '디즈니 로르카나 트레이딩 카드 게임'(이하 '디즈니 로르카나') 플레이어를 모집. 경험자도",
-  "tg": "4b8a"
- },
- {
   "title": "プレバンで「HG 1/144 ガンダムヴァサーゴ」が抽選販売！腕が延伸、メガソニック砲の腹部展開ギミックも",
   "category": "other",
   "source": "インサイド",
@@ -19244,28 +19940,6 @@
   "scanned": true,
   "title_ko": "도쿄 디즈니 리조트의 설날 이벤트 ♪ 미키, 미니, 코 히지의 대니와 새해를 축하합시다 ☆ 다루마 \"디자인의 상품도 등장",
   "summary_ko": "도쿄디즈니랜드, 도쿄디즈니씨가 2027년 1월 1일부터 '뉴이어스 인사말'을 실시!",
-  "tg": "ab97"
- },
- {
-  "title": "「仮面ライダースーパーライブ」YouTubeで初の無料配信　歴代ライダー13人が集結",
-  "category": "stream",
-  "source": "KAI-YOU",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2026-11-01T12:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2027-01-11T23:59",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://kai-you.net/article/97026",
-  "summary": "特撮ドラマ「仮面ライダー」シリーズのステージショー「仮面ライダースーパーライブ」が、はじめてYouTubeチャンネル「東映特撮 YouTube Official」で期間限定で無料公開される。配信期間は11月1日（日）12時から2027年1月11日（月・祝）23時59分まで。今回配",
-  "image": "https://img.kai-you.net/storage/2026/10/b9b7106e-eb7c-4516-831a-458ef102f1d5/main/20261.webp",
-  "addedAt": "2026-11-01T12:47:33.383443+09:00",
-  "scanned": true,
-  "title_ko": "「가면 라이더 슈퍼 라이브」YouTube에서 최초의 무료 전달 역대 라이더 13명이 집결",
-  "summary_ko": "특촬 드라마 '가면 라이더' 시리즈의 스테이지 쇼 '가면 라이더 슈퍼 라이브'가 처음으로 유튜브 채널 '도에이 특촬 YouTube Official'에서 기간 한정으로 무료 공개된다. 배포 기간은 11월 1일(일) 12시부터 2027년 1월 11일(월·축) 23시 59분까지. 이번 배치",
   "tg": "ab97"
  },
  {
@@ -19429,36 +20103,6 @@
   "title_ko": "「아케미 시모차 「주술회전」완결전」에서 스핀오프 「주술회전≡」을 추가 전시 네임 등 공개",
   "summary_ko": "12월 25일~2027년 1월 25일에 도쿄·신주쿠 스미토모 빌딩 삼각 광장에서 개최되는 “아타미 시모다 “주술회전” 완결전”(신주쿠 회장)의, 추가 전시 에리어 “영역지 ≡(모듈로)”의 개요가 발표되었다. 아쿠미 시모다 씨 ...",
   "tg": "2099"
- },
- {
-  "title": "ぶいすぽっ！秋葉原で年越しイベント開催　100店舗コラボ企画や3Dスタジオ再現も",
-  "category": "collab",
-  "source": "KAI-YOU",
-  "platform": "rss",
-  "works": [
-   "ぶいすぽっ"
-  ],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "秋葉原周辺",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://kai-you.net/article/97027",
-  "summary": "バーチャルeスポーツプロジェクト・ぶいすぽっ！が、年末イベント「ぶいすぽっ！年末カウントダウン2026」を東京・秋葉原で開催する。会場では、年越しカウントダウンイベント（入場無料）や特別番組の上映、3Dスタジオの再現展示などを実施。さらに、12月1日（火）からは秋葉原の100店舗",
-  "image": "https://img.kai-you.net/storage/2026/10/f77c84f5-5664-43cb-930c-146f6add877b/main/th_main.webp",
-  "addedAt": "2026-10-31T21:54:57.280718+09:00",
-  "scanned": true,
-  "title_ko": "부이스뽀! 아키하바라에서 연월 이벤트 개최 100 점포 콜라보레이션 기획이나 3D 스튜디오 재현도",
-  "summary_ko": "가상 e스포츠 프로젝트·부이스뽀! 하지만, 연말 이벤트 「부이스포!연말 카운트다운 2026」을 도쿄·아키하바라에서 개최한다. 회장에서는, 연월 카운트다운 이벤트(입장 무료)나 특별 프로그램의 상영, 3D 스튜디오의 재현 전시 등을 실시. 또한, 12월 1일(화)부터는 아키하바라의 100점포",
-  "tg": "2099",
-  "geo": [
-   35.6996,
-   139.7713
-  ],
-  "address": "東京都千代田区",
-  "placeGuess": true
  },
  {
   "title": "「すみっコぐらし」お得に楽しめる「珈琲館」コラボのハッピーバッグ再び!! ホットケーキ型クッションに美味しいコーヒーなど同梱☆",
@@ -19848,27 +20492,6 @@
   "summary_ko": "「하이큐!!」 3번째가 되는 원화전. 원작자·코쇼 하루이치씨의 신작 비주얼과 함께, 히나타 쇼요들이 쌓아 온 도전의 궤적을 귀중한 원화로 되돌아 봅니다. 古舘春一 하이큐!!전 도전자들 3번째가 되는 원화전. 후루칸 춘 […] 투고 【도쿄】코 칸 하루이치 하이큐!!전 도전자였다"
  },
  {
-  "title": "Pretty Chuuとのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の 開催が決定！",
-  "category": "collab",
-  "source": "スイーツパラダイス",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.sweets-paradise.jp/collaboration/prettychuu?utm_source=rss&utm_medium=rss&utm_campaign=pretty-chuu%25e3%2581%25a8%25e3%2581%25ae%25e3%2582%25b3%25e3%2583%25a9%25e3%2583%259c%25e3%2583%25ac%25e3%2583%25bc%25e3%2582%25b7%25e3%2583%25a7%25e3%2583%25b3%25e3%2582%25ab%25e3%2583%2595%25e3%2582%25a7%25e3%2580%258c%25e3%2583%2597%25e3%2583%25aa%25e3%2583%2581%25e3%2583%25a5%25e3%2583%25bc%25e3%2583%25ac%25e3%2582%25b9",
-  "summary": "アイドルグループ『Pretty Chuu』とのコラボレーションカフェ「プリチューレストラン♡ボナペティ」の開催が決定！ 2026年12月1日(火)から、S-PiCK CAFE(東京）にて開催致します。 ※お客様および従業 […] The post Pretty Chuuとのコラボ",
-  "image": "https://www.sweets-paradise.jp/wp-content/uploads/2026/10/kv_fix_ol_1009_赤衣装.jpg",
-  "addedAt": "2026-10-30T18:47:20.143434+09:00",
-  "scanned": true,
-  "title_ko": "Pretty Chuu와의 콜라보레이션 카페 「프리츄 레스토랑♡ 보나페티」의 개최가 결정!",
-  "summary_ko": "아이돌 그룹 「Pretty Chuu」와의 콜라보레이션 카페 「프리츄 레스토랑♡ 보나페티」의 개최가 결정! 2026년 12월 1일(화)부터 S-PiCK CAFE(도쿄)에서 개최합니다. ※고객 및 종업 […] The post Pretty Chuu와의 콜라보레이션"
- },
- {
   "title": "「THE WORLD OF BIOHAZARD 30周年展」発表会＆内覧会レポート。ドミトレスクの座像や等身大ウェスカーなど，迫力ある立体展示と趣向を凝らした演出が満載",
   "category": "exhibit",
   "source": "4Gamer",
@@ -20004,27 +20627,6 @@
   "scanned": true,
   "title_ko": "강철의 연금술사 × JR 도카이 추천 여행 제2탄 11월 27일부터 개최!",
   "summary_ko": "「강철의 연금술사×황천의 츠가이전」의 개최를 기념한 JR 도카이 「추천여행」의 제2탄 「강철의 연금술사」편이 2026년 11월 27일부터 2027년 1월 10일까지 개최됩니다. 도카이도 신칸센의 차내에서 오리지널 보이스 드라마를 듣고 승차 증명을 신 오사카 관광 안내소 또는 한큐 우메다 본점에서 보면 오리지널 아크리"
- },
- {
-  "title": "TVアニメ『WIND BREAKER』とのコラボレーションカフェ第2弾が開催決定！",
-  "category": "collab",
-  "source": "スイーツパラダイス",
-  "platform": "site",
-  "works": [],
-  "eventDate": "2026-12-01T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.sweets-paradise.jp/collaboration/wb2?utm_source=rss&utm_medium=rss&utm_campaign=tv%25e3%2582%25a2%25e3%2583%258b%25e3%2583%25a1%25e3%2580%258ewind-breaker%25e3%2580%258f%25e3%2581%25a8%25e3%2581%25ae%25e3%2582%25b3%25e3%2583%25a9%25e3%2583%259c%25e3%2583%25ac%25e3%2583%25bc%25e3%2582%25b7%25e3%2583%25a7%25e3%2583%25b3%25e3%2582%25ab%25e3%2583%2595%25e3%2582%25a7%25e7%25ac%25ac2%25e5%25bc%25be",
-  "summary": "2026年12月1日(火)より、TVアニメ『WIND BREAKER』とのコラボレーションカフェ第2弾が開催決定しました！ コラボメニューやノベルティ、スイーツパラダイス限定グッズをお楽しみください♪ ※お客様および従業 […] The post TVアニメ『WIND BREAK",
-  "image": "https://www.sweets-paradise.jp/wp-content/uploads/2026/10/2609_ウィンブレ2_KV_等身_RGB.jpg",
-  "addedAt": "2026-10-30T18:35:11.975292+09:00",
-  "scanned": true,
-  "title_ko": "TV 애니메이션 “WIND BREAKER”와의 콜라보레이션 카페 제2탄이 개최 결정!",
-  "summary_ko": "2026년 12월 1일(화)부터, TV 애니메이션 “WIND BREAKER”와의 콜라보레이션 카페 제2탄이 개최 결정했습니다! 콜라보 메뉴나 참신, 스위트 파라다이스 한정 상품을 즐겨 주세요♪ ※고객 및 종업 […] The post TV 애니메이션 “WIND BREAK"
  },
  {
   "title": "鷹嶺ルイ 1stライブ＠Kanadevia Hall 情報解禁！",
@@ -20807,28 +21409,6 @@
   "image": "https://asset.panora.tokyo/wp-content/uploads/2026/10/28174110/30865-1667-26e789c35227c4c4b8535079b3603dea-1920x1080-1.webp",
   "title_ko": "니지산지가 12/4부터 개최되는 Anime x Game Festival Korea 2026에 출전 스테이지 출연도 결정",
   "summary_ko": "ANYCOLOR 주식회사 「Anime x Game Festival Korea 2026」에 출전 결정! 3SKM(기타미 유정, 치세이, 사카키 네스)가 스테이지 출연, RhyZyGy(카미나가 타이가, 야마다 류이치로)가 오프닝 The post 니지산지가 12/4부터 개최되는 Anime x G"
- },
- {
-  "title": "VTuber専門誌『月刊VTuberスタイル』が3Dライブの制作費用を全額負担　異例の試み",
-  "category": "live",
-  "source": "KAI-YOU",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2026-11-30T23:59",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://kai-you.net/article/96982",
-  "summary": "VTuber専門誌『月刊VTuberスタイル』を刊行する株式会社アプリスタイルが、3Dライブ制作を支援する企画「3Dライブサポートプロジェクト」の開始を発表した。あわせて企画への参加者を募集。応募者の中から最大3名のVTuberを選出し、3Dモデルの制作からライブの実施まで、必要",
-  "image": "https://img.kai-you.net/storage/2026/10/13c8206d-ec60-416a-83aa-ac66ef23bb46/main/Vtuber-style2.webp",
-  "addedAt": "2026-10-28T18:44:21.289206+09:00",
-  "scanned": true,
-  "title_ko": "VTuber 전문지 「월간 VTuber 스타일」이 3D 라이브의 제작 비용을 전액 부담 이례의 시도",
-  "summary_ko": "VTuber 전문지 '월간 VTuber 스타일'을 간행하는 주식회사 앱 스타일이 3D 라이브 제작을 지원하는 기획 '3D 라이브 지원 프로젝트'의 시작을 발표했다. 아울러 기획에의 참가자를 모집. 응모자 중에서 최대 3명의 VTuber를 선출하여 3D 모델 제작부터 라이브 실시까지 필요",
-  "ps": true
  },
  {
   "title": "「にじさんじ」が2026年12月4日(金)から開催されるAnime x Game Festival Korea 2026に出展決定！ステージ出演も決定！",
