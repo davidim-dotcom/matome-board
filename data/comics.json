@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-01T14:41:23.747948+09:00",
+ "updated": "2026-12-02T15:53:50.813730+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1170,7 +1170,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c66be24012af8ff320a599297584f462dceac7f7dfbab8627b8624acbb034fa0ac62c5b05fdbc019",
-   "seenTo": 7331614,
+   "seenTo": 7347419,
    "coverNo": "comic_new6/7306327",
    "updatedAt": "2026-11-29T18:57"
   },
@@ -2044,16 +2044,36 @@
      "no": 7332804,
      "title": "번역) 나니와 금융도 172~173화",
      "date": "2026-12-01T14:34"
+    },
+    {
+     "no": 7341740,
+     "title": "번역) 나니와 금융도 174화",
+     "date": "2026-12-02T01:49"
+    },
+    {
+     "no": 7345762,
+     "title": "번역) 나니와 금융도 175화",
+     "date": "2026-12-02T10:55"
+    },
+    {
+     "no": 7346330,
+     "title": "번역) 나니와 금융도 174~107화",
+     "date": "2026-12-02T11:57"
+    },
+    {
+     "no": 7347419,
+     "title": "번역) 나니와 금융도 176~177화",
+     "date": "2026-12-02T13:22"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747f8454043232c0f5726dad6a445394088d2e5d7fc38b293db69745d09be738aea617a46b0846d5",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747c845404cc84d414f07db83bf6cff9032e233460a9865415580431ba27d6adaed4a637c358913f",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7331614,
-   "coverNo": "comic_new6/7332804",
-   "updatedAt": "2026-12-01T14:34"
+   "seenTo": 7347419,
+   "coverNo": "comic_new6/7347419",
+   "updatedAt": "2026-12-02T13:22"
   },
   {
    "id": "닌자슬레이어|",
@@ -5702,7 +5722,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-01T14:42",
+   "updatedAt": "2026-12-02T15:55",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7431,7 +7451,10 @@
   7316246,
   7317857,
   7326209,
-  7331614
+  7331614,
+  7341740,
+  7345762,
+  7347419
  ],
  "bad": [
   "comic_new6/6742384",
