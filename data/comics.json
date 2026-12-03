@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-02T15:53:50.813730+09:00",
+ "updated": "2026-12-03T20:14:50.780433+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1166,13 +1166,18 @@
      "no": 7306327,
      "title": "번역) 호리데이 야스미 트위터 모음 247",
      "date": "2026-11-29T18:57"
+    },
+    {
+     "no": 7353127,
+     "title": "번역) 호리데이 야스미 트위터 모음 248",
+     "date": "2026-12-02T20:39"
     }
    ],
    "rec": 251,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921229e767784544ce49f008a9c09a28f54c66be24012af8ff320a599297584f462dceac7f7dfbab8627b8624acbb034fa0ac62c5b05fdbc019",
-   "seenTo": 7347419,
-   "coverNo": "comic_new6/7306327",
-   "updatedAt": "2026-11-29T18:57"
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747c845404cc84d414f07db83bf6cef80f2e2233cf91d42d7b8cf6f12d20b83dd173bb7f5b2027465a1d36ad32284e44cccc9a48c1b6",
+   "seenTo": 7368443,
+   "coverNo": "comic_new6/7353127",
+   "updatedAt": "2026-12-02T20:39"
   },
   {
    "id": "나니와금융도|",
@@ -2064,16 +2069,31 @@
      "no": 7347419,
      "title": "번역) 나니와 금융도 176~177화",
      "date": "2026-12-02T13:22"
+    },
+    {
+     "no": 7357358,
+     "title": "번역) 나니와 금융도 178화",
+     "date": "2026-12-03T01:52"
+    },
+    {
+     "no": 7362257,
+     "title": "번역) 나니와 금융도 179화",
+     "date": "2026-12-03T11:53"
+    },
+    {
+     "no": 7364276,
+     "title": "번역) 나니와 금융도 180~181화",
+     "date": "2026-12-03T14:04"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747c845404cc84d414f07db83bf6cff9032e233460a9865415580431ba27d6adaed4a637c358913f",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747d84548a2737e909cd66c68c9c75ce34510f7ef9e8f0d4160c8dff94d93d63d2918cc52f2fa86f",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7347419,
-   "coverNo": "comic_new6/7347419",
-   "updatedAt": "2026-12-02T13:22"
+   "seenTo": 7368443,
+   "coverNo": "comic_new6/7364276",
+   "updatedAt": "2026-12-03T14:04"
   },
   {
    "id": "닌자슬레이어|",
@@ -3615,10 +3635,16 @@
      "u": "https://m.dcinside.com/mini/yukiyogo/258"
     },
     {
-     "no": 295,
-     "g": "yukiyogo",
-     "title": "단행본 1~5권 권말 부록 모음",
-     "u": "https://m.dcinside.com/mini/yukiyogo/295"
+     "no": 0,
+     "g": "",
+     "title": "광고 문의",
+     "u": "https://ads.naver.com/sa"
+    },
+    {
+     "no": 0,
+     "g": "",
+     "title": "광고 문의",
+     "u": "https://ads.naver.com/sa"
     }
    ],
    "rec": 0,
@@ -5712,17 +5738,19 @@
        "vol": "",
        "eps": [
         {
-         "label": "단행본 1~5권 권말 부록 모음",
-         "u": "https://m.dcinside.com/mini/yukiyogo/295",
-         "g": "yukiyogo",
-         "no": 295
+         "label": "광고 문의",
+         "u": "https://ads.naver.com/sa"
+        },
+        {
+         "label": "광고 문의",
+         "u": "https://ads.naver.com/sa"
         }
        ]
       }
      ]
     }
    ],
-   "updatedAt": "2026-12-02T15:55",
+   "updatedAt": "2026-12-03T20:16",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7254,12 +7282,6 @@
      "n": 0,
      "t": "2026-10-23"
     },
-    "https://m.dcinside.com/mini/yukiyogo/295": {
-     "u": "https://m.dcinside.com/mini/yukiyogo/295",
-     "ok": true,
-     "n": 0,
-     "t": "2026-10-23"
-    },
     "https://m.dcinside.com/mini/yukiyogo/371": {
      "u": "https://m.dcinside.com/board/comic_new6/7188169",
      "ok": true,
@@ -7454,7 +7476,11 @@
   7331614,
   7341740,
   7345762,
-  7347419
+  7347419,
+  7353127,
+  7357358,
+  7362257,
+  7364276
  ],
  "bad": [
   "comic_new6/6742384",
