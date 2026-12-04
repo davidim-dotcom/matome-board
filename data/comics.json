@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-03T20:14:50.780433+09:00",
+ "updated": "2026-12-04T17:46:23.476162+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1175,7 +1175,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747c845404cc84d414f07db83bf6cef80f2e2233cf91d42d7b8cf6f12d20b83dd173bb7f5b2027465a1d36ad32284e44cccc9a48c1b6",
-   "seenTo": 7368443,
+   "seenTo": 7380201,
    "coverNo": "comic_new6/7353127",
    "updatedAt": "2026-12-02T20:39"
   },
@@ -2084,16 +2084,41 @@
      "no": 7364276,
      "title": "번역) 나니와 금융도 180~181화",
      "date": "2026-12-03T14:04"
+    },
+    {
+     "no": 7373361,
+     "title": "번역) 나니와 금융도 182화",
+     "date": "2026-12-04T01:40"
+    },
+    {
+     "no": 7377474,
+     "title": "번역) 나니와 금융도 183화",
+     "date": "2026-12-04T11:12"
+    },
+    {
+     "no": 7377789,
+     "title": "번역) 나니와 금융도 184화",
+     "date": "2026-12-04T11:48"
+    },
+    {
+     "no": 7378290,
+     "title": "번역) 나니와 금융도 185화",
+     "date": "2026-12-04T12:37"
+    },
+    {
+     "no": 7379473,
+     "title": "번역) 나니와 금융도 186화",
+     "date": "2026-12-04T14:15"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747d84548a2737e909cd66c68c9c75ce34510f7ef9e8f0d4160c8dff94d93d63d2918cc52f2fa86f",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747a8454ad097054aa21c31ffcea75e1ff93ef7f141a45ef711084546135ce6f24e8c1176e3044ff",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7368443,
-   "coverNo": "comic_new6/7364276",
-   "updatedAt": "2026-12-03T14:04"
+   "seenTo": 7380201,
+   "coverNo": "comic_new6/7379473",
+   "updatedAt": "2026-12-04T14:15"
   },
   {
    "id": "닌자슬레이어|",
@@ -5750,7 +5775,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-03T20:16",
+   "updatedAt": "2026-12-04T17:47",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7480,7 +7505,12 @@
   7353127,
   7357358,
   7362257,
-  7364276
+  7364276,
+  7373361,
+  7377474,
+  7377789,
+  7378290,
+  7379473
  ],
  "bad": [
   "comic_new6/6742384",
