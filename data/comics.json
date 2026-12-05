@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-05T20:50:25.929978+09:00",
+ "updated": "2026-12-06T07:18:31.889565+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1175,7 +1175,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e747c845404cc84d414f07db83bf6cef80f2e2233cf91d42d7b8cf6f12d20b83dd173bb7f5b2027465a1d36ad32284e44cccc9a48c1b6",
-   "seenTo": 7396050,
+   "seenTo": 7403969,
    "coverNo": "comic_new6/7353127",
    "updatedAt": "2026-12-02T20:39"
   },
@@ -2146,7 +2146,7 @@
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7396050,
+   "seenTo": 7403969,
    "coverNo": "comic_new6/7393805",
    "updatedAt": "2026-12-05T13:59"
   },
@@ -5805,7 +5805,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-05T20:51",
+   "updatedAt": "2026-12-06T07:19",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
