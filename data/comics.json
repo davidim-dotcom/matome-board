@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-07T07:23:19.590885+09:00",
+ "updated": "2026-12-07T22:06:12.627276+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1180,7 +1180,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b28a3f0282c73f1f22f63bb6cd96f9e903d1e2d5cefcf138bacab3447a17307ed34a650dd2b8a2b03",
-   "seenTo": 7418805,
+   "seenTo": 7426700,
    "coverNo": "comic_new6/7415560",
    "updatedAt": "2026-12-07T00:13"
   },
@@ -2159,16 +2159,31 @@
      "no": 7415729,
      "title": "번역) 나니와 금융도 194화",
      "date": "2026-12-07T00:28"
+    },
+    {
+     "no": 7420628,
+     "title": "번역) 나니와 금융도 195화",
+     "date": "2026-12-07T11:22"
+    },
+    {
+     "no": 7421671,
+     "title": "번역) 나니와 금융도 196화(반자이 챈트 중점!)",
+     "date": "2026-12-07T13:08"
+    },
+    {
+     "no": 7422737,
+     "title": "번역) 나니와 금융도 197화",
+     "date": "2026-12-07T14:57"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b28a6fe282372fe15ed5312531716d42316153ad5fc7ff760c5e8",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b29a2f02d23764ada66300d684bf2c6f7e8e7dfb05b91483b8c47",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7418805,
-   "coverNo": "comic_new6/7415729",
-   "updatedAt": "2026-12-07T00:28"
+   "seenTo": 7426700,
+   "coverNo": "comic_new6/7422737",
+   "updatedAt": "2026-12-07T14:57"
   },
   {
    "id": "닌자슬레이어|",
@@ -3290,10 +3305,82 @@
      "u": "https://m.dcinside.com/board/comic_new6/1629660"
     },
     {
+     "no": 314,
+     "g": "yukiyogo",
+     "title": "날라차기vs치매 #4",
+     "u": "https://m.dcinside.com/mini/yukiyogo/314"
+    },
+    {
+     "no": 316,
+     "g": "yukiyogo",
+     "title": "날라차기vs치매 #5",
+     "u": "https://m.dcinside.com/mini/yukiyogo/316"
+    },
+    {
+     "no": 318,
+     "g": "yukiyogo",
+     "title": "날라차기vs치매 #6",
+     "u": "https://m.dcinside.com/mini/yukiyogo/318"
+    },
+    {
+     "no": 320,
+     "g": "yukiyogo",
+     "title": "날라차기vs치매 #7",
+     "u": "https://m.dcinside.com/mini/yukiyogo/320"
+    },
+    {
+     "no": 322,
+     "g": "yukiyogo",
+     "title": "날라차기vs치매 #8",
+     "u": "https://m.dcinside.com/mini/yukiyogo/322"
+    },
+    {
+     "no": 324,
+     "g": "yukiyogo",
+     "title": "클론야쿠자는 전기할망구의 꿈을 꾸는가 #1",
+     "u": "https://m.dcinside.com/mini/yukiyogo/324"
+    },
+    {
+     "no": 326,
+     "g": "yukiyogo",
+     "title": "클론야쿠자는 전기할망구의 꿈을 꾸는가 #1",
+     "u": "https://m.dcinside.com/mini/yukiyogo/326"
+    },
+    {
+     "no": 327,
+     "g": "yukiyogo",
+     "title": "클론야쿠자는 전기할망구의 꿈을 꾸는가 #1",
+     "u": "https://m.dcinside.com/mini/yukiyogo/327"
+    },
+    {
+     "no": 333,
+     "g": "yukiyogo",
+     "title": "클론야쿠자는 전기할망구의 꿈을 꾸는가 #1",
+     "u": "https://m.dcinside.com/mini/yukiyogo/333"
+    },
+    {
+     "no": 340,
+     "g": "yukiyogo",
+     "title": "클론야쿠자는 전기할망구의 꿈을 꾸는가 #2",
+     "u": "https://m.dcinside.com/mini/yukiyogo/340"
+    },
+    {
+     "no": 346,
+     "g": "yukiyogo",
+     "title": "케지메 #3",
+     "u": "https://m.dcinside.com/mini/yukiyogo/346"
+    },
+    {
      "no": 347,
      "g": "yukiyogo",
      "title": "케지메 #3",
      "u": "https://m.dcinside.com/board/comic_new6/3088267"
+    },
+    {
+     "no": 348,
+     "g": "yukiyogo",
+     "title": "케지메 #4",
+     "u": "https://m.dcinside.com/mini/yukiyogo/348"
     },
     {
      "no": 349,
@@ -3302,10 +3389,22 @@
      "u": "https://m.dcinside.com/board/comic_new6/3625648"
     },
     {
+     "no": 350,
+     "g": "yukiyogo",
+     "title": "케지메 #5",
+     "u": "https://m.dcinside.com/mini/yukiyogo/350"
+    },
+    {
      "no": 351,
      "g": "yukiyogo",
      "title": "케지메 #5",
      "u": "https://m.dcinside.com/board/comic_new6/4141585"
+    },
+    {
+     "no": 352,
+     "g": "yukiyogo",
+     "title": "케지메 #6",
+     "u": "https://m.dcinside.com/mini/yukiyogo/352"
     },
     {
      "no": 353,
@@ -3314,10 +3413,22 @@
      "u": "https://m.dcinside.com/board/comic_new6/4473840"
     },
     {
+     "no": 354,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #1",
+     "u": "https://m.dcinside.com/mini/yukiyogo/354"
+    },
+    {
      "no": 355,
      "g": "yukiyogo",
      "title": "헬 온 어스 #1",
      "u": "https://m.dcinside.com/board/comic_new6/5069120"
+    },
+    {
+     "no": 357,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #2",
+     "u": "https://m.dcinside.com/mini/yukiyogo/357"
     },
     {
      "no": 358,
@@ -3326,16 +3437,34 @@
      "u": "https://m.dcinside.com/board/comic_new6/5446194"
     },
     {
+     "no": 360,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #3",
+     "u": "https://m.dcinside.com/mini/yukiyogo/360"
+    },
+    {
      "no": 361,
      "g": "yukiyogo",
      "title": "헬 온 어스 #3",
      "u": "https://m.dcinside.com/board/comic_new6/5875038"
     },
     {
+     "no": 363,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #4",
+     "u": "https://m.dcinside.com/mini/yukiyogo/363"
+    },
+    {
      "no": 364,
      "g": "yukiyogo",
      "title": "헬 온 어스 #4",
      "u": "https://m.dcinside.com/board/comic_new6/6273829"
+    },
+    {
+     "no": 365,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #5",
+     "u": "https://m.dcinside.com/mini/yukiyogo/365"
     },
     {
      "no": 371,
@@ -5229,14 +5358,98 @@
        ]
       },
       {
+       "name": "날라차기vs치매",
+       "vol": "",
+       "eps": [
+        {
+         "label": "#4",
+         "u": "https://m.dcinside.com/mini/yukiyogo/314",
+         "g": "yukiyogo",
+         "no": 314
+        },
+        {
+         "label": "#5",
+         "u": "https://m.dcinside.com/mini/yukiyogo/316",
+         "g": "yukiyogo",
+         "no": 316
+        },
+        {
+         "label": "#6",
+         "u": "https://m.dcinside.com/mini/yukiyogo/318",
+         "g": "yukiyogo",
+         "no": 318
+        },
+        {
+         "label": "#7",
+         "u": "https://m.dcinside.com/mini/yukiyogo/320",
+         "g": "yukiyogo",
+         "no": 320
+        },
+        {
+         "label": "#8",
+         "u": "https://m.dcinside.com/mini/yukiyogo/322",
+         "g": "yukiyogo",
+         "no": 322
+        }
+       ]
+      },
+      {
+       "name": "클론야쿠자는 전기할망구의 꿈을 꾸는가",
+       "vol": "",
+       "eps": [
+        {
+         "label": "#1",
+         "u": "https://m.dcinside.com/mini/yukiyogo/324",
+         "g": "yukiyogo",
+         "no": 324
+        },
+        {
+         "label": "#1",
+         "u": "https://m.dcinside.com/mini/yukiyogo/326",
+         "g": "yukiyogo",
+         "no": 326
+        },
+        {
+         "label": "#1",
+         "u": "https://m.dcinside.com/mini/yukiyogo/327",
+         "g": "yukiyogo",
+         "no": 327
+        },
+        {
+         "label": "#1",
+         "u": "https://m.dcinside.com/mini/yukiyogo/333",
+         "g": "yukiyogo",
+         "no": 333
+        },
+        {
+         "label": "#2",
+         "u": "https://m.dcinside.com/mini/yukiyogo/340",
+         "g": "yukiyogo",
+         "no": 340
+        }
+       ]
+      },
+      {
        "name": "케지메",
        "vol": "",
        "eps": [
         {
          "label": "#3",
+         "u": "https://m.dcinside.com/mini/yukiyogo/346",
+         "g": "yukiyogo",
+         "no": 346
+        },
+        {
+         "label": "#3",
          "u": "https://m.dcinside.com/board/comic_new6/3088267",
          "g": "yukiyogo",
          "no": 347
+        },
+        {
+         "label": "#4",
+         "u": "https://m.dcinside.com/mini/yukiyogo/348",
+         "g": "yukiyogo",
+         "no": 348
         },
         {
          "label": "#4",
@@ -5246,9 +5459,21 @@
         },
         {
          "label": "#5",
+         "u": "https://m.dcinside.com/mini/yukiyogo/350",
+         "g": "yukiyogo",
+         "no": 350
+        },
+        {
+         "label": "#5",
          "u": "https://m.dcinside.com/board/comic_new6/4141585",
          "g": "yukiyogo",
          "no": 351
+        },
+        {
+         "label": "#6",
+         "u": "https://m.dcinside.com/mini/yukiyogo/352",
+         "g": "yukiyogo",
+         "no": 352
         },
         {
          "label": "#6",
@@ -5264,9 +5489,21 @@
        "eps": [
         {
          "label": "#1",
+         "u": "https://m.dcinside.com/mini/yukiyogo/354",
+         "g": "yukiyogo",
+         "no": 354
+        },
+        {
+         "label": "#1",
          "u": "https://m.dcinside.com/board/comic_new6/5069120",
          "g": "yukiyogo",
          "no": 355
+        },
+        {
+         "label": "#2",
+         "u": "https://m.dcinside.com/mini/yukiyogo/357",
+         "g": "yukiyogo",
+         "no": 357
         },
         {
          "label": "#2",
@@ -5276,15 +5513,33 @@
         },
         {
          "label": "#3",
+         "u": "https://m.dcinside.com/mini/yukiyogo/360",
+         "g": "yukiyogo",
+         "no": 360
+        },
+        {
+         "label": "#3",
          "u": "https://m.dcinside.com/board/comic_new6/5875038",
          "g": "yukiyogo",
          "no": 361
         },
         {
          "label": "#4",
+         "u": "https://m.dcinside.com/mini/yukiyogo/363",
+         "g": "yukiyogo",
+         "no": 363
+        },
+        {
+         "label": "#4",
          "u": "https://m.dcinside.com/board/comic_new6/6273829",
          "g": "yukiyogo",
          "no": 364
+        },
+        {
+         "label": "#5",
+         "u": "https://m.dcinside.com/mini/yukiyogo/365",
+         "g": "yukiyogo",
+         "no": 365
         },
         {
          "label": "#6",
@@ -5825,7 +6080,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-07T07:24",
+   "updatedAt": "2026-12-07T22:08",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7362,6 +7617,120 @@
      "ok": true,
      "n": 0,
      "t": "2026-11-21"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/314": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/314",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/316": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/316",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/318": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/318",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/320": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/320",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/322": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/322",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/324": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/324",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/326": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/326",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/327": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/327",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/333": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/333",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/340": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/340",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/346": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/346",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/348": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/348",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/350": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/350",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/352": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/352",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/354": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/354",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/357": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/357",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/360": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/360",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/363": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/363",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/365": {
+     "u": "https://m.dcinside.com/mini/yukiyogo/365",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-07"
     }
    }
   }
@@ -7568,7 +7937,10 @@
   7407212,
   7409904,
   7415560,
-  7415729
+  7415729,
+  7420628,
+  7421671,
+  7422737
  ],
  "bad": [
   "comic_new6/6742384",
