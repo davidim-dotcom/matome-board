@@ -1,7 +1,7 @@
 {
  "season": "2026-autumn",
  "name": "2026년 가을 애니",
- "src": "AniList 방영 정보 (12/7 기준)",
+ "src": "AniList 방영 정보 (12/8 기준)",
  "list": [
   {
    "t": "ONE PIECE",
@@ -13,7 +13,7 @@
    "pv": "",
    "site": "https://one-piece.com/",
    "x": "Eiichiro_Staff",
-   "w": 775663
+   "w": 775930
   },
   {
    "t": "薬屋のひとりごと 第3期",
@@ -61,7 +61,7 @@
    "pv": "",
    "site": "https://www.ytv.co.jp/conan/",
    "x": "conan_anime1000",
-   "w": 82101
+   "w": 82129
   },
   {
    "t": "追放された転生重騎士はゲーム知識で無双する",
@@ -446,7 +446,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/shinchan/",
    "x": "crayon_official",
-   "w": 20578
+   "w": 20582
   },
   {
    "t": "朱色の仮面",
@@ -700,7 +700,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/doraemon/",
    "x": "doraemonChannel",
-   "w": 8188
+   "w": 8190
   },
   {
    "t": "恐怖コレクター",
@@ -917,7 +917,7 @@
    "pv": "",
    "site": "http://www.sazaesan.jp/",
    "x": "sazaesan68",
-   "w": 2588
+   "w": 2590
   },
   {
    "t": "忍たま乱太郎",
@@ -989,7 +989,7 @@
    "pv": "",
    "site": "http://chibimaru.tv/",
    "x": "tweet_maruko",
-   "w": 1926
+   "w": 1925
   },
   {
    "t": "リラックマ",
