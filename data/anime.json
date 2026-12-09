@@ -1,7 +1,7 @@
 {
  "season": "2026-autumn",
  "name": "2026년 가을 애니",
- "src": "AniList 방영 정보 (12/9 기준)",
+ "src": "AniList 방영 정보 (12/10 기준)",
  "list": [
   {
    "t": "ONE PIECE",
@@ -13,7 +13,7 @@
    "pv": "",
    "site": "https://one-piece.com/",
    "x": "Eiichiro_Staff",
-   "w": 776164
+   "w": 776429
   },
   {
    "t": "薬屋のひとりごと 第3期",
@@ -25,7 +25,7 @@
    "pv": "https://www.youtube.com/watch?v=YvNvvUeCztE",
    "site": "https://kusuriyanohitorigoto.jp/season3/",
    "x": "kusuriya_PR",
-   "w": 121559
+   "w": 121892
   },
   {
    "t": "ブラッククローバー 第2期",
@@ -37,7 +37,7 @@
    "pv": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
    "site": "http://bclover.jp/",
    "x": "bclover_PR",
-   "w": 118401
+   "w": 118692
   },
   {
    "t": "テムパル～アイテムの力～",
@@ -49,7 +49,7 @@
    "pv": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
    "site": "https://tempal-anime.net/",
    "x": "tempal_anime",
-   "w": 83710
+   "w": 84671
   },
   {
    "t": "名探偵コナン",
@@ -61,7 +61,7 @@
    "pv": "",
    "site": "https://www.ytv.co.jp/conan/",
    "x": "conan_anime1000",
-   "w": 82148
+   "w": 82185
   },
   {
    "t": "追放された転生重騎士はゲーム知識で無双する",
@@ -73,7 +73,7 @@
    "pv": "https://www.youtube.com/watch?v=uC13b3_8riU",
    "site": "https://sh-anime.shochiku.co.jp/jukishi-anime/",
    "x": "jukishi_anime",
-   "w": 81323
+   "w": 81459
   },
   {
    "t": "ホタルの嫁入り",
@@ -85,7 +85,7 @@
    "pv": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
    "site": "https://hotaru-anime.com/",
    "x": "hotaru_anime_pr",
-   "w": 65620
+   "w": 66053
   },
   {
    "t": "生徒会にも穴はある！",
@@ -97,7 +97,7 @@
    "pv": "https://www.youtube.com/watch?v=VTRVLnzhl90",
    "site": "https://nama-anaru.com/",
    "x": "nama_anaru",
-   "w": 62496
+   "w": 62896
   },
   {
    "t": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
@@ -109,7 +109,7 @@
    "pv": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
    "site": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/",
    "x": "chi_fuyo",
-   "w": 60215
+   "w": 60804
   },
   {
    "t": "転生したら剣でした 第2期",
@@ -121,7 +121,7 @@
    "pv": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
    "site": "https://tenken-anime.com/",
    "x": "tenken_official",
-   "w": 59540
+   "w": 59617
   },
   {
    "t": "アオのハコ Season２",
@@ -133,7 +133,7 @@
    "pv": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
    "site": "https://aonohako-anime.com/",
    "x": "aonohako_PR",
-   "w": 57067
+   "w": 57226
   },
   {
    "t": "氷の城壁 第2期",
@@ -145,7 +145,7 @@
    "pv": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
    "site": "https://korinojoheki-pr.com/",
    "x": "korinojoheki_pr",
-   "w": 45087
+   "w": 45257
   },
   {
    "t": "東京リベンジャーズ 三天戦争編",
@@ -157,19 +157,7 @@
    "pv": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
    "site": "https://tokyo-revengers-anime.com/",
    "x": "anime_toman",
-   "w": 42863
-  },
-  {
-   "t": "帰還者の魔法は特別です 第2期",
-   "d": 3,
-   "tm": "24:45",
-   "st": "フジテレビ「＋Ultra」ほか",
-   "s": "2026-10-08",
-   "r": 18,
-   "pv": "https://www.youtube.com/watch?v=YBWOrQCB9r0",
-   "site": "https://returners-magic.com/",
-   "x": "returners_magic",
-   "w": 38795
+   "w": 42953
   },
   {
    "t": "どうも、好きな人に惚れ薬を依頼された魔女です。",
@@ -177,11 +165,23 @@
    "tm": "21:30",
    "st": "MBSほか",
    "s": "2026-10-05",
-   "r": 19,
+   "r": 18,
    "pv": "https://www.youtube.com/watch?v=hGRtocAh3iw",
    "site": "https://horemajo-anime.com/",
    "x": "horemajo_anime",
-   "w": 38658
+   "w": 38966
+  },
+  {
+   "t": "帰還者の魔法は特別です 第2期",
+   "d": 3,
+   "tm": "24:45",
+   "st": "フジテレビ「＋Ultra」ほか",
+   "s": "2026-10-08",
+   "r": 19,
+   "pv": "https://www.youtube.com/watch?v=YBWOrQCB9r0",
+   "site": "https://returners-magic.com/",
+   "x": "returners_magic",
+   "w": 38880
   },
   {
    "t": "凶乱令嬢ニア・リストン",
@@ -193,7 +193,7 @@
    "pv": "https://www.youtube.com/watch?v=gxG4vntLtbk",
    "site": "https://kyoranreijo-pr.com/",
    "x": "kyoranreijo_pr",
-   "w": 36312
+   "w": 36665
   },
   {
    "t": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
@@ -205,7 +205,7 @@
    "pv": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
    "site": "https://saikyosoubi.com/",
    "x": "saikyosoubi",
-   "w": 35218
+   "w": 35373
   },
   {
    "t": "ダークサモナーとデキている",
@@ -217,7 +217,7 @@
    "pv": "https://www.youtube.com/watch?v=-YCols5lYow",
    "site": "http://darksummoner.deregula.com/",
    "x": "dksummon_anime",
-   "w": 34712
+   "w": 34850
   },
   {
    "t": "ドラゴンボール超 ビルス",
@@ -229,7 +229,7 @@
    "pv": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
    "site": "https://dragonball-super.com/",
    "x": "DB_anime_info",
-   "w": 34499
+   "w": 34580
   },
   {
    "t": "転生貴族、鑑定スキルで成り上がる 第3期",
@@ -241,7 +241,7 @@
    "pv": "https://www.youtube.com/watch?v=8_Lxr7vO9l0",
    "site": "https://kanteiskill.com/",
    "x": "kanteiskill",
-   "w": 33742
+   "w": 33857
   },
   {
    "t": "貸した魔力は【リボ払い】で強制徴収",
@@ -253,7 +253,7 @@
    "pv": "https://www.youtube.com/watch?v=kXqx3rFSkxc",
    "site": "https://revo-anime.com",
    "x": "revo_anime",
-   "w": 31143
+   "w": 31270
   },
   {
    "t": "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる",
@@ -265,7 +265,7 @@
    "pv": "https://www.youtube.com/watch?v=XqrBfyUNYZs",
    "site": "https://majieku.com/",
    "x": "Majieku_anime",
-   "w": 30551
+   "w": 30666
   },
   {
    "t": "アオアシ 第2期",
@@ -277,7 +277,7 @@
    "pv": "https://www.youtube.com/watch?v=phKPnPXm74c",
    "site": "https://aoashi-pr.com/",
    "x": "aoashi_pr",
-   "w": 30483
+   "w": 30561
   },
   {
    "t": "信者ゼロの女神サマと始める異世界攻略",
@@ -289,7 +289,7 @@
    "pv": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
    "site": "https://zero-believers-anime.com/",
    "x": "zero_believers",
-   "w": 28734
+   "w": 28969
   },
   {
    "t": "探偵はもう、死んでいる。Season2",
@@ -301,7 +301,7 @@
    "pv": "https://www.youtube.com/watch?v=8AnNxEp733c",
    "site": "https://tanmoshi-anime.jp/Season2/",
    "x": "tanteiwamou_",
-   "w": 28346
+   "w": 28385
   },
   {
    "t": "野生のラスボスが現れた！ 第2期",
@@ -313,19 +313,7 @@
    "pv": "https://www.youtube.com/watch?v=LyDMSUR6_Q8",
    "site": "https://lastboss-anime.com/",
    "x": "lastboss_anime",
-   "w": 27638
-  },
-  {
-   "t": "転生ゴブリンだけど質問ある？",
-   "d": 1,
-   "tm": "22:00",
-   "st": "TOKYO MX・BS11ほか",
-   "s": "2026-10-05",
-   "r": 34,
-   "pv": "https://www.youtube.com/watch?v=ynr8tFWrK4c",
-   "site": "https://tengobu-anime.com/",
-   "x": "tengobu_anime",
-   "w": 26559
+   "w": 27823
   },
   {
    "t": "塩対応の佐藤さんが俺にだけ甘い",
@@ -333,11 +321,23 @@
    "tm": "22:00",
    "st": "TOKYO MXほか",
    "s": "2026-10-06",
-   "r": 35,
+   "r": 34,
    "pv": "https://www.youtube.com/watch?v=8XgKVzuLmJw",
    "site": "https://shioama-anime.com",
    "x": "shioamaofficial",
-   "w": 26555
+   "w": 26760
+  },
+  {
+   "t": "転生ゴブリンだけど質問ある？",
+   "d": 1,
+   "tm": "22:00",
+   "st": "TOKYO MX・BS11ほか",
+   "s": "2026-10-05",
+   "r": 35,
+   "pv": "https://www.youtube.com/watch?v=ynr8tFWrK4c",
+   "site": "https://tengobu-anime.com/",
+   "x": "tengobu_anime",
+   "w": 26734
   },
   {
    "t": "PSYREN -サイレン-",
@@ -349,7 +349,7 @@
    "pv": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
    "site": "https://psyren-anime.com/",
    "x": "PSYREN_official",
-   "w": 26345
+   "w": 26529
   },
   {
    "t": "世界最強の魔女、始めました",
@@ -361,7 +361,7 @@
    "pv": "https://www.youtube.com/watch?v=snJZD9vxfHY",
    "site": "https://sekamajo-anime.com/",
    "x": "sekamajo_anime",
-   "w": 26269
+   "w": 26353
   },
   {
    "t": "冰剣の魔術師が世界を統べるⅡ",
@@ -373,7 +373,7 @@
    "pv": "https://www.youtube.com/watch?v=oxkxyAcKv2g",
    "site": "https://hyouken-anime.com/",
    "x": "hyouken_pr",
-   "w": 26078
+   "w": 26131
   },
   {
    "t": "ポケットモンスター (2023)",
@@ -385,7 +385,7 @@
    "pv": "https://www.youtube.com/watch?v=_c_hMehCORQ",
    "site": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/",
    "x": "anipoke_PR",
-   "w": 25300
+   "w": 25306
   },
   {
    "t": "桃源暗鬼 日光・華厳の滝編",
@@ -397,7 +397,7 @@
    "pv": "https://www.youtube.com/watch?v=upBWYExYoYc",
    "site": "https://tougenanki-anime-global.com/",
    "x": "tougenanki_anm",
-   "w": 24487
+   "w": 24550
   },
   {
    "t": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜",
@@ -409,7 +409,7 @@
    "pv": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
    "site": "https://romelia-senki.com/",
    "x": "romelia_senki",
-   "w": 23454,
+   "w": 23579,
    "rd": 6
   },
   {
@@ -422,7 +422,7 @@
    "pv": "https://www.youtube.com/watch?v=9oBywQ403ZA",
    "site": "https://daiseijo-anime.com/",
    "x": "daiseijo_anime",
-   "w": 22471
+   "w": 22527
   },
   {
    "t": "FX戦士くるみちゃん",
@@ -434,7 +434,7 @@
    "pv": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
    "site": "https://fxkurumi-info.com/",
    "x": "fxkurumi_info",
-   "w": 21449
+   "w": 21482
   },
   {
    "t": "クレヨンしんちゃん",
@@ -446,7 +446,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/shinchan/",
    "x": "crayon_official",
-   "w": 20589
+   "w": 20590
   },
   {
    "t": "朱色の仮面",
@@ -458,7 +458,7 @@
    "pv": "https://www.youtube.com/watch?v=iX4N-Z5Hbxw",
    "site": "https://the-vermilion-mask.com/",
    "x": "vermilion_PR",
-   "w": 20409
+   "w": 20470
   },
   {
    "t": "らんま1/2 (2024) 第3期",
@@ -470,7 +470,7 @@
    "pv": "https://www.youtube.com/watch?v=dbe8esPSfYI",
    "site": "https://ranma-pr.com/",
    "x": "ranma_pr",
-   "w": 19974
+   "w": 20008
   },
   {
    "t": "とある暗部の少女共棲",
@@ -482,7 +482,7 @@
    "pv": "https://www.youtube.com/watch?v=NNHxQJgZdbQ",
    "site": "https://toaru-project.com/item/",
    "x": "toaru_project",
-   "w": 19518
+   "w": 19567
   },
   {
    "t": "千歳くんはラムネ瓶のなか 2クール",
@@ -494,7 +494,7 @@
    "pv": "https://www.youtube.com/watch?v=8RHh2AyKRfY",
    "site": "https://chiramune.com/",
    "x": "anime_chiramune",
-   "w": 18494
+   "w": 18590
   },
   {
    "t": "佐々木とピーちゃん シーズン２",
@@ -506,7 +506,7 @@
    "pv": "https://www.youtube.com/watch?v=gY0hpk9E7p8",
    "site": "https://sasapi-anime.com/",
    "x": "sasaki_pichan",
-   "w": 17591
+   "w": 17615
   },
   {
    "t": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
@@ -518,7 +518,7 @@
    "pv": "https://www.youtube.com/watch?v=e41RGxVwJRs",
    "site": "https://yowaki-max-anime.com/",
    "x": "yowaki_max",
-   "w": 16280
+   "w": 16360
   },
   {
    "t": "彼女の友達",
@@ -530,7 +530,7 @@
    "pv": "https://www.youtube.com/watch?v=E-stx_wwVSs",
    "site": "https://kanojo-no-tomodachi.deregula.com/",
    "x": "kanotomo_anime",
-   "w": 15884
+   "w": 15948
   },
   {
    "t": "ホロのぐらふぃてぃ",
@@ -551,11 +551,11 @@
    "tm": "21:00",
    "st": "Amazon Prime Video",
    "s": "2026-11-06",
-   "r": 58,
+   "r": 59,
    "pv": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
    "site": "https://demonscrest-anime.com/",
    "x": "demonscrestPR",
-   "w": 14728,
+   "w": 14771,
    "rd": 5
   },
   {
@@ -568,7 +568,7 @@
    "pv": "https://www.youtube.com/watch?v=P927_ZvgUUg",
    "site": "https://uchioto-anime.com/",
    "x": "uchioto_anime",
-   "w": 14602
+   "w": 14625
   },
   {
    "t": "#ゾンビさがしてます",
@@ -580,7 +580,7 @@
    "pv": "https://www.youtube.com/watch?v=Q72YGjPWpRc",
    "site": "https://zommasu.com/",
    "x": "zommasu_anime",
-   "w": 13308
+   "w": 13348
   },
   {
    "t": "魔法騎士レイアース (2026)",
@@ -592,7 +592,7 @@
    "pv": "https://www.youtube.com/watch?v=67GqhfLw3ys",
    "site": "https://rayearth-anime.com/",
    "x": "rayearth_info",
-   "w": 13286
+   "w": 13299
   },
   {
    "t": "ちいかわ",
@@ -604,7 +604,7 @@
    "pv": "https://www.youtube.com/watch?v=m4yfCS_YBUU",
    "site": "https://www.anime-chiikawa.jp/",
    "x": "anime_chiikawa",
-   "w": 13271
+   "w": 13289
   },
   {
    "t": "天は赤い河のほとり",
@@ -616,7 +616,7 @@
    "pv": "https://www.youtube.com/watch?v=qpFcQ1Bek08",
    "site": "https://www.vap.co.jp/sorahaakaikawanohotori/",
    "x": "tenkawa_anime",
-   "w": 12500
+   "w": 12522
   },
   {
    "t": "夜桜さんちの大作戦 第2期 第2クール",
@@ -628,7 +628,7 @@
    "pv": "https://www.youtube.com/watch?v=059cJjeY19Y",
    "site": "https://mission-yozakura-family.com/",
    "x": "OfficialHitsuji",
-   "w": 11880
+   "w": 11913
   },
   {
    "t": "TANK CHAIR-戦車椅子-",
@@ -640,7 +640,7 @@
    "pv": "https://www.youtube.com/watch?v=ihAvU833DHA",
    "site": "https://www.tankchair-anime.com/en/index.php",
    "x": "anime_tankchair",
-   "w": 10619
+   "w": 10667
   },
   {
    "t": "幻想水滸伝",
@@ -652,7 +652,7 @@
    "pv": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
    "site": "https://suikoden-anime.com/",
    "x": "Suikoden_anime",
-   "w": 8509
+   "w": 8544
   },
   {
    "t": "マロニエ王国の七人の騎士",
@@ -664,7 +664,7 @@
    "pv": "https://www.youtube.com/watch?v=wk26nTxUzPY",
    "site": "https://www.nhk-character.com/chara/marronnier/",
    "x": "MarronnierAnime",
-   "w": 8496
+   "w": 8518
   },
   {
    "t": "超巡！超条先輩",
@@ -676,7 +676,7 @@
    "pv": "https://www.youtube.com/watch?v=rYpXoCdTNQI",
    "site": "https://chojun-anime.com/",
    "x": "Chojun_Anime",
-   "w": 8354
+   "w": 8404
   },
   {
    "t": "魔法少女育成計画 restart",
@@ -684,11 +684,11 @@
    "tm": "26:00",
    "st": "テレ東・AT-Xほか",
    "s": "2026-10-06",
-   "r": 77,
+   "r": 78,
    "pv": "https://www.youtube.com/watch?v=34ubb-j0kbI",
    "site": "https://mahoiku.com/anime/restart",
    "x": "MGRP_PrjRestart",
-   "w": 8242
+   "w": 8265
   },
   {
    "t": "ドラえもん (2005)",
@@ -696,11 +696,11 @@
    "tm": "17:00",
    "st": "",
    "s": "2005-04-15",
-   "r": 78,
+   "r": 79,
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/doraemon/",
    "x": "doraemonChannel",
-   "w": 8193
+   "w": 8197
   },
   {
    "t": "恐怖コレクター",
@@ -712,7 +712,7 @@
    "pv": "",
    "site": "https://www.nhk-character.com/chara/kyoufucollector",
    "x": "nep_horcol",
-   "w": 8050
+   "w": 8072
   },
   {
    "t": "名探偵プリキュア！",
@@ -724,7 +724,7 @@
    "pv": "https://www.youtube.com/watch?v=qjozo1fh7OI",
    "site": "https://www.toei-anim.co.jp/tv/star-detective_precure/",
    "x": "TVanime_precure",
-   "w": 7158
+   "w": 7165
   },
   {
    "t": "おじさんはカワイイものがお好き。",
@@ -736,7 +736,7 @@
    "pv": "https://www.youtube.com/watch?v=YKgjylmYeoA",
    "site": "https://ojikawa.com/",
    "x": "ojikawa_comic",
-   "w": 6949
+   "w": 6977
   },
   {
    "t": "彼方から",
@@ -748,7 +748,7 @@
    "pv": "https://www.youtube.com/watch?v=dLRKywRu3iM",
    "site": "https://kanatakara-anime.com/",
    "x": "kanatakara_anm",
-   "w": 6903
+   "w": 6923
   },
   {
    "t": "蒼き伝承 ウェルシュ&シェーダー",
@@ -760,7 +760,7 @@
    "pv": "https://www.youtube.com/watch?v=4QafpDIgjS4",
    "site": "https://welshandshedar-anime.com/",
    "x": "WelshAndShedar",
-   "w": 5893
+   "w": 5912
   },
   {
    "t": "バーテックスフォース",
@@ -772,7 +772,7 @@
    "pv": "https://www.youtube.com/watch?v=JqjXaJysS5w",
    "site": "https://vertexforce.jp/",
    "x": "vertexforce",
-   "w": 5465
+   "w": 5472
   },
   {
    "t": "ダイヤのA actⅡ -Second Season- 第2クール",
@@ -784,7 +784,7 @@
    "pv": "https://www.youtube.com/watch?v=kLbI4teuPTc",
    "site": "https://diaace.com/",
    "x": "diaace_official",
-   "w": 5290
+   "w": 5303
   },
   {
    "t": "BEYBLADE X",
@@ -796,7 +796,7 @@
    "pv": "https://www.youtube.com/watch?v=SXdTmFshlFs",
    "site": "https://beyblade.takaratomy.co.jp/anime/",
    "x": "beyblade_info",
-   "w": 5075
+   "w": 5080
   },
   {
    "t": "てつりょー！meet with 鉄道むすめ",
@@ -808,7 +808,7 @@
    "pv": "https://www.youtube.com/watch?v=GixEiC7k9_4",
    "site": "https://tetsuryo-anime.com/",
    "x": "tetsuryo_anime",
-   "w": 4727
+   "w": 4733
   },
   {
    "t": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
@@ -816,11 +816,11 @@
    "tm": "23:30",
    "st": "TOKYO MX・BS日テレほか",
    "s": "2026-10-08",
-   "r": 102,
+   "r": 103,
    "pv": "https://www.youtube.com/watch?v=AVIDW2dT2AM",
    "site": "https://gup-mottolovelove.jp/",
    "x": "garupan_love2",
-   "w": 4339
+   "w": 4345
   },
   {
    "t": "ホテル・インヒューマンズ 第2期",
@@ -828,11 +828,11 @@
    "tm": "23:45",
    "st": "テレ東系列ほか",
    "s": "2026-10-04",
-   "r": 104,
+   "r": 105,
    "pv": "https://www.youtube.com/watch?v=JxeA37qVwnc",
    "site": "https://hotel-inhumans.com/",
    "x": "HIH_PR",
-   "w": 4198
+   "w": 4209
   },
   {
    "t": "獣王武神ダンデヴァイン",
@@ -844,7 +844,7 @@
    "pv": "https://www.youtube.com/watch?v=ihJfkOT_0wU",
    "site": "https://gattaishin.com/dandivine/",
    "x": "gattaishin",
-   "w": 3888
+   "w": 3906
   },
   {
    "t": "DARK MACHINE -The Animation-",
@@ -856,7 +856,7 @@
    "pv": "https://www.youtube.com/watch?v=Tvvs_SlUYgA",
    "site": "https://www.fujitv.co.jp/darkmachine_anime/",
    "x": "dark__machine",
-   "w": 3785
+   "w": 3818
   },
   {
    "t": "コウペンちゃん",
@@ -868,7 +868,7 @@
    "pv": "https://www.youtube.com/watch?v=L4wurjkd0JM",
    "site": "https://www.koupenchan-anime.jp/",
    "x": "koupenchananime",
-   "w": 3422
+   "w": 3423
   },
   {
    "t": "うまゆるふるげ〜と!",
@@ -880,7 +880,7 @@
    "pv": "https://www.youtube.com/watch?v=rUHYbwZDVVI",
    "site": "",
    "x": "",
-   "w": 3344,
+   "w": 3356,
    "rd": 0
   },
   {
@@ -893,7 +893,7 @@
    "pv": "https://www.youtube.com/watch?v=lMZsDhwGi7o",
    "site": "https://www.konami.com/yugioh/thechronicles/en/",
    "x": "",
-   "w": 3251
+   "w": 3253
   },
   {
    "t": "傷だらけ聖女より報復をこめて Season2",
@@ -905,7 +905,7 @@
    "pv": "https://www.youtube.com/watch?v=vnOrtJ4vRmw",
    "site": "https://animationid.com/kizudarakeseijo2/",
    "x": "animekizudarake",
-   "w": 2696
+   "w": 2697
   },
   {
    "t": "サザエさん",
@@ -917,7 +917,7 @@
    "pv": "",
    "site": "http://www.sazaesan.jp/",
    "x": "sazaesan68",
-   "w": 2590
+   "w": 2591
   },
   {
    "t": "忍たま乱太郎",
@@ -941,7 +941,7 @@
    "pv": "https://www.youtube.com/watch?v=cXd4pKTx2pI",
    "site": "https://www.bn-pictures.co.jp/battlespirits/",
    "x": "bs_official",
-   "w": 2168
+   "w": 2172
   },
   {
    "t": "ケロロ軍曹☆",
@@ -953,7 +953,7 @@
    "pv": "https://www.youtube.com/watch?v=iMyre5xXDzE",
    "site": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
    "x": "keroro_anime",
-   "w": 2103
+   "w": 2112
   },
   {
    "t": "お姉ちゃんごっこ",
@@ -965,7 +965,7 @@
    "pv": "https://www.youtube.com/watch?v=Asmti3OS0W0",
    "site": "https://harumakigohan.com/onego/",
    "x": "",
-   "w": 2002
+   "w": 2005
   },
   {
    "t": "ごーすと・みーつ・ぎゃる！",
@@ -977,7 +977,7 @@
    "pv": "https://www.youtube.com/watch?v=n0na0hTpl1E",
    "site": "https://cf-vanguard.com/anime-ghost_meets_gal/",
    "x": "cfvanguard_PR",
-   "w": 1988
+   "w": 1991
   },
   {
    "t": "ちびまる子ちゃん",
@@ -1001,7 +1001,7 @@
    "pv": "https://www.youtube.com/watch?v=rV-fcFL5vtU",
    "site": "https://rilakkuma-anime.com/",
    "x": "rilakkuma_anime",
-   "w": 1868
+   "w": 1869
   },
   {
    "t": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦",
@@ -1013,7 +1013,7 @@
    "pv": "https://www.youtube.com/watch?v=bsNeADDQFD4",
    "site": "http://tenipuri.jp/u17/selection-match/",
    "x": "shintenianime",
-   "w": 1702
+   "w": 1708
   },
   {
    "t": "ダンジョン＆テレビジョン",
@@ -1025,7 +1025,7 @@
    "pv": "https://www.youtube.com/watch?v=u62TLSncwss",
    "site": "",
    "x": "",
-   "w": 1700
+   "w": 1704
   },
   {
    "t": "魔法の姉妹ルルットリリィ 第2クール",
@@ -1037,7 +1037,7 @@
    "pv": "https://www.youtube.com/watch?v=rwUPmzMpECo",
    "site": "https://www.luluttolilly.com/",
    "x": "luluttolilly",
-   "w": 1602
+   "w": 1604
   },
   {
    "t": "それいけ!アンパンマン",
@@ -1061,7 +1061,7 @@
    "pv": "",
    "site": "https://www.tv-tokyo.co.jp/anime/ninjala/",
    "x": "Ninjala_JP",
-   "w": 1438
+   "w": 1439
   },
   {
    "t": "Enter the Garden",
@@ -1073,7 +1073,7 @@
    "pv": "https://www.youtube.com/watch?v=IhhSa_OAs6Y",
    "site": "https://www.azuki.com/",
    "x": "Azuki",
-   "w": 1416
+   "w": 1419
   },
   {
    "t": "ギリギリわるくないわため",
@@ -1098,7 +1098,7 @@
    "pv": "https://www.youtube.com/watch?v=rqYfWyFdZmo",
    "site": "https://wwws.warnerbros.co.jp/tomandjerry/short-animation/",
    "x": "TomAndJerry_JP",
-   "w": 1071
+   "w": 1072
   },
   {
    "t": "mofusand",
@@ -1110,7 +1110,7 @@
    "pv": "https://www.youtube.com/watch?v=Svh_xgdMWlU",
    "site": "https://mofusand-anime.jp/",
    "x": "mofusand_anime",
-   "w": 976,
+   "w": 977,
    "rd": 3
   },
   {
@@ -1135,7 +1135,7 @@
    "pv": "https://www.youtube.com/watch?v=7wbfll4QKoE",
    "site": "http://www.bonobono.jp/",
    "x": "bonobono_phx",
-   "w": 821
+   "w": 822
   },
   {
    "t": "おでかけ子ザメ シーズン2",
@@ -1171,7 +1171,7 @@
    "pv": "https://www.youtube.com/watch?v=FuGZ0Cl8YMY",
    "site": "",
    "x": "kusuriya_PR",
-   "w": 679,
+   "w": 685,
    "rd": 1
   },
   {
@@ -1184,19 +1184,7 @@
    "pv": "https://www.youtube.com/watch?v=N5OrxHi4dqU",
    "site": "",
    "x": "",
-   "w": 647
-  },
-  {
-   "t": "I.CINNAMOROLL Animation",
-   "d": 7,
-   "tm": "",
-   "st": "",
-   "s": "2023-10-05",
-   "r": 136,
-   "pv": "https://www.youtube.com/watch?v=KuKYxjVw3V4",
-   "site": "",
-   "x": "i_cn_official",
-   "w": 631
+   "w": 649
   },
   {
    "t": "パンどろぼう",
@@ -1204,10 +1192,22 @@
    "tm": "18:40",
    "st": "NHK Eテレ",
    "s": "2026-10-02",
-   "r": 137,
+   "r": 136,
    "pv": "https://www.youtube.com/watch?v=dUSYa-7rKpM",
    "site": "https://pandorobo-anime.com/",
    "x": "pandorobo_anime",
+   "w": 633
+  },
+  {
+   "t": "I.CINNAMOROLL Animation",
+   "d": 7,
+   "tm": "",
+   "st": "",
+   "s": "2023-10-05",
+   "r": 137,
+   "pv": "https://www.youtube.com/watch?v=KuKYxjVw3V4",
+   "site": "",
+   "x": "i_cn_official",
    "w": 631
   },
   {
@@ -1232,7 +1232,7 @@
    "pv": "",
    "site": "https://darksummoner.deregula.com/",
    "x": "dksummon_anime",
-   "w": 523
+   "w": 526
   },
   {
    "t": "ホタルの嫁入り ちょいたし",
@@ -1244,7 +1244,7 @@
    "pv": "https://www.youtube.com/watch?v=A2ZuZt01_Po",
    "site": "",
    "x": "hotaru_anime_pr",
-   "w": 463,
+   "w": 465,
    "rd": 1
   },
   {
@@ -1257,7 +1257,7 @@
    "pv": "",
    "site": "https://kanojo-no-tomodachi.deregula.com/",
    "x": "kanotomo_anime",
-   "w": 425
+   "w": 426
   },
   {
    "t": "はなかっぱ",
@@ -1293,7 +1293,7 @@
    "pv": "",
    "site": "https://www.shopro.co.jp/anime/duelmasters_lost/",
    "x": "duema_anime",
-   "w": 371
+   "w": 372
   },
   {
    "t": "森のレシオ",
@@ -1329,7 +1329,7 @@
    "pv": "",
    "site": "https://anime.fate-go.jp/nazomaru/",
    "x": "fgoproject",
-   "w": 268
+   "w": 269
   },
   {
    "t": "しまじろうのわお!",
@@ -1389,7 +1389,7 @@
    "pv": "https://www.youtube.com/watch?v=cH7enqqATwE",
    "site": "https://www.tv-tokyo.co.jp/anime/yuruyuru/",
    "x": "yuruyuruzukan",
-   "w": 201
+   "w": 200
   },
   {
    "t": "子猫の配達員うーにゃん (2026)",
@@ -1397,11 +1397,11 @@
    "tm": "",
    "st": "",
    "s": "2026-09-27",
-   "r": 154,
+   "r": 153,
    "pv": "https://www.youtube.com/watch?v=Rya5HXrNeww",
    "site": "https://www.studio-nanahoshi.com/unyan-anime-ep01",
    "x": "",
-   "w": 188
+   "w": 191
   },
   {
    "t": "しあわせ配達おみくじタネコ",
@@ -1425,7 +1425,7 @@
    "pv": "https://www.youtube.com/watch?v=hhhuBvugick",
    "site": "",
    "x": "looneytunes_jp",
-   "w": 178
+   "w": 179
   },
   {
    "t": "トランスフォーマー ワイルドキングW",
@@ -1437,7 +1437,7 @@
    "pv": "https://www.youtube.com/watch?v=6gyPgg1YdYg",
    "site": "https://tf.takaratomy.co.jp/tf_wild_king_w/",
    "x": "TF_pr",
-   "w": 174
+   "w": 175
   },
   {
    "t": "ゆうさんち！from 遊ハち",
@@ -1449,7 +1449,7 @@
    "pv": "https://www.youtube.com/watch?v=WprfleUJVck",
    "site": "https://yusanchi-anime.jp/",
    "x": "yusanchi_anime",
-   "w": 173
+   "w": 174
   },
   {
    "t": "げっかん！なんものアニメ",
@@ -1461,7 +1461,7 @@
    "pv": "https://www.youtube.com/watch?v=MZu8r_l_kVo",
    "site": "https://yokomizoyuri.com/lp/nanmonoanime",
    "x": "nandemoikimono",
-   "w": 157,
+   "w": 158,
    "rd": 4
   },
   {
@@ -1474,7 +1474,7 @@
    "pv": "",
    "site": "https://www.toei-anim.co.jp/petitcure/",
    "x": "",
-   "w": 152,
+   "w": 153,
    "rd": 4
   },
   {
@@ -1487,7 +1487,7 @@
    "pv": "https://www.youtube.com/watch?v=DO_UchIVN9Y",
    "site": "https://tanukitsu-anime.jp/",
    "x": "tanukitsu_anime",
-   "w": 141
+   "w": 142
   },
   {
    "t": "小3アシベ QQゴマちゃん",
@@ -1499,7 +1499,7 @@
    "pv": "https://www.youtube.com/watch?v=cZftmR93acE",
    "site": "https://qq-gomachan.com/",
    "x": "qq_gomachan",
-   "w": 137
+   "w": 138
   },
   {
    "t": "愛しのザコ配信者ちゃん",
@@ -1511,7 +1511,7 @@
    "pv": "https://www.youtube.com/watch?v=sW3mITN31vg",
    "site": "",
    "x": "ishikawa_puro",
-   "w": 133
+   "w": 134
   },
   {
    "t": "おしりダンディ ザ・ヤング",
@@ -1523,7 +1523,7 @@
    "pv": "https://www.youtube.com/watch?v=ClHFIN462aw",
    "site": "",
    "x": "",
-   "w": 129
+   "w": 130
   },
   {
    "t": "おりがみにんじゃ コーヤン＠きんてれ",
@@ -1603,11 +1603,11 @@
    "tm": "",
    "st": "",
    "s": "2026-06-22",
-   "r": 171,
+   "r": 172,
    "pv": "https://www.youtube.com/watch?v=019tI1mFQes",
    "site": "https://www.lotte.co.jp/products/brand/painomi/pienomioshinomori/",
    "x": "lotte_koalanomi",
-   "w": 80
+   "w": 81
   },
   {
    "t": "ちびゴジラの逆襲 シーズン4",
@@ -1619,7 +1619,7 @@
    "pv": "https://www.youtube.com/watch?v=8Q83sSev8fk",
    "site": "https://chibigodzilla.jp/",
    "x": "chibigodzi",
-   "w": 78
+   "w": 79
   },
   {
    "t": "地球大好き！きっくん",
@@ -1631,7 +1631,7 @@
    "pv": "",
    "site": "",
    "x": "",
-   "w": 75
+   "w": 76
   },
   {
    "t": "ねずみくんのチョッキ (TV) 第2期",
@@ -1643,19 +1643,7 @@
    "pv": "",
    "site": "https://www.poplar.co.jp/pr/anime-nezumikun/",
    "x": "nezumikun_anime",
-   "w": 74
-  },
-  {
-   "t": "ぬいストーリー2",
-   "d": 7,
-   "tm": "",
-   "st": "",
-   "s": "2024-10-19",
-   "r": 176,
-   "pv": "",
-   "site": "",
-   "x": "",
-   "w": 71
+   "w": 75
   },
   {
    "t": "ぷにるんず ぷに４",
@@ -1663,10 +1651,22 @@
    "tm": "09:16",
    "st": "テレ東系列6局ネット",
    "s": "2026-10-04",
-   "r": 177,
+   "r": 176,
    "pv": "",
    "site": "",
    "x": "punirunes",
+   "w": 72
+  },
+  {
+   "t": "ぬいストーリー2",
+   "d": 7,
+   "tm": "",
+   "st": "",
+   "s": "2024-10-19",
+   "r": 177,
+   "pv": "",
+   "site": "",
+   "x": "",
    "w": 71
   },
   {
@@ -1679,7 +1679,7 @@
    "pv": "",
    "site": "https://ppp-anime.jp",
    "x": "",
-   "w": 68
+   "w": 70
   },
   {
    "t": "アニメ会社で話すことかよ",
@@ -1727,7 +1727,7 @@
    "pv": "",
    "site": "https://s.mxtv.jp/anime/gelpiyo2/",
    "x": "momomomo_piyopi",
-   "w": 56
+   "w": 57
   },
   {
    "t": "インプる君の存在しないお仕事",
@@ -1751,7 +1751,7 @@
    "pv": "https://www.youtube.com/watch?v=uOj6eVKSMQo",
    "site": "",
    "x": "matsuken_anime",
-   "w": 41
+   "w": 42
   },
   {
    "t": "おなかがぐ〜ぐ〜アイランド",
@@ -1811,7 +1811,7 @@
    "pv": "https://www.youtube.com/watch?v=ZivADyFlILE",
    "site": "https://mashle.pw/",
    "x": "mashle_official",
-   "w": 47518
+   "w": 47736
   },
   {
    "t": "シャングリラ・フロンティア 3rd season",
@@ -1823,7 +1823,7 @@
    "pv": "https://www.youtube.com/watch?v=r9DnqHnNDh4",
    "site": "https://anime.shangrilafrontier.com/",
    "x": "ShanFro_Comic",
-   "w": 43372
+   "w": 43538
   },
   {
    "t": "気になってる人が男じゃなかった",
@@ -1835,7 +1835,7 @@
    "pv": "https://www.youtube.com/watch?v=ImHierNNwFQ",
    "site": "https://kinioto-anime.com/",
    "x": "kinioto_anime",
-   "w": 40680
+   "w": 41076
   },
   {
    "t": "SAKAMOTO DAYS 第2期",
@@ -1847,7 +1847,7 @@
    "pv": "https://www.youtube.com/watch?v=l0jhSyImrVs",
    "site": "https://sakamotodays.jp/",
    "x": "SAKAMOTODAYS_PR",
-   "w": 33337
+   "w": 33501
   },
   {
    "t": "THE ONE PIECE",
@@ -1859,7 +1859,7 @@
    "pv": "https://www.youtube.com/watch?v=hafbo5FetlY",
    "site": "https://the-one-piece.net/",
    "x": "theop_official",
-   "w": 33133,
+   "w": 33284,
    "rd": 4
   },
   {
@@ -1872,7 +1872,7 @@
    "pv": "https://www.youtube.com/watch?v=DAXn92SSHIo",
    "site": "https://ansatsu-kizoku.jp/",
    "x": "ansatsu_kizoku",
-   "w": 32868
+   "w": 32966
   },
   {
    "t": "SEKIRO: NO DEFEAT",
@@ -1884,7 +1884,7 @@
    "pv": "https://www.youtube.com/watch?v=q0zQNh0wSb0",
    "site": "https://sekiro-anime.jp/",
    "x": "sekiro_nd_anime",
-   "w": 23887
+   "w": 24032
   },
   {
    "t": "ワンパンマン 第3期第2クール",
@@ -1896,7 +1896,7 @@
    "pv": "https://www.youtube.com/watch?v=VR9MRmP2GF8",
    "site": "https://onepunchman-anime.net/",
    "x": "opm_anime",
-   "w": 20192
+   "w": 20305
   },
   {
    "t": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
@@ -1908,7 +1908,7 @@
    "pv": "https://www.youtube.com/watch?v=f57L5B90WSM",
    "site": "https://spice-and-wolf.com/",
    "x": "Spicy_Wolf_Prj",
-   "w": 18881
+   "w": 18965
   },
   {
    "t": "マリッジトキシン 第2期",
@@ -1920,7 +1920,7 @@
    "pv": "https://www.youtube.com/watch?v=ZomfvjCytlY",
    "site": "https://www.marriagetoxin-anime.com/",
    "x": "marritoxi_PR",
-   "w": 17255
+   "w": 17340
   },
   {
    "t": "描くなるうえは",
@@ -1932,7 +1932,7 @@
    "pv": "https://www.youtube.com/watch?v=95LE9JQNpRI",
    "site": "https://kakunaru-anime.com/",
    "x": "kakunaru_anime",
-   "w": 17088
+   "w": 17202
   },
   {
    "t": "地雷なんですか？地原さん",
@@ -1940,11 +1940,11 @@
    "tm": "24:26",
    "st": "",
    "s": "2027-01-08",
-   "r": 59,
+   "r": 58,
    "pv": "https://www.youtube.com/watch?v=9MXzPz2cOYk",
    "site": "https://chiharasan-anime.com/",
    "x": "chihara_anime",
-   "w": 14699
+   "w": 14799
   },
   {
    "t": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
@@ -1956,7 +1956,7 @@
    "pv": "https://www.youtube.com/watch?v=twGVFfRI-7s",
    "site": "https://www.iseleve.com/",
    "x": "iseleve_anime",
-   "w": 13991
+   "w": 14090
   },
   {
    "t": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
@@ -1968,7 +1968,7 @@
    "pv": "https://www.youtube.com/watch?v=jJKK3qoVlCI",
    "site": "https://futsutsuka.net/",
    "x": "futsutsuka_PR",
-   "w": 12431
+   "w": 12493
   },
   {
    "t": "黒岩メダカに私の可愛いが通じない 第2期",
@@ -1980,7 +1980,7 @@
    "pv": "https://www.youtube.com/watch?v=dQx6SfmOiN0",
    "site": "https://monaxmedaka.com/",
    "x": "monaxmedaka",
-   "w": 10913
+   "w": 10961
   },
   {
    "t": "死して生きるSSS級ハンター",
@@ -1992,7 +1992,7 @@
    "pv": "https://www.youtube.com/watch?v=C6ecZk2mHqA",
    "site": "https://sss-revival.com/",
    "x": "SSShunter_anime",
-   "w": 10815
+   "w": 10921
   },
   {
    "t": "ひらやすみ",
@@ -2004,7 +2004,7 @@
    "pv": "https://www.youtube.com/watch?v=UcqvcRTlY8M",
    "site": "https://hirayasumi-anime.jp/",
    "x": "hirayasumi0426",
-   "w": 9639
+   "w": 9796
   },
   {
    "t": "姫騎士様のヒモ",
@@ -2016,7 +2016,7 @@
    "pv": "https://www.youtube.com/watch?v=H3o1pIdPU74",
    "site": "https://himehimo.jp/",
    "x": "himehimo0410",
-   "w": 9422
+   "w": 9492
   },
   {
    "t": "あかね噺 第2期",
@@ -2028,7 +2028,7 @@
    "pv": "https://www.youtube.com/watch?v=tkTiGj-Czio",
    "site": "https://akane-banashi.com/",
    "x": "akanebanashi_PR",
-   "w": 8437
+   "w": 8465
   },
   {
    "t": "ブレス",
@@ -2036,11 +2036,11 @@
    "tm": "23:30",
    "st": "",
    "s": "2027-01-08",
-   "r": 79,
+   "r": 77,
    "pv": "https://www.youtube.com/watch?v=P1819uxciP8",
    "site": "https://bless-anime.com/",
    "x": "bless_anime",
-   "w": 8181
+   "w": 8297
   },
   {
    "t": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
@@ -2052,7 +2052,7 @@
    "pv": "https://www.youtube.com/watch?v=xQ6qdEHfIaQ",
    "site": "https://isekai-munchkin.com/",
    "x": "isekai_munchkin",
-   "w": 8094
+   "w": 8129
   },
   {
    "t": "ヒストリエ",
@@ -2064,7 +2064,7 @@
    "pv": "https://www.youtube.com/watch?v=MSYV142dqsg",
    "site": "https://www.historie.info/",
    "x": "historie_off",
-   "w": 7692
+   "w": 7738
   },
   {
    "t": "デヴァンプス",
@@ -2076,7 +2076,7 @@
    "pv": "https://www.youtube.com/watch?v=kBmhvCPXEMg",
    "site": "https://demvamps.com/",
    "x": "Demvampspj",
-   "w": 7578
+   "w": 7644
   },
   {
    "t": "結界師の一輪華",
@@ -2088,7 +2088,7 @@
    "pv": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
    "site": "https://kekkaishi-ichirinka-anime.com/",
    "x": "ichirinka_anime",
-   "w": 7310
+   "w": 7362
   },
   {
    "t": "スピリットサークル",
@@ -2100,19 +2100,7 @@
    "pv": "https://www.youtube.com/watch?v=gpmQFJ8Rvh8",
    "site": "https://www.spiritcircle.jp/",
    "x": "spiritcircle_pr",
-   "w": 6694
-  },
-  {
-   "t": "一式さんは恋を知りたい。",
-   "d": 8,
-   "tm": "",
-   "st": "",
-   "s": "2027-01-01",
-   "r": 89,
-   "pv": "https://www.youtube.com/watch?v=A86REZ-veV8",
-   "site": "https://isshikisan-anime.com/",
-   "x": "isshikisan_pr",
-   "w": 6536
+   "w": 6861
   },
   {
    "t": "魔入りました！入間くん if Episode of 魔フィア",
@@ -2120,11 +2108,23 @@
    "tm": "23:00",
    "st": "",
    "s": "2027-01-04",
-   "r": 90,
+   "r": 89,
    "pv": "",
    "site": "https://www.nhk-character.com/chara/irumafia/",
    "x": "nep_irumafia",
-   "w": 6527
+   "w": 6571
+  },
+  {
+   "t": "一式さんは恋を知りたい。",
+   "d": 8,
+   "tm": "",
+   "st": "",
+   "s": "2027-01-01",
+   "r": 90,
+   "pv": "https://www.youtube.com/watch?v=A86REZ-veV8",
+   "site": "https://isshikisan-anime.com/",
+   "x": "isshikisan_pr",
+   "w": 6567
   },
   {
    "t": "ムルシエラゴ",
@@ -2136,19 +2136,19 @@
    "pv": "https://www.youtube.com/watch?v=CJSnuR0ZxyU",
    "site": "https://murcielago-anime.com/",
    "x": "murcielago_anm",
-   "w": 5482
+   "w": 5528
   },
   {
    "t": "BanG Dream! MyGO!!!!! // Ave Mujica",
    "d": 5,
-   "tm": "23:30",
+   "tm": "24:15",
    "st": "",
-   "s": "2027-01-08",
+   "s": "2027-01-09",
    "r": 94,
    "pv": "https://www.youtube.com/watch?v=RL0kTGdR_4M",
    "site": "https://anime.bang-dream.com/mygo-avemujica/",
    "x": "bang_dream_info",
-   "w": 5431
+   "w": 5443
   },
   {
    "t": "ザ・ファブル 第2期",
@@ -2160,7 +2160,7 @@
    "pv": "",
    "site": "https://www.vap.co.jp/the-fable-anime/",
    "x": "the_fable_anime",
-   "w": 5211
+   "w": 5234
   },
   {
    "t": "雑用付与術師が自分の最強に気付くまで",
@@ -2172,7 +2172,7 @@
    "pv": "https://www.youtube.com/watch?v=hELUzP0tcAg",
    "site": "https://zatsuyofuyo-pr.com/",
    "x": "zatsuyofuyo_pr",
-   "w": 5121
+   "w": 5212
   },
   {
    "t": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
@@ -2184,7 +2184,7 @@
    "pv": "https://www.youtube.com/watch?v=zRvOQb5Vic8",
    "site": "https://tenseielf.asmik-ace.co.jp/",
    "x": "tenseielf",
-   "w": 4784
+   "w": 4842
   },
   {
    "t": "電撃デイジー",
@@ -2196,7 +2196,7 @@
    "pv": "https://www.youtube.com/watch?v=F-Koz2-ciZI",
    "site": "https://dengeki-daisy.com/",
    "x": "daisy_anime_pr",
-   "w": 4587
+   "w": 4622
   },
   {
    "t": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
@@ -2204,11 +2204,11 @@
    "tm": "22:30",
    "st": "",
    "s": "2027-01-01",
-   "r": 103,
+   "r": 102,
    "pv": "https://www.youtube.com/watch?v=FTug94f5v68",
    "site": "https://odebuakujo-anime.com/",
    "x": "odebuakujo_pr",
-   "w": 4308
+   "w": 4353
   },
   {
    "t": "すだちの魔王城",
@@ -2216,11 +2216,11 @@
    "tm": "22:30",
    "st": "",
    "s": "2027-01-04",
-   "r": 105,
+   "r": 104,
    "pv": "https://www.youtube.com/watch?v=zhjpTiaaC8U",
    "site": "https://www.sudachi-anime.com/",
    "x": "sudachi_anime",
-   "w": 4193
+   "w": 4231
   },
   {
    "t": "ゾンビのあふれた世界で俺だけが襲われない",
@@ -2232,7 +2232,7 @@
    "pv": "https://www.youtube.com/watch?v=ky1EjKvGMrA",
    "site": "https://zom-ore.com/",
    "x": "zom_ore",
-   "w": 4091
+   "w": 4111
   },
   {
    "t": "フールナイト",
@@ -2244,7 +2244,7 @@
    "pv": "https://www.youtube.com/watch?v=p15JWZsi3Ao",
    "site": "https://www.foolnight.com/",
    "x": "foolnight_anime",
-   "w": 52873
+   "w": 53994
   },
   {
    "t": "オロチ -Seventh Echoes- Pilot Film",
@@ -2252,11 +2252,11 @@
    "tm": "",
    "st": "",
    "s": "2026-11-13",
-   "r": 153,
+   "r": 154,
    "pv": "https://www.youtube.com/watch?v=p4TQLRaQZH4",
    "site": "",
    "x": "",
-   "w": 189
+   "w": 190
   },
   {
    "t": "おしゃべりジュエリーと怪盗の群れ パイロット版",
@@ -2264,11 +2264,11 @@
    "tm": "",
    "st": "",
    "s": "2026-12-03",
-   "r": 172,
+   "r": 171,
    "pv": "https://www.youtube.com/watch?v=lOu6cCmBgeA",
    "site": "",
    "x": "",
-   "w": 79
+   "w": 84
   }
  ]
 }
