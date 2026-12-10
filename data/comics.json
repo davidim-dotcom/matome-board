@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-10T01:20:39.038210+09:00",
+ "updated": "2026-12-10T18:22:40.621446+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1180,7 +1180,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b28a3f0282c73f1f22f63bb6cd96f9e903d1e2d5cefcf138bacab3447a17307ed34a650dd2b8a2b03",
-   "seenTo": 7457314,
+   "seenTo": 7465882,
    "coverNo": "comic_new6/7415560",
    "updatedAt": "2026-12-07T00:13"
   },
@@ -2204,16 +2204,31 @@
      "no": 7449329,
      "title": "번역) 나니와 금융도 203화",
      "date": "2026-12-09T13:47"
+    },
+    {
+     "no": 7458261,
+     "title": "번역) 나니와 금융도 204화",
+     "date": "2026-12-10T02:03"
+    },
+    {
+     "no": 7462607,
+     "title": "번역) 나니와 금융도 205화",
+     "date": "2026-12-10T12:08"
+    },
+    {
+     "no": 7463998,
+     "title": "번역) 나니와 금융도 206화(말법칼립스)",
+     "date": "2026-12-10T14:22"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74778454f3c49a8a1f468e0f5c2dcdb89385e6879a14355f6191cd56b3e88c5b3188659e8b354288",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757e8454c8a6516a9ad55316d13bead836cc71d1dc7e9a730eb9d340c19f97d1daeb1aa413fb6038dd3b23f646b340b19a9c8a721180a07721",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7457314,
-   "coverNo": "comic_new6/7449329",
-   "updatedAt": "2026-12-09T13:47"
+   "seenTo": 7465882,
+   "coverNo": "comic_new6/7463998",
+   "updatedAt": "2026-12-10T14:22"
   },
   {
    "id": "닌자슬레이어|",
@@ -6110,7 +6125,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-10T01:21",
+   "updatedAt": "2026-12-10T18:23",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7976,7 +7991,10 @@
   7435511,
   7444088,
   7448299,
-  7449329
+  7449329,
+  7458261,
+  7462607,
+  7463998
  ],
  "bad": [
   "comic_new6/6742384",
