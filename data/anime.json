@@ -1,7 +1,7 @@
 {
  "season": "2026-autumn",
  "name": "2026년 가을 애니",
- "src": "AniList 방영 정보 (12/10 기준)",
+ "src": "AniList 방영 정보 (12/11 기준)",
  "list": [
   {
    "t": "ONE PIECE",
@@ -13,7 +13,7 @@
    "pv": "",
    "site": "https://one-piece.com/",
    "x": "Eiichiro_Staff",
-   "w": 776429
+   "w": 776698
   },
   {
    "t": "薬屋のひとりごと 第3期",
@@ -61,7 +61,7 @@
    "pv": "",
    "site": "https://www.ytv.co.jp/conan/",
    "x": "conan_anime1000",
-   "w": 82185
+   "w": 82211
   },
   {
    "t": "追放された転生重騎士はゲーム知識で無双する",
@@ -121,7 +121,7 @@
    "pv": "https://www.youtube.com/watch?v=kbtRqqa2GyA",
    "site": "https://tenken-anime.com/",
    "x": "tenken_official",
-   "w": 59617
+   "w": 59791
   },
   {
    "t": "アオのハコ Season２",
@@ -265,7 +265,7 @@
    "pv": "https://www.youtube.com/watch?v=XqrBfyUNYZs",
    "site": "https://majieku.com/",
    "x": "Majieku_anime",
-   "w": 30666
+   "w": 30749
   },
   {
    "t": "アオアシ 第2期",
@@ -301,7 +301,7 @@
    "pv": "https://www.youtube.com/watch?v=8AnNxEp733c",
    "site": "https://tanmoshi-anime.jp/Season2/",
    "x": "tanteiwamou_",
-   "w": 28385
+   "w": 28472
   },
   {
    "t": "野生のラスボスが現れた！ 第2期",
@@ -385,7 +385,7 @@
    "pv": "https://www.youtube.com/watch?v=_c_hMehCORQ",
    "site": "https://www.tv-tokyo.co.jp/anime/pocketmonster2023/",
    "x": "anipoke_PR",
-   "w": 25306
+   "w": 25317
   },
   {
    "t": "桃源暗鬼 日光・華厳の滝編",
@@ -446,7 +446,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/shinchan/",
    "x": "crayon_official",
-   "w": 20590
+   "w": 20594
   },
   {
    "t": "朱色の仮面",
@@ -542,7 +542,7 @@
    "pv": "",
    "site": "",
    "x": "",
-   "w": 14980,
+   "w": 14979,
    "rd": 0
   },
   {
@@ -604,7 +604,7 @@
    "pv": "https://www.youtube.com/watch?v=m4yfCS_YBUU",
    "site": "https://www.anime-chiikawa.jp/",
    "x": "anime_chiikawa",
-   "w": 13289
+   "w": 13302
   },
   {
    "t": "天は赤い河のほとり",
@@ -688,7 +688,7 @@
    "pv": "https://www.youtube.com/watch?v=34ubb-j0kbI",
    "site": "https://mahoiku.com/anime/restart",
    "x": "MGRP_PrjRestart",
-   "w": 8265
+   "w": 8281
   },
   {
    "t": "ドラえもん (2005)",
@@ -700,7 +700,7 @@
    "pv": "",
    "site": "https://www.tv-asahi.co.jp/doraemon/",
    "x": "doraemonChannel",
-   "w": 8197
+   "w": 8201
   },
   {
    "t": "恐怖コレクター",
@@ -796,7 +796,7 @@
    "pv": "https://www.youtube.com/watch?v=SXdTmFshlFs",
    "site": "https://beyblade.takaratomy.co.jp/anime/",
    "x": "beyblade_info",
-   "w": 5080
+   "w": 5082
   },
   {
    "t": "てつりょー！meet with 鉄道むすめ",
@@ -929,7 +929,7 @@
    "pv": "",
    "site": "",
    "x": "",
-   "w": 2266
+   "w": 2267
   },
   {
    "t": "Battle Spirits [Re] 絶界の空",
@@ -1085,7 +1085,7 @@
    "pv": "https://www.youtube.com/watch?v=c3DcpEy3xd8",
    "site": "",
    "x": "",
-   "w": 1334,
+   "w": 1333,
    "rd": 5
   },
   {
@@ -1220,7 +1220,7 @@
    "pv": "https://www.youtube.com/watch?v=WZw7n1avnq0",
    "site": "https://dogatch.jp/feature/shikaruneko/",
    "x": "shikaruneko",
-   "w": 539
+   "w": 538
   },
   {
    "t": "JKダークサモナーとデキ。。。。。。でいない!?",
@@ -1353,7 +1353,7 @@
    "pv": "https://www.youtube.com/watch?v=ZTFUAFRM0yQ",
    "site": "",
    "x": "",
-   "w": 234
+   "w": 235
   },
   {
    "t": "なんでも爆解！こよりチャン",
@@ -1441,8 +1441,8 @@
   },
   {
    "t": "ゆうさんち！from 遊ハち",
-   "d": 4,
-   "tm": "24:00",
+   "d": 1,
+   "tm": "11:00",
    "st": "フジテレビ・カンテレ",
    "s": "2026-10-05",
    "r": 158,
@@ -1682,26 +1682,26 @@
    "w": 70
   },
   {
-   "t": "アニメ会社で話すことかよ",
-   "d": 7,
-   "tm": "",
-   "st": "",
-   "s": "2020-12-14",
-   "r": 179,
-   "pv": "https://www.youtube.com/watch?v=OJdsgx0Q2d0",
-   "site": "",
-   "x": "",
-   "w": 63
-  },
-  {
    "t": "こぐまのユーゴ",
    "d": 7,
    "tm": "",
    "st": "",
    "s": "2020-05-29",
-   "r": 180,
+   "r": 179,
    "pv": "",
    "site": "https://www.tomoyasu.net/blank-1-rvh46",
+   "x": "",
+   "w": 64
+  },
+  {
+   "t": "アニメ会社で話すことかよ",
+   "d": 7,
+   "tm": "",
+   "st": "",
+   "s": "2020-12-14",
+   "r": 180,
+   "pv": "https://www.youtube.com/watch?v=OJdsgx0Q2d0",
+   "site": "",
    "x": "",
    "w": 63
   },
@@ -1872,7 +1872,7 @@
    "pv": "https://www.youtube.com/watch?v=DAXn92SSHIo",
    "site": "https://ansatsu-kizoku.jp/",
    "x": "ansatsu_kizoku",
-   "w": 32966
+   "w": 33069
   },
   {
    "t": "SEKIRO: NO DEFEAT",
@@ -1960,12 +1960,12 @@
   },
   {
    "t": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
-   "d": 8,
-   "tm": "",
+   "d": 0,
+   "tm": "23:45",
    "st": "",
-   "s": "2027-01-01",
+   "s": "2027-01-10",
    "r": 65,
-   "pv": "https://www.youtube.com/watch?v=jJKK3qoVlCI",
+   "pv": "https://www.youtube.com/watch?v=XSNbpXDBms0",
    "site": "https://futsutsuka.net/",
    "x": "futsutsuka_PR",
    "w": 12556
@@ -2169,7 +2169,7 @@
    "st": "",
    "s": "2027-01-10",
    "r": 97,
-   "pv": "",
+   "pv": "https://www.youtube.com/watch?v=1qNTgdkMDLM",
    "site": "https://www.vap.co.jp/the-fable-anime/",
    "x": "the_fable_anime",
    "w": 5253
