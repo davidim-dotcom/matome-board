@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-13T02:59:10.255911+09:00",
+ "updated": "2026-12-13T18:04:02.151979+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1180,7 +1180,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b28a3f0282c73f1f22f63bb6cd96f9e903d1e2d5cefcf138bacab3447a17307ed34a650dd2b8a2b03",
-   "seenTo": 7497504,
+   "seenTo": 7505996,
    "coverNo": "comic_new6/7415560",
    "updatedAt": "2026-12-07T00:13"
   },
@@ -2249,16 +2249,26 @@
      "no": 7497283,
      "title": "번역) 나니와 금융도 212화",
      "date": "2026-12-12T22:54"
+    },
+    {
+     "no": 7500662,
+     "title": "번역) 나니와 금융도 213화",
+     "date": "2026-12-13T03:58"
+    },
+    {
+     "no": 7505996,
+     "title": "번역) 나니와 금융도 214화",
+     "date": "2026-12-13T15:43"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757c8454c67434e55ff8a2f9665a8fe6a0667400923a8f26f243039929315609e603e64d756de128106342cfb8a311f13b48382e6e720a458a",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757d8454fa68075828565cfc7bc1535faabc8fb2bc34d69a3819d15086ab85a85f5bcbef74f5a83fd89a4b2b419b29fef250d87a90237413b4",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7497504,
-   "coverNo": "comic_new6/7497283",
-   "updatedAt": "2026-12-12T22:54"
+   "seenTo": 7505996,
+   "coverNo": "comic_new6/7505996",
+   "updatedAt": "2026-12-13T15:43"
   },
   {
    "id": "닌자슬레이어|",
@@ -6155,7 +6165,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-13T03:00",
+   "updatedAt": "2026-12-13T18:05",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8030,7 +8040,9 @@
   7478531,
   7486375,
   7490373,
-  7497283
+  7497283,
+  7500662,
+  7505996
  ],
  "bad": [
   "comic_new6/6742384",
