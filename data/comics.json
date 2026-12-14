@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-13T18:04:02.151979+09:00",
+ "updated": "2026-12-14T14:33:11.895587+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1176,13 +1176,18 @@
      "no": 7415560,
      "title": "번역) 호리데이 야스미 트위터 모음 249",
      "date": "2026-12-07T00:13"
+    },
+    {
+     "no": 7516794,
+     "title": "번역) 호리데이 야스미 트위터 모음 250",
+     "date": "2026-12-14T12:29"
     }
    ],
    "rec": 251,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e74798454610cea045f0abc96fa8b28a3f0282c73f1f22f63bb6cd96f9e903d1e2d5cefcf138bacab3447a17307ed34a650dd2b8a2b03",
-   "seenTo": 7505996,
-   "coverNo": "comic_new6/7415560",
-   "updatedAt": "2026-12-07T00:13"
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ee3455dc1e118bf513f7422b5a85af0b20570be581283ec91ac7edfeff5a82da515b8ad35d4",
+   "seenTo": 7517762,
+   "coverNo": "comic_new6/7516794",
+   "updatedAt": "2026-12-14T12:29"
   },
   {
    "id": "나니와금융도|",
@@ -2259,16 +2264,36 @@
      "no": 7505996,
      "title": "번역) 나니와 금융도 214화",
      "date": "2026-12-13T15:43"
+    },
+    {
+     "no": 7508739,
+     "title": "번역) 나니와 금융도 215화",
+     "date": "2026-12-13T19:49"
+    },
+    {
+     "no": 7512432,
+     "title": "번역) 나니와 금융도 216화",
+     "date": "2026-12-14T01:00"
+    },
+    {
+     "no": 7517105,
+     "title": "번역) 나니와 금융도 217화",
+     "date": "2026-12-14T12:59"
+    },
+    {
+     "no": 7517762,
+     "title": "번역) 나니와 금융도 218화",
+     "date": "2026-12-14T14:11"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757d8454fa68075828565cfc7bc1535faabc8fb2bc34d69a3819d15086ab85a85f5bcbef74f5a83fd89a4b2b419b29fef250d87a90237413b4",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ebc485dc4e019bb513f7075b0a85ba3b7065445c1577a6031da9dff8c74c7232e5ddfa5d57f",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7505996,
-   "coverNo": "comic_new6/7505996",
-   "updatedAt": "2026-12-13T15:43"
+   "seenTo": 7517762,
+   "coverNo": "comic_new6/7517762",
+   "updatedAt": "2026-12-14T14:11"
   },
   {
    "id": "닌자슬레이어|",
@@ -6165,7 +6190,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-13T18:05",
+   "updatedAt": "2026-12-14T14:34",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8042,7 +8067,12 @@
   7490373,
   7497283,
   7500662,
-  7505996
+  7505996,
+  7508739,
+  7512432,
+  7516794,
+  7517105,
+  7517762
  ],
  "bad": [
   "comic_new6/6742384",

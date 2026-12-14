@@ -1,264 +1,234 @@
 {
- "week": "2026-12-07",
- "range": "12/7(월) ~ 12/13(일)",
+ "week": "2026-12-14",
+ "range": "12/14(월) ~ 12/20(일)",
  "title": "이번 주 요약 · 자동 정리",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "auto": true,
  "picks": [
   {
-   "title": "高橋和希原画展 YU-GI-OH! ART WORKS",
+   "title": "あにレコＴＶ！【『ジャイアントお嬢様』／『高橋和希原画展 ＹＵ－ＧＩ－ＯＨ！』】(テレ東、2026/12/20 25:50 OA)の番組情報ページ - www.tv-tokyo.co.jp",
    "works": [
     "高橋和希原画展"
    ],
    "category": "exhibit",
    "tag": "유행 1위",
-   "when": "12/12(토) 10:00 ~ 2/21(일)",
-   "where": "CREATIVE MUSEUM TOKYO",
-   "desc": "최근 14일 기사 329건으로 유행 1위. 보드에 지금 소식 2건이 있어요. 대표 소식: 展示会",
+   "when": "12/20(일) 01:50",
+   "where": "",
+   "desc": "최근 14일 기사 224건으로 유행 1위. 보드에 지금 소식 3건이 있어요.",
    "links": [
+    {
+     "label": "일본 뉴스(原画展·色紙展): あにレコＴＶ！【『ジャイアントお嬢様』／『高橋和希原画展 ＹＵ－ＧＩ－ＯＨ！』】",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGt2V2FaQjBoWGsxcV9MQ2Q3eVpHU3pIYUtVN0ZnaHd5amNseW00WGsxUkdTVlFzMkp3ZWJxaXl0V29fb0h1ejE1Q1VhWExJR1RfLVZVckdNdmlkN1VOeXhIQUVNQlp2a0NoRHl1UXNMMktFMHJyeVF5bkYxZFQydmc4TlJyaFJzNXdON1o1QQ?oc=5"
+    },
+    {
+     "label": "エンタメ特化型情報メディア スパイス: 「【이미지】「유☆희☆왕」 최초의 원화전 「타카하시 와키 원화전 YU-GI",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
+    },
     {
      "label": "アニメハック イベント: 다카하시 와키 원화전 YU-GI-OH! ART WORKS",
      "url": "https://anime.eiga.com/event/174515/"
+    }
+   ],
+   "items": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGt2V2FaQjBoWGsxcV9MQ2Q3eVpHU3pIYUtVN0ZnaHd5amNseW00WGsxUkdTVlFzMkp3ZWJxaXl0V29fb0h1ejE1Q1VhWExJR1RfLVZVckdNdmlkN1VOeXhIQUVNQlp2a0NoRHl1UXNMMktFMHJyeVF5bkYxZFQydmc4TlJyaFJzNXdON1o1QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5",
+    "https://anime.eiga.com/event/174515/"
+   ]
+  },
+  {
+   "title": "ちいかわ POP UP STORE in イオンモール木更津 12月16日開催!",
+   "works": [
+    "ちいかわ"
+   ],
+   "category": "popup",
+   "tag": "유행 2위",
+   "when": "12/16(수) · 마감 12/27(일)",
+   "where": "",
+   "desc": "최근 14일 기사 204건으로 유행 2위. 보드에 지금 소식 26건이 있어요. 대표 소식: ナガノ先生による「ちいかわ」の「ちいかわ POP UP STORE」が、12月16日から12月27日までイオンモール木更津 1F サウスアトリウムにて開催決定!会場では「Kiramekko Teddy Bear Christmas」などのグッズが販売され、購入者にはオリジナルステ",
+   "links": [
+    {
+     "label": "コラボカフェ: ちいかわ POP UP STORE in イオンモール木更津 12月16日開催!",
+     "url": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeonmall-kisarazu-2026/"
     },
+    {
+     "label": "コラボカフェ: ちいかわ POP UP STORE in そごう大宮店 12月18日より開催!",
+     "url": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-sogo-omiya-2026/"
+    },
+    {
+     "label": "コラボカフェ: ちいかわ POP UP STORE in 近鉄百貨店奈良店 12月18日より開催",
+     "url": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-kintetsu-nara-2026/"
+    }
+   ],
+   "items": [
+    "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeonmall-kisarazu-2026/",
+    "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-sogo-omiya-2026/",
+    "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-kintetsu-nara-2026/",
+    "https://www.inside-games.jp/article/2026/12/07/192214.html",
+    "https://collabo-cafe.com/events/collabo/chiikawa-pocket-5th-popup-store-2026/",
+    "https://collabo-cafe.com/events/collabo/chiikawa-kuji-prize-parade-shisa-super-big-plush-2026/"
+   ]
+  },
+  {
+   "title": "薬屋のひとりごと “宴”ストア in ロフト8店舗 12月18日より順次開催!",
+   "works": [
+    "薬屋のひとりごと"
+   ],
+   "category": "popup",
+   "tag": "유행 3위",
+   "when": "12/18(금) · 마감 4/13(화)",
+   "where": "",
+   "desc": "최근 14일 기사 189건으로 유행 3위. 보드에 지금 소식 11건이 있어요. 대표 소식: アニメ「薬屋のひとりごと」のPOP UP STORE第3弾が、全国8か所のロフトで開催決定。2026年12月18日から2027年4月13日まで、渋谷ロフトを皮切りに順次開催。“宴”をテーマに猫猫・壬氏・馬閃・羅半・陸孫を描き下ろしたグッズが登場!",
+   "links": [
+    {
+     "label": "コラボカフェ: 薬屋のひとりごと “宴”ストア in ロフト8店舗 12月18日より順次開催!",
+     "url": "https://collabo-cafe.com/events/collabo/kusuriya-anime-pop-up-store-loft-2026-2027/"
+    },
+    {
+     "label": "アニメ!アニメ!: 「약사의 혼잣말」마오마오＆진시들이 簪나 양산에! 전 6 캐릭터를 디자인한",
+     "url": "https://animeanime.jp/article/2026/11/28/105152.html"
+    },
+    {
+     "label": "コラボカフェ: 薬屋のひとりごと POP UP SHOP in マルイ 12月25日より開催!",
+     "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-toho-popup-marui-2026/"
+    }
+   ],
+   "items": [
+    "https://collabo-cafe.com/events/collabo/kusuriya-anime-pop-up-store-loft-2026-2027/",
+    "https://animeanime.jp/article/2026/11/28/105152.html",
+    "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-toho-popup-marui-2026/",
+    "https://animeanime.jp/article/2026/11/20/104951.html",
+    "https://collabo-cafe.com/events/collabo/kusuriya-movie-demaecan-campaign-2026/",
+    "https://collabo-cafe.com/events/collabo/kusuriya-movie-shoten-collabo-campaign-2026/"
+   ]
+  },
+  {
+   "title": "「NAKWON: LAST PARADISE」のベータテストが2027年3月11日にスタート。韓国のソウルを舞台にしたゾンビ・エクストラクション・サバイバルゲーム",
+   "works": [
+    "TheGameAwards2026"
+   ],
+   "category": "other",
+   "tag": "유행 4위 · 급상승",
+   "when": "3/11(목)",
+   "where": "",
+   "desc": "최근 14일 기사 163건으로 유행 4위, 최근 3일 93건으로 평소의 4.9배 급상승. 보드에 지금 소식 1건이 있어요. 대표 소식: ネクソンは，本日（2026年12月11日）開催されたTheGameAwards2026で，開発中の新作「NAKWON:LASTPARADISE」のベータテストを日本時間の2027年3月11日から15日まで開催すると発表した。本作は，韓国のソウルを舞台にしたゾンビ・エクストラクショ",
+   "links": [
+    {
+     "label": "4Gamer: 「NAKWON: LAST PARADISE」のベータテストが2027年3月11",
+     "url": "https://www.4gamer.net/games/708/G070858/20261211007/"
+    }
+   ],
+   "items": [
+    "https://www.4gamer.net/games/708/G070858/20261211007/"
+   ]
+  },
+  {
+   "title": "鷹嶺ルイ 1stライブ＠Kanadevia Hall 情報解禁！",
+   "works": [
+    "ホロライブ"
+   ],
+   "category": "live",
+   "tag": "유행 5위",
+   "when": "12/16(수)",
+   "where": "",
+   "desc": "최근 14일 기사 147건으로 유행 5위. 보드에 지금 소식 35건이 있어요. 대표 소식: カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、弊社が運営する女性VTuberグループ「ホロライブ」所属の「鷹嶺ルイ」のソロライブ 鷹嶺ルイ1stライブ “REBELLION”が2026年12月16日 […]",
+   "links": [
+    {
+     "label": "ホロライブ公式: 타카미네 루이 1st 라이브@Kanadevia Hall 정보 해금!",
+     "url": "https://hololivepro.com/news/20261004-01-307/"
+    },
+    {
+     "label": "PANORA: 儒烏風亭らでん、新潟〜小樽の船旅と歴史を語る特別ライブ配信「らでんと北前船を学ぼ",
+     "url": "https://panora.tokyo/archives/166654"
+    },
+    {
+     "label": "KAI-YOU: 『季刊エス』インディーアニメ特集にHASU、こむぎこ2000、hmngら登場　ゲ",
+     "url": "https://kai-you.net/article/97420"
+    }
+   ],
+   "items": [
+    "https://hololivepro.com/news/20261004-01-307/",
+    "https://panora.tokyo/archives/166654",
+    "https://kai-you.net/article/97420",
+    "https://panora.tokyo/archives/162374",
+    "https://kai-you.net/article/97427",
+    "https://collabo-cafe.com/events/collabo/hololive-event-regloss-toshimaen-niwanoyu-2026-2027/"
+   ]
+  },
+  {
+   "title": "「バイオハザード」を大特集する雑誌「サンレコ 2月号」が12月24日発売。表紙はレオン＆グレースインタビューやスタジオツアーも掲載",
+   "works": [
+    "バイオハザード"
+   ],
+   "category": "live",
+   "tag": "유행 7위 · 급상승",
+   "when": "12/24(목)",
+   "where": "",
+   "desc": "최근 14일 기사 76건으로 유행 7위, 최근 3일 28건으로 평소의 2.1배 급상승. 보드에 지금 소식 2건이 있어요. 대표 소식: インプレスグループのリットーミュージックは、雑誌「サウンド＆レコーディング・マガジン 2027年 2月号」を12月24日に発売する。価格は1,650円。",
+   "links": [
+    {
+     "label": "GAME Watch: 「バイオハザード」を大特集する雑誌「サンレコ 2月号」が12月24日発売。表紙は",
+     "url": "https://game.watch.impress.co.jp/docs/news/2163188.html"
+    },
+    {
+     "label": "原画展.info: 【도쿄】THE WORLD OF BIOHAZARD 30주년전：2026년 1",
+     "url": "https://gengaten.info/2026/10/11157/"
+    }
+   ],
+   "items": [
+    "https://game.watch.impress.co.jp/docs/news/2163188.html",
+    "https://gengaten.info/2026/10/11157/"
+   ]
+  },
+  {
+   "title": "「【画像】「遊☆戯☆王」初の原画展 『高橋和希原画展 YU-GI-OH! ART WORKS』 オリジナルグッズ、特別映像の情報が公開」の画像12/22 | SPICE - エンタメ特化型情報メディア スパイス",
+   "works": [
+    "遊☆戯☆王"
+   ],
+   "category": "exhibit",
+   "tag": "유행 8위 · 급상승",
+   "when": "12/22(화)",
+   "where": "",
+   "desc": "최근 14일 기사 71건으로 유행 8위, 최근 3일 49건으로 평소의 7.0배 급상승. 보드에 지금 소식 1건이 있어요.",
+   "links": [
     {
      "label": "エンタメ特化型情報メディア スパイス: 「【이미지】「유☆희☆왕」 최초의 원화전 「타카하시 와키 원화전 YU-GI",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
     }
    ],
    "items": [
-    "https://anime.eiga.com/event/174515/",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
    ]
   },
   {
-   "title": "ちいかわ POP UP STORE in 神奈川・栃木・青森 12月11日開催!",
+   "title": "「名探偵コナン」×「秘密のケンミンSHOW 極」コラボ特番決定！ 原作者・青山剛昌オススメの鳥取グルメやコナンチーム制作のスペシャルOPムービーも！",
    "works": [
-    "ちいかわ"
-   ],
-   "category": "popup",
-   "tag": "유행 2위",
-   "when": "12/11(금) · 마감 1/10(일)",
-   "where": "",
-   "desc": "최근 14일 기사 219건으로 유행 2위. 보드에 지금 소식 13건이 있어요. 대표 소식: 「ちいかわ POP UP STORE」が、12月11日から2027年1月10日まで（会場により異なります）、マルイファミリー溝口・イオンモール佐野新都市・イオンモール下田の3会場にて開催決定!「ちいかわ」関連商品を税込2,200円以上購入するともらえるPOP UP STORE専用",
-   "links": [
-    {
-     "label": "コラボカフェ: ちいかわ POP UP STORE in 神奈川・栃木・青森 12月11日開催!",
-     "url": "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-mizonokuchi-sano-shimoda-2026/"
-    },
-    {
-     "label": "アニメ!アニメ!: 「치이카와 베이커리」가 나고야에 온다! 아즈키를 사용한 점포 한정 빵이나",
-     "url": "https://animeanime.jp/article/2026/11/28/105156.html"
-    },
-    {
-     "label": "コラボカフェ: 치이카와 베이커리 POP UP SHOP in 나고야 12월 11일부터 개",
-     "url": "https://collabo-cafe.com/events/collabo/chiikawa-bakery-nagoya-popup-parco-2026/"
-    }
-   ],
-   "items": [
-    "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-mizonokuchi-sano-shimoda-2026/",
-    "https://animeanime.jp/article/2026/11/28/105156.html",
-    "https://collabo-cafe.com/events/collabo/chiikawa-bakery-nagoya-popup-parco-2026/",
-    "https://collabo-cafe.com/events/collabo/chiikawa-mucha-photo-party-aeonmall-kumiyama-2026/",
-    "https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeonmall-kisarazu-2026/",
-    "https://collabo-cafe.com/events/collabo/chiikawa-shop-tieup-seven-eleven-ehoumaki-2027/"
-   ]
-  },
-  {
-   "title": "ホロライブ ポップアップショップ in 博多マルイ 12月11日開催!",
-   "works": [
-    "ホロライブ"
-   ],
-   "category": "popup",
-   "tag": "유행 4위",
-   "when": "12/11(금) · 마감 12/20(일)",
-   "where": "",
-   "desc": "최근 14일 기사 145건으로 유행 4위. 보드에 지금 소식 25건이 있어요. 대표 소식: 全国5会場を巡る「hololive production official pop up shop」の福岡会場が、12月11日から12月20日まで博多マルイ 7F イベントスペースにて開催決定!白銀ノエルさん・儒烏風亭らでんさんの描き下ろしバスガイドイメージビジュアルを使用した地",
-   "links": [
-    {
-     "label": "コラボカフェ: 홀로라이브 팝업 숍 in 하카타 마루이 12월 11일 개최!",
-     "url": "https://collabo-cafe.com/events/collabo/hololive-bus-guide-popup-shop-fukuoka-hakata-marui-2026/"
-    },
-    {
-     "label": "ホロライブ公式: 타카미네 루이 1st 라이브@Kanadevia Hall 정보 해금!",
-     "url": "https://hololivepro.com/news/20261004-01-307/"
-    },
-    {
-     "label": "PANORA: 때의 소라 활동 10주년을 기념한 요코하마 아레나 2DAYS 공연이 12",
-     "url": "https://panora.tokyo/archives/162374"
-    }
-   ],
-   "items": [
-    "https://collabo-cafe.com/events/collabo/hololive-bus-guide-popup-shop-fukuoka-hakata-marui-2026/",
-    "https://hololivepro.com/news/20261004-01-307/",
-    "https://panora.tokyo/archives/162374",
-    "https://collabo-cafe.com/events/collabo/hololive-event-regloss-toshimaen-niwanoyu-2026-2027/",
-    "https://panora.tokyo/archives/165861",
-    "https://game.watch.impress.co.jp/docs/news/2154932.html"
-   ]
-  },
-  {
-   "title": "「薬屋のひとりごと」壬猫と絶景を楽しめる♡ サンシャイン60展望台とのコラボイベント開催！ 描き下ろしグッズや限定メニューも♪",
-   "works": [
-    "薬屋のひとりごと"
+    "名探偵コナン"
    ],
    "category": "collab",
-   "tag": "유행 5위",
-   "when": "12/10(목)",
-   "where": "",
-   "desc": "최근 14일 기사 132건으로 유행 5위. 보드에 지금 소식 23건이 있어요. 대표 소식: 『劇場版 薬屋のひとりごと 亡妃の秘宝』の世界観を楽しめるコラボイベントの開催が決定。2026年12月10日より、サンシャイン60展望台 てんぼうパーク（東京・池袋）にて行われる。",
-   "links": [
-    {
-     "label": "アニメ!アニメ!: 「약사의 혼잣말」단 고양이와 절경을 즐길 수 있다♡ 선샤인 60 전망대와",
-     "url": "https://animeanime.jp/article/2026/11/28/105158.html"
-    },
-    {
-     "label": "コラボカフェ: 약사의 혼잣말 × 텐보우 파크 천공채연 12월 10일부터 개최!",
-     "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-tenbou-park-sunshine60-2026-add-info/"
-    },
-    {
-     "label": "アニメ!アニメ!: 유미 후의 진시님… 그럼!? 「약사의 혼잣말」×극락탕 콜라보레이션 제2탄",
-     "url": "https://animeanime.jp/article/2026/11/21/104980.html"
-    }
-   ],
-   "items": [
-    "https://animeanime.jp/article/2026/11/28/105158.html",
-    "https://collabo-cafe.com/events/collabo/kusuriya-movie-tenbou-park-sunshine60-2026-add-info/",
-    "https://animeanime.jp/article/2026/11/21/104980.html",
-    "https://dengekionline.com/article/202611/94429",
-    "https://collabo-cafe.com/events/collabo/gkmarketing-25h731hl/",
-    "https://collabo-cafe.com/events/collabo/kusuriya-movie-tenbou-park-sunshine60-2026/"
-   ]
-  },
-  {
-   "title": "グラニフで『ポケモン』グッズが12月8日発売！カントー御三家の長袖Tシャツ、背中のモンスターボールがお洒落なパーカーなど豊富なデザイン",
-   "works": [
-    "ポケットモンスター"
-   ],
-   "category": "goods",
-   "tag": "유행 6위",
-   "when": "12/8(화)",
-   "where": "",
-   "desc": "최근 14일 기사 101건으로 유행 6위. 보드에 지금 소식 18건이 있어요. 대표 소식: グラニフにて、『ポケットモンスター』のグッズが2026年12月8日発売！WEB先行予約も12月2日より開始。",
-   "links": [
-    {
-     "label": "インサイド: 그라니프에서 「포켓몬」상품이 12월 8일 발매! 칸토 미카야의 긴팔 T셔",
-     "url": "https://www.inside-games.jp/article/2026/12/02/191937.html"
-    },
-    {
-     "label": "コラボカフェ: ポケモンGO ポケモンセンターで12月9日よりシールプレゼント開催!",
-     "url": "https://collabo-cafe.com/events/collabo/pocket-monster-shop-tieup-pokemon-center-pokemon-go-sticker-2026/"
-    },
-    {
-     "label": "コラボカフェ: ぽこあポケモン「デリバードのギフトあつめ」12月11日より開催!",
-     "url": "https://collabo-cafe.com/events/collabo/pocoapokemon-delibird-gift-event-2026-2027/"
-    }
-   ],
-   "items": [
-    "https://www.inside-games.jp/article/2026/12/02/191937.html",
-    "https://collabo-cafe.com/events/collabo/pocket-monster-shop-tieup-pokemon-center-pokemon-go-sticker-2026/",
-    "https://collabo-cafe.com/events/collabo/pocoapokemon-delibird-gift-event-2026-2027/",
-    "https://collabo-cafe.com/events/collabo/pocket-monster-event-pokemon-go-ana-blue-2026-2027/",
-    "https://collabo-cafe.com/events/collabo/pocket-monster-event-namco-colorful-pop-campaign-2026/",
-    "https://animeanime.jp/article/2026/12/04/105331.html"
-   ]
-  },
-  {
-   "title": "にじさんじから「Happiness Gifts ～ウィンターデート2026～」グッズが登場　12/7 19時から販売開始",
-   "works": [
-    "にじさんじ"
-   ],
-   "category": "goods",
-   "tag": "유행 8위",
-   "when": "12/7(월) 19:00",
-   "where": "",
-   "desc": "최근 14일 기사 66건으로 유행 8위. 보드에 지금 소식 8건이 있어요. 대표 소식: ANYCOLOR株式会社 2026年12月7日(月)19時から「Happiness Gifts ～ウィンターデート2026～」グッズの販売を開始！ VTuberグループ「にじさんじ」所属の綺沙良、小清水透、白砂あやね、周",
-   "links": [
-    {
-     "label": "PANORA: にじさんじから「Happiness Gifts ～ウィンターデート2026～」グ",
-     "url": "https://panora.tokyo/archives/165871"
-    },
-    {
-     "label": "アニメ!アニメ!: 「にじさんじ」VTuberユニット・VOLTACTIONが撮り下ろしショットで2",
-     "url": "https://animeanime.jp/article/2026/12/01/105243.html"
-    },
-    {
-     "label": "コラボカフェ: 니지산지 니지키미 × 라운드 원 12월 17일부터 콜라보레이션 개최!",
-     "url": "https://collabo-cafe.com/events/collabo/nijisanji-shop-tieup-round1-girls-idol-festival-2026-2027/"
-    }
-   ],
-   "items": [
-    "https://panora.tokyo/archives/165871",
-    "https://animeanime.jp/article/2026/12/01/105243.html",
-    "https://collabo-cafe.com/events/collabo/nijisanji-shop-tieup-round1-girls-idol-festival-2026-2027/",
-    "https://panora.tokyo/archives/164491",
-    "https://collabo-cafe.com/events/collabo/nijisanji-desuwabattery-apollo-lucias-collabocampaign2026/",
-    "https://www.nijisanji.jp/news/i9kert9u7ps"
-   ]
-  },
-  {
-   "title": "「ハイキュー!!」日向、影山ら烏野高校メンバーの“帰り道”をポップでキュートに♪ 新規描き起こしグッズ登場「ジャンプフェスタ2027」",
-   "works": [
-    "ハイキュー!!"
-   ],
-   "category": "official",
    "tag": "유행 9위",
-   "when": "12/19(토)",
-   "where": "幕張メッセ",
-   "desc": "최근 14일 기사 65건으로 유행 9위. 보드에 지금 소식 7건이 있어요. 대표 소식: アニメ『ハイキュー!!』より、\"帰り道\"がテーマの新規描き起こしミニキャライラストを使用したグッズが登場。2026年12月19日・20日に千葉の幕張メッセ国際展示場にて開催される、「ジャンプフェスタ2027」内「中外鉱業ブース」にて先行販売されることが決定した。中外鉱業コンテンツ",
-   "links": [
-    {
-     "label": "アニメ!アニメ!: 「하이큐!!」히나타, 카게야마 등 카노고등학교 멤버의 “돌아가는 길”을 ",
-     "url": "https://animeanime.jp/article/2026/11/29/105198.html"
-    },
-    {
-     "label": "アニメ!アニメ!: 「하이큐!!」히나타와 카게야마들과 \"볼과 함께\"의 카페 타임 ♪ 신작 상",
-     "url": "https://animeanime.jp/article/2026/12/01/105259.html"
-    },
-    {
-     "label": "GAME Watch: 모스 버거×애니메이션 「하이큐!!」콜라보레이션, 「2027 모스 복주머니",
-     "url": "https://game.watch.impress.co.jp/docs/news/2153356.html"
-    }
-   ],
-   "items": [
-    "https://animeanime.jp/article/2026/11/29/105198.html",
-    "https://animeanime.jp/article/2026/12/01/105259.html",
-    "https://game.watch.impress.co.jp/docs/news/2153356.html",
-    "https://gengaten.info/2027/04/11326/",
-    "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-aeonmall-ayagawa-2027/",
-    "https://animeanime.jp/article/2026/11/22/105014.html"
-   ]
-  },
-  {
-   "title": "ジョジョの奇妙な冒険 コラボカフェ in PARCO 12月19日より開催!",
-   "works": [
-    "ジョジョの奇妙な冒険"
-   ],
-   "category": "collab",
-   "tag": "유행 10위",
-   "when": "12/19(토) · 마감 3/1(월)",
+   "when": "12/17(목)",
    "where": "",
-   "desc": "최근 14일 기사 63건으로 유행 10위. 보드에 지금 소식 8건이 있어요. 대표 소식: アニメ「ジョジョの奇妙な冒険」のコラボカフェ「ジョジョの奇妙な冒険 The Animation CAFE BY PARCO vol.1」が、12月19日から2027年3月1日まで渋谷・心斎橋・名古屋のPARCOにて順次開催決定!ディオの名セリフをモチーフにしたローストビーフや「T",
+   "desc": "최근 14일 기사 64건으로 유행 9위. 보드에 지금 소식 5건이 있어요. 대표 소식: アニメ放送30周年を迎えた『名探偵コナン』と、放送20年目を迎えた「秘密のケンミンSHOW 極」がコラボ。2026年12月17日よる8時54分より特別番組「秘密のコナンSHOW 極」の放送が決定した。",
    "links": [
     {
-     "label": "コラボカフェ: ジョジョの奇妙な冒険 コラボカフェ in PARCO 12月19日より開催!",
-     "url": "https://collabo-cafe.com/events/collabo/jojo-cafe-by-parco-vol1-2026/"
+     "label": "アニメ!アニメ!: 「名探偵コナン」×「秘密のケンミンSHOW 極」コラボ特番決定！ 原作者・青山剛",
+     "url": "https://animeanime.jp/article/2026/12/10/105492.html"
     },
     {
-     "label": "アニメ!アニメ!: 「원피스」 「조조」등의 상품 눈 깜짝! 미야노 마모루, 나카무라 유이치,",
-     "url": "https://animeanime.jp/article/2026/11/02/104425.html"
+     "label": "アニメハック: 名探偵コナン×ケンミンSHOW極、コラボ特番が12月17日放送　群馬と長野の県民",
+     "url": "https://anime.eiga.com/news/128050/"
     },
     {
-     "label": "コラボカフェ: 스틸·볼·런 4th STAGE 6월 25일 전달! 티저 PV 해금",
-     "url": "https://collabo-cafe.com/events/collabo/jojo-sbr-4th-stage-teaser-pv-2027/"
+     "label": "コラボカフェ: 名探偵コナン × USJ「名探偵コナン・ワールド」2月10日より開催!",
+     "url": "https://collabo-cafe.com/events/collabo/conan-usj-cool-japan-2027/"
     }
    ],
    "items": [
-    "https://collabo-cafe.com/events/collabo/jojo-cafe-by-parco-vol1-2026/",
-    "https://animeanime.jp/article/2026/11/02/104425.html",
-    "https://collabo-cafe.com/events/collabo/jojo-sbr-4th-stage-teaser-pv-2027/",
-    "https://www.inside-games.jp/article/2026/12/05/192147.html",
-    "https://kai-you.net/article/97339",
-    "https://www.inside-games.jp/article/2026/11/28/191731.html"
+    "https://animeanime.jp/article/2026/12/10/105492.html",
+    "https://anime.eiga.com/news/128050/",
+    "https://collabo-cafe.com/events/collabo/conan-usj-cool-japan-2027/",
+    "https://game.watch.impress.co.jp/docs/news/2163063.html",
+    "https://collabo-cafe.com/events/collabo/conanten-anime-30th-anniversary-exhibition-fukuoka-2027/"
    ]
   }
  ]
