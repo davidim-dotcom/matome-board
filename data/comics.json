@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-14T14:33:11.895587+09:00",
+ "updated": "2026-12-15T15:30:19.923411+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1185,7 +1185,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ee3455dc1e118bf513f7422b5a85af0b20570be581283ec91ac7edfeff5a82da515b8ad35d4",
-   "seenTo": 7517762,
+   "seenTo": 7529662,
    "coverNo": "comic_new6/7516794",
    "updatedAt": "2026-12-14T12:29"
   },
@@ -2284,16 +2284,31 @@
      "no": 7517762,
      "title": "번역) 나니와 금융도 218화",
      "date": "2026-12-14T14:11"
+    },
+    {
+     "no": 7525652,
+     "title": "번역) 나니와 금융도 219화(하이바라 익신룡 되다)",
+     "date": "2026-12-15T02:21"
+    },
+    {
+     "no": 7529662,
+     "title": "번역) 나니와 금융도 220화(최종장 돌입)",
+     "date": "2026-12-15T13:23"
+    },
+    {
+     "no": 7530555,
+     "title": "번역) 나니와 금융도 221화",
+     "date": "2026-12-15T14:58"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ebc485dc4e019bb513f7075b0a85ba3b7065445c1577a6031da9dff8c74c7232e5ddfa5d57f",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757b8454f99e3de093e8f8698d9905b32cbd6f6bcc4ccc7be75610f7bf1c978169da8f0dcfa54ea15f47806c75d3210425c6a7c78a2fdb2aaa",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7517762,
-   "coverNo": "comic_new6/7517762",
-   "updatedAt": "2026-12-14T14:11"
+   "seenTo": 7529662,
+   "coverNo": "comic_new6/7530555",
+   "updatedAt": "2026-12-15T14:58"
   },
   {
    "id": "닌자슬레이어|",
@@ -6190,7 +6205,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-14T14:34",
+   "updatedAt": "2026-12-15T15:31",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8072,7 +8087,9 @@
   7512432,
   7516794,
   7517105,
-  7517762
+  7517762,
+  7525652,
+  7529662
  ],
  "bad": [
   "comic_new6/6742384",
