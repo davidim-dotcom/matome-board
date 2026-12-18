@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-18T09:24:41.139554+09:00",
+ "updated": "2026-12-18T18:25:40.257268+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1185,7 +1185,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ee3455dc1e118bf513f7422b5a85af0b20570be581283ec91ac7edfeff5a82da515b8ad35d4",
-   "seenTo": 7565650,
+   "seenTo": 7570690,
    "coverNo": "comic_new6/7516794",
    "updatedAt": "2026-12-14T12:29"
   },
@@ -2339,16 +2339,26 @@
      "no": 7563559,
      "title": "번역) 나니와 금융도 226~227화",
      "date": "2026-12-18T01:15"
+    },
+    {
+     "no": 7567857,
+     "title": "번역) 나니와 금융도 228화",
+     "date": "2026-12-18T12:11"
+    },
+    {
+     "no": 7569099,
+     "title": "번역) 나니와 금융도 229화",
+     "date": "2026-12-18T14:25"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9ba8ec328327071e605c824337128c454d32c1989546c285f3583a36a1f935f0e92c3731d0c9b81f1f867c5355d1d6e93120bb9",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9ba8ec328327071e605c82433712be2f2491aa325f420a3067af48b1b078de33bd682fe634911a8afe44a6eb8b016adcf54ed1a",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7565650,
-   "coverNo": "comic_new6/7563559",
-   "updatedAt": "2026-12-18T01:15"
+   "seenTo": 7570690,
+   "coverNo": "comic_new6/7569099",
+   "updatedAt": "2026-12-18T14:25"
   },
   {
    "id": "닌자슬레이어|",
@@ -6245,7 +6255,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-18T09:25",
+   "updatedAt": "2026-12-18T18:26",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8133,7 +8143,9 @@
   7538127,
   7542223,
   7543316,
-  7563559
+  7563559,
+  7567857,
+  7569099
  ],
  "bad": [
   "comic_new6/6742384",
