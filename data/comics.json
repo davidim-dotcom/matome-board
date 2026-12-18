@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-18T18:25:40.257268+09:00",
+ "updated": "2026-12-19T04:44:58.056705+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1181,13 +1181,18 @@
      "no": 7516794,
      "title": "번역) 호리데이 야스미 트위터 모음 250",
      "date": "2026-12-14T12:29"
+    },
+    {
+     "no": 7572246,
+     "title": "번역) 호리데이 야스미 트위터 모음 251",
+     "date": "2026-12-18T19:40"
     }
    ],
    "rec": 251,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757a8454d561a054ec28c15bd9b9a4417f79a27ee3455dc1e118bf513f7422b5a85af0b20570be581283ec91ac7edfeff5a82da515b8ad35d4",
-   "seenTo": 7570690,
-   "coverNo": "comic_new6/7516794",
-   "updatedAt": "2026-12-14T12:29"
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9ba8ec328327071e605c824337124fb9b81eedd6668de4cc181211929dd3412697691705026b124eecc1a9890119adf78ad05d0",
+   "seenTo": 7576730,
+   "coverNo": "comic_new6/7572246",
+   "updatedAt": "2026-12-18T19:40"
   },
   {
    "id": "나니와금융도|",
@@ -2349,16 +2354,21 @@
      "no": 7569099,
      "title": "번역) 나니와 금융도 229화",
      "date": "2026-12-18T14:25"
+    },
+    {
+     "no": 7577121,
+     "title": "번역) 나니와 금융도 230화",
+     "date": "2026-12-19T03:23"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9ba8ec328327071e605c82433712be2f2491aa325f420a3067af48b1b078de33bd682fe634911a8afe44a6eb8b016adcf54ed1a",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757784540cabcce353eb24460af20bbb8aef91c41d60020fb6fb5c6499e3a1caf53febc4bd2d0a330d36ed2359bdf1d5e25450fa4535e5402e",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7570690,
-   "coverNo": "comic_new6/7569099",
-   "updatedAt": "2026-12-18T14:25"
+   "seenTo": 7576730,
+   "coverNo": "comic_new6/7577121",
+   "updatedAt": "2026-12-19T03:23"
   },
   {
    "id": "닌자슬레이어|",
@@ -6255,7 +6265,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-18T18:26",
+   "updatedAt": "2026-12-19T04:46",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7208,86 +7218,86 @@
     "https://m.dcinside.com/board/comic_new3/11525841": {
      "u": "https://m.dcinside.com/board/comic_new3/11525841",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/11555683": {
      "u": "https://m.dcinside.com/board/comic_new3/11555683",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/12120799": {
      "u": "https://m.dcinside.com/board/comic_new3/12120799",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/12654313": {
      "u": "https://m.dcinside.com/board/comic_new3/12654313",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/13201690": {
      "u": "https://m.dcinside.com/board/comic_new3/13201690",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/13748765": {
      "u": "https://m.dcinside.com/board/comic_new3/13748765",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/14276965": {
      "u": "https://m.dcinside.com/board/comic_new3/14276965",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new3/14817888": {
      "u": "https://m.dcinside.com/board/comic_new3/14817888",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/243311": {
      "u": "https://m.dcinside.com/board/comic_new4/243311",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/730877": {
      "u": "https://m.dcinside.com/board/comic_new4/730877",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/1260706": {
      "u": "https://m.dcinside.com/board/comic_new4/1260706",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/1773757": {
      "u": "https://m.dcinside.com/board/comic_new4/1773757",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/2838002": {
      "u": "https://m.dcinside.com/board/comic_new4/2838002",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/board/comic_new4/3332889": {
      "u": "https://m.dcinside.com/board/comic_new4/3332889",
      "ok": false,
-     "n": 9,
-     "t": "2026-12-12"
+     "n": 10,
+     "t": "2026-12-19"
     },
     "https://m.dcinside.com/mini/yukiyogo/297": {
      "u": "https://m.dcinside.com/board/comic_new4/3820320",
@@ -8145,7 +8155,8 @@
   7543316,
   7563559,
   7567857,
-  7569099
+  7569099,
+  7572246
  ],
  "bad": [
   "comic_new6/6742384",
