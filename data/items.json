@@ -1,5 +1,59 @@
 [
  {
+  "title": "ポケモン × よみうりランド  12月28日より30周年イベント開催!",
+  "category": "event",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ポケットモンスター"
+  ],
+  "eventDate": "2026-12-28T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-02-27T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/pokemon-yomiuriland-hanabiyori-2027/",
+  "summary": "ポケモン30周年と『ポケパーク カントー』開業1周年を記念した「カントー地方のポケモン大集合! in よみうりランド&HANA・BIYORI」が2026年12月28日から2027年2月27日まで開催されます。151匹の30周年ロゴパネルやキーワードラリー、観覧車のラッピング、ポケ",
+  "image": "https://collabo-cafe.com/wp-content/uploads/pokemon-yomiuriland-hanabiyori-2027-eyecatch-768x576.webp",
+  "addedAt": "2026-12-18T09:21:39.739336+09:00",
+  "scanned": true
+ },
+ {
+  "title": "「チェンソーマン レゼ篇」シネマライブ 2月13日・14日開催!",
+  "category": "live",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-02-13T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-22T23:59",
+  "deadline": "2026-12-22T00:00",
+  "venue": "パシフィコ横浜",
+  "ticketUrl": "https://eplus.jp/chainsawman-cinemalive/",
+  "ticketUrls": [
+   "https://eplus.jp/chainsawman-cinemalive/"
+  ],
+  "url": "https://collabo-cafe.com/events/collabo/chainsawman-reze-cinema-live-2027/",
+  "summary": "劇場版『チェンソーマン レゼ篇』-CINEMA LIVE 2027-が2027年2月13日・14日にパシフィコ横浜 国立大ホールで開催されます。全編上映と生演奏、牛尾憲輔さんのShort Live、席種と料金、12月22日までの先行抽選をまとめました。",
+  "image": "https://collabo-cafe.com/wp-content/uploads/chainsawman-reze-cinema-live-2027-kv-768x1086.jpg",
+  "addedAt": "2026-12-18T09:21:39.739336+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "イープラス先行抽選",
+    "s": "2026-12-22T23:59"
+   }
+  ],
+  "geo": [
+   35.458,
+   139.637
+  ],
+  "address": "神奈川県",
+  "placeGuess": true
+ },
+ {
   "title": "「SAO」「リゼロ」「このすば」…KADOKAWAの人気ラノベが渋谷に集結！「ライトノベル展2027」2月20日より開催",
   "category": "event",
   "source": "アニメ!アニメ!",
@@ -23,25 +77,6 @@
   ],
   "address": "東京都渋谷区",
   "placeGuess": true
- },
- {
-  "title": "「コードギアス 星追いのアスパル」27年3月から4か月連続で劇場上映　佐藤拓也、坂泰斗、能登麻美子らが出演",
-  "category": "event",
-  "source": "アニメハック",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2027-03-05T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://anime.eiga.com/news/128105/",
-  "summary": "アニメシリーズ「コードギアス 星追いのアスパル」が、2027年3月5日から4カ月連続でイベント上映されることが決定した。追加キャストとして、佐藤拓也、坂泰斗、堀内賢雄、内田夕夜、塚田悠衣、能登麻...",
-  "image": "https://media.eiga.com/images/movie/gallery.gif",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00",
-  "scanned": true
  },
  {
   "title": "高橋和希原画展 YU-GI-OH! ART WORKS",
@@ -1393,12 +1428,15 @@
   "ticketOpen": "",
   "deadline": "",
   "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
+  "ticketUrl": "https://livepocket.jp/t/s3s_e",
+  "ticketUrls": [
+   "https://livepocket.jp/t/s3s_e"
+  ],
   "url": "https://kai-you.net/article/97470",
   "summary": "1990年代のゲームセンターを舞台にした没入型エンターテインメント「いにしえのゲーセン」が、2027年2月18日（木）から3月7日（日）にかけて東京・高田馬場のゲーセンミカドで開催される。企画協力／エピソード監修には、ウメハラさん、ハイタニさん、ときどさんら、格闘ゲームシーンのレ",
   "image": "https://img.kai-you.net/storage/2026/12/ed01d9de-deb2-4805-931b-72a9a9493743/main/arcade-nostalgia-main.webp",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
+  "addedAt": "2026-12-18T04:38:11.141172+09:00",
+  "scanned": true
  },
  {
   "title": "「大神ミオ」2月24日に3rd Albumリリース決定！",
@@ -1418,7 +1456,8 @@
   "url": "https://hololivepro.com/news/20261207-01-322/",
   "summary": "カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、弊社が運営する女性VTuberグループ「ホロライブ」所属の「大神ミオ」の3rd Album『WOLFMARE』が2027年2月24日（水）にリリース決定したことをお知らせいたし […]",
   "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/12/261207_main.webp",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
+  "addedAt": "2026-12-18T04:38:11.141172+09:00",
+  "scanned": true
  },
  {
   "title": "「雪花ラミィ」2027年2月26日に東京ガーデンシアターにてソロライブ開催決定！",
@@ -1433,8 +1472,11 @@
   "ticketOpen": "",
   "deadline": "",
   "venue": "東京ガーデンシアター",
-  "ticketUrl": "",
-  "ticketUrls": [],
+  "ticketUrl": "https://l-tike.com/yukihana-lamy/",
+  "ticketUrls": [
+   "https://l-tike.com/yukihana-lamy/",
+   "https://hololive-production.zaiko.io/e/lamys-first-live"
+  ],
   "url": "https://hololivepro.com/news/20261129-01-320/",
   "summary": "カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、弊社が運営する女性VTuberグループ「ホロライブ」所属の「雪花ラミィ」のソロライブ 雪花ラミィ1st LIVE “Promesse de neige” Supported B […]",
   "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261129_main_3jnfd92.webp",
@@ -1444,6 +1486,8 @@
    139.7905
   ],
   "address": "東京都江東区",
+  "scanned": true,
+  "ps": true,
   "placeGuess": true
  },
  {
@@ -1461,7 +1505,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJeDZfM2ZzbE1xT1lkS1A0SzlBRFpwZzRtRFJWelNUWW56Wnc1VmllRGxPTVVlZVVhbHQ0UTlCWlgxeWFrUHo1amhHeXpXdFE5LWliZGo2TQ?oc=5",
   "summary": "",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
+  "addedAt": "2026-12-18T04:38:11.141172+09:00",
+  "scanned": true
  },
  {
   "title": "キラキラとドキドキの宝石箱『しゅごキャラ！20周年記念原画展～The Unlocked Sparkle～』をレポートの画像1/21",
@@ -1478,7 +1523,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZSkFfWDBRY2NyWkZfVy1oTDA1SmNpYkplaG4zMmZCeVI1THRXZVlGVDVCeVltTGN3NXFHOUU1QU1kUUpuaWtZc3Q2Mm1iSTFDSEJpeTY0eXBpdlplalNCOW5YUQ?oc=5",
   "summary": "",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
+  "addedAt": "2026-12-18T04:38:11.141172+09:00",
+  "scanned": true
  },
  {
   "title": "写真2/8｜てらおかなつみの「犬の絵」原画展が京都 蔦屋書店など7店舗で、ぬいぐるみチャーム＆すずらんリングも",
@@ -1497,26 +1543,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iSzV2OG5wbFV5N2pqQ19rdm5USUtJNmFCQWdHeWZ4dUZkSWx2cldxbElEWmNlQTFFa001WGFMVUsxMDBDWS0wN2xmQkl6My1qZUktSy14TWsyZDU4TU1YbjZMcWxjblVI?oc=5",
   "summary": "",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
- },
- {
-  "title": "写真3/8｜てらおかなつみの「犬の絵」原画展が京都 蔦屋書店など7店舗で、ぬいぐるみチャーム＆すずらんリングも",
-  "category": "exhibit",
-  "source": "ファッションプレス",
-  "platform": "rss",
-  "works": [
-   "犬の絵"
-  ],
-  "eventDate": "2027-03-08T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VaDZCaHFudXRJOVVZR0JpamxPTndoRUhCejNYRjFpTUR5b1VnY29zMDZkdHJ4bG1qRDZNcy1WeXZONW82N2VkaWhWcjZlZEh1RFBFeXhsY1F2cGdsLW5rdHUzd0RfY2Ux?oc=5",
-  "summary": "",
-  "addedAt": "2026-12-18T04:38:11.141172+09:00"
+  "addedAt": "2026-12-18T04:38:11.141172+09:00",
+  "scanned": true
  },
  {
   "title": "「薬屋のひとりごと」猫猫＆壬氏が駅名看板に登場♪ ラッピング列車運行も 京急コラボで追加企画開催【12月23日～】",
@@ -2069,6 +2097,7 @@
    139.7027
   ],
   "address": "東京都渋谷区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -2087,7 +2116,8 @@
   "url": "https://collabo-cafe.com/events/collabo/toukenranbu-cafe-sweets-paradise-2027-pre-info/",
   "summary": "「刀剣乱舞ONLINE」× スイーツパラダイスのコラボカフェ「すいーとちよこぱーてぃー!」が、2027年1月26日〜2月28日まで全国8店舗で順次開催。スーツ姿の山姥切長義や鶴丸国永ら10振りの描き下ろしビジュアルが公開!",
   "image": "https://collabo-cafe.com/wp-content/uploads/toukenranbu-sweets-paradise-2027-kv-768x543.jpg",
-  "addedAt": "2026-12-17T18:31:56.310294+09:00"
+  "addedAt": "2026-12-17T18:31:56.310294+09:00",
+  "scanned": true
  },
  {
   "title": "ブラッククローバー × 荒野行動 12月17日より初コラボ開催!",
@@ -2105,7 +2135,8 @@
   "url": "https://collabo-cafe.com/events/collabo/black-clover-event-knivesout-game-collabo-2026/",
   "summary": "TVアニメ「ブラッククローバー」と「荒野行動」の初コラボが、2026年12月17日から12月31日まで開催されます。アスタ・ユノ・ノエルのコラボアイテムが登場し、イベント参加でコラボガチャ最大30連分とノエルの衣装が無料でもらえます。",
   "image": "https://collabo-cafe.com/wp-content/uploads/black-clover-event-knivesout-game-collabo-2026-featured-768x432.jpg",
-  "addedAt": "2026-12-17T18:31:56.310294+09:00"
+  "addedAt": "2026-12-17T18:31:56.310294+09:00",
+  "scanned": true
  },
  {
   "title": "ホロライブ・一伊那尓栖が「Desktop Mate」に12/24登場　日英の録り下ろしボイス付きで2200円",
@@ -2124,7 +2155,9 @@
   "ticketUrls": [],
   "url": "https://panora.tokyo/archives/167172",
   "summary": "株式会社インフィニットループ 株式会社インフィニットループ(本社：北海道札幌市、代表取締役社長：小野真弘)は、Windows・Mac対応のデスクトップマスコットプラットフォーム「Desktop Mate」において、カバー The post ホロライブ・一伊那尓栖が「Desktop",
-  "addedAt": "2026-12-17T18:31:56.310294+09:00"
+  "addedAt": "2026-12-17T18:31:56.310294+09:00",
+  "scanned": true,
+  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/17131411/panora-20261217-ina-0.jpg"
  },
  {
   "title": "定期運転を終える新幹線500系の車内をVRで探検　ルクア大阪で2027年1/15に開催",
@@ -2141,7 +2174,9 @@
   "ticketUrls": [],
   "url": "https://panora.tokyo/archives/167091",
   "summary": "JR西日本SC開発株式会社 JR西日本SC開発株式会社（大阪市北区梅田／代表取締役社長:竹中 靖）が運営するJR大阪駅直結のファッションビル「ルクア大阪」は、2027年1月14日(木)～17日(日)の4日間、鉄道イベン The post 定期運転を終える新幹線500系の車内をVR",
-  "addedAt": "2026-12-17T18:31:56.310294+09:00"
+  "addedAt": "2026-12-17T18:31:56.310294+09:00",
+  "scanned": true,
+  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/17123713/14414-272-6106f548901dba495ec4476354ccb04a-646x361-1.webp"
  },
  {
   "title": "VTuberの配信収益を徴収しない新事務所「NON CREDIT」始動　ゲームを共同制作して収益を分配",
