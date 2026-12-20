@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:ba31959fdc9fff05-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] “社会が怖い！”「ぼざろ」ぼっちちゃ
@@ -23,7 +23,7 @@ URL:https://animeanime.jp/article/2026/12/20/105810.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c15592bd3f7a4091-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 「名探偵プリキュア！」＆歴代紫プリキ
@@ -38,7 +38,7 @@ URL:https://animeanime.jp/article/2026/12/20/105785.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d27cd675a0d48c-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261221T010000Z
 DTEND:20261221T013000Z
 SUMMARY:[판매·추첨 시작] 激レアな「ちいかわ」鎌倉店
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:314a6e6b01b13a98-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] こびとづかん ミニマルシェ in イオンモー
@@ -70,7 +70,7 @@ URL:https://collabo-cafe.com/events/collabo/kobitodukan-mini-marche-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:da34d755cd89b967-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 俺と悠兄! アニメガ×ソフマップ Goods Fair 1
@@ -83,7 +83,7 @@ URL:https://collabo-cafe.com/events/collabo/oretoyunii-animega-sofmap-goo
 END:VEVENT
 BEGIN:VEVENT
 UID:5979274c318de8a1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:[마감] ジョジョの奇妙な冒険 × TOKYOアニメツー
@@ -97,7 +97,7 @@ URL:https://collabo-cafe.com/events/collabo/tokyo-animetourism-2027-jojo-
 END:VEVENT
 BEGIN:VEVENT
 UID:815828bb44f4523e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] デジモンテイマーズ POP UP SHOP in ボークス
@@ -111,7 +111,7 @@ URL:https://collabo-cafe.com/events/collabo/digimon-tamers-sweets-diner-p
 END:VEVENT
 BEGIN:VEVENT
 UID:c38c1e8befb816bc-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:[마감] 薬屋のひとりごと 第2期展 in 松屋銀座 2027
@@ -125,7 +125,7 @@ URL:https://collabo-cafe.com/events/collabo/kusuriya-anime-2nd-exhibition
 END:VEVENT
 BEGIN:VEVENT
 UID:00d9e2889a0f2d1e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 蓮ノ空 × 豊島園 庭の湯 1月29日よりコラ
@@ -138,7 +138,7 @@ URL:https://collabo-cafe.com/events/collabo/hasunosora-niwanoyu-toshimaen
 END:VEVENT
 BEGIN:VEVENT
 UID:79f173baca9b6ef9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 蓮ノ空 × ディッパーダン 2月8日よりコラ
@@ -151,7 +151,7 @@ URL:https://collabo-cafe.com/events/collabo/hasunosora-shop-tieup-dipperd
 END:VEVENT
 BEGIN:VEVENT
 UID:742a1c81c55157cb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 超かぐや姫! ツクヨミ感謝祭 POPUP in 渋谷 1
@@ -166,7 +166,7 @@ URL:https://collabo-cafe.com/events/collabo/cho-kaguyahime-re-creation-st
 END:VEVENT
 BEGIN:VEVENT
 UID:8a72cf0cf3340d07-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] 仮面ライダーパステルへんし
@@ -178,7 +178,7 @@ URL:https://collabo-cafe.com/events/collabo/kamen-rider-pastel-henshin-nu
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb2eb6ce4ddc10d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] サンリオ × アベイル ハローキ
@@ -189,7 +189,7 @@ URL:https://collabo-cafe.com/events/collabo/sanrio-avail-item-20261226/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b1372777879ec1f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] おさるのジョージ うきうきマーケット in 
@@ -201,7 +201,7 @@ URL:https://collabo-cafe.com/events/collabo/curious-george-ukiuki-market-
 END:VEVENT
 BEGIN:VEVENT
 UID:2a6f35b36b5bdeaf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:[마감] 忘却バッテリー展 in 池袋サンシャインシ
@@ -214,7 +214,7 @@ URL:https://collabo-cafe.com/events/collabo/boukyakubattery-ten-exhibitio
 END:VEVENT
 BEGIN:VEVENT
 UID:26ae0734927a7e43-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:[판매·추첨 시작] 『にじさんじ 8th Anniversary LIVE 
@@ -225,7 +225,7 @@ URL:https://www.nijisanji.jp/news/he2ygqb4f8h
 END:VEVENT
 BEGIN:VEVENT
 UID:6113769b8d4aa23b-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261222T110000Z
 DTEND:20261222T113000Z
 SUMMARY:[판매·추첨 시작] まるで食べちゃいたい「リラ
@@ -242,7 +242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:61ea40009467ab94-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] 美しいと、思ってしまうッ!! 『ひゃくえ
@@ -254,7 +254,7 @@ URL:https://animeanime.jp/article/2026/12/19/105754.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1797de5b441d485c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] 【Amazon】クリスマスセールが12月23日まで
@@ -266,7 +266,7 @@ URL:https://dengekionline.com/article/202612/97931
 END:VEVENT
 BEGIN:VEVENT
 UID:ddcf82a9a6517c31-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] しまむら・アベイルで「夏目
@@ -278,21 +278,8 @@ DESCRIPTION:インサイド\nhttps://www.inside-games.jp/article/2026/12/
 URL:https://www.inside-games.jp/article/2026/12/19/192997.html
 END:VEVENT
 BEGIN:VEVENT
-UID:81e127f96bfb1567-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[판매·추첨 시작] 『ポケモン』バレンタインコ
- レクションが12月21日より先行予約開始！ピカチュウ
- たちが仲良くするデザインなど、可愛いパッケージ・
- 缶の全9アイテム
-DESCRIPTION:インサイド\nhttps://www.inside-games.jp/article/2026/12/
- 19/192980.html
-URL:https://www.inside-games.jp/article/2026/12/19/192980.html
-END:VEVENT
-BEGIN:VEVENT
 UID:f38bde5577050834-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:[마감] ブレス × ノイタミナショップ 連動キャン
@@ -305,7 +292,7 @@ URL:https://collabo-cafe.com/events/collabo/bless-noitamina-shop-campaign
 END:VEVENT
 BEGIN:VEVENT
 UID:10ecab6d5577fcf3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:[마감] シナモロール POP-UP STORE in 東京ソラマチ 1
@@ -318,7 +305,7 @@ URL:https://collabo-cafe.com/events/collabo/cinnamoroll-munyugurumi-patio
 END:VEVENT
 BEGIN:VEVENT
 UID:5a49fb3923179303-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] デジモンアドベンチャー ストア in キデイ
@@ -330,7 +317,7 @@ URL:https://collabo-cafe.com/events/collabo/digimon-adventure-dark-collec
 END:VEVENT
 BEGIN:VEVENT
 UID:13f5458b203ad069-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[마감] ブルーロック × THEキャラCAFE 1月13日より
@@ -343,7 +330,7 @@ URL:https://collabo-cafe.com/events/collabo/blue-lock-cafe-thechara-ikebu
 END:VEVENT
 BEGIN:VEVENT
 UID:e4e471956ee70007-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ラブライブ!サンシャイン!! POP UP in 新宿 1
@@ -356,7 +343,7 @@ URL:https://collabo-cafe.com/events/collabo/lovelive-sunshine-illuminatio
 END:VEVENT
 BEGIN:VEVENT
 UID:653df719b8729210-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[마감] 結界師 POP UP SHOP in 渋谷/京都 1月5日より開
@@ -369,7 +356,7 @@ URL:https://collabo-cafe.com/events/collabo/kekkaishi-popup-shop-tsutaya-
 END:VEVENT
 BEGIN:VEVENT
 UID:3597db39b6b42253-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] サンリオ × B.LEAGUE コラボグッ
@@ -381,7 +368,7 @@ URL:https://collabo-cafe.com/events/collabo/bleague-sanrio-characters-goo
 END:VEVENT
 BEGIN:VEVENT
 UID:68abd3711e965a50-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:[마감] メダリスト スポーツミックスカフェ 2027
@@ -394,7 +381,7 @@ URL:https://collabo-cafe.com/events/collabo/medalist-sports-mix-cafe-tree
 END:VEVENT
 BEGIN:VEVENT
 UID:a962d4bb81d42baf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:[마감] 忍たま乱太郎 × AMOCAFE 寝巻きで夜更かし
@@ -406,7 +393,7 @@ URL:https://collabo-cafe.com/events/collabo/nintama-nemaki-yofukashi-cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:699a9f6c4735cab0-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ウルトラマンティガ × ヴィレッジヴァン
@@ -418,7 +405,7 @@ URL:https://collabo-cafe.com/events/collabo/ultraman-tiga-village-vanguar
 END:VEVENT
 BEGIN:VEVENT
 UID:3c9aff1ba016de8f-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] Dr.STONE × スイパラ 1月28日より7
@@ -430,7 +417,7 @@ URL:https://collabo-cafe.com/events/collabo/dr-stone-cafe-sweets-paradise
 END:VEVENT
 BEGIN:VEVENT
 UID:8a20fd8ec24c203a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:[마감] 入間くん 10周年 POP UP SHOP 2027年2月27日より
@@ -442,7 +429,7 @@ URL:https://collabo-cafe.com/events/collabo/irumakun-10th-anniversary-col
 END:VEVENT
 BEGIN:VEVENT
 UID:e225eb03aad18f34-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[마감] 進撃の巨人 × 郵便局 やぎの郵便屋さんグ
@@ -454,7 +441,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-mochocho-yagi
 END:VEVENT
 BEGIN:VEVENT
 UID:5ca6e274082ce46a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] 漫画家 魚豊の10年間を振り返る展覧会「UO
@@ -464,7 +451,7 @@ URL:https://kai-you.net/article/97485
 END:VEVENT
 BEGIN:VEVENT
 UID:2147abb2740bd82d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 子どものころ好きだった『しゅごキャラ
@@ -481,7 +468,7 @@ URL:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckE2bkxrN2tfd3ls
 END:VEVENT
 BEGIN:VEVENT
 UID:587d1e70ca8e36c6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:[마감] 漢検が「かんじはいし」展を開催へ　戦
@@ -493,7 +480,7 @@ URL:https://kai-you.net/article/97455
 END:VEVENT
 BEGIN:VEVENT
 UID:7cb2b71148c2ed1e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 「SAO」「リゼロ」「このすば」…KADOKAWAの
@@ -508,7 +495,7 @@ URL:https://animeanime.jp/article/2026/12/17/105710.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fda2d205407cdea9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:[마감] ニトロキラル × カラオケの鉄人 1月28日よ
@@ -521,7 +508,7 @@ URL:https://collabo-cafe.com/events/collabo/nitrochiral-shop-tieup-karate
 END:VEVENT
 BEGIN:VEVENT
 UID:e6b8e823239d7410-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] ライトノベル展2027 渋谷TSUTAYAで2月20日よ
@@ -535,7 +522,7 @@ URL:https://collabo-cafe.com/events/collabo/lanove-ex-2027-kadokawa-shibu
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2961a81507f9fc-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] クトゥルフ神話TRPG 邪神感謝祭 in 錦糸町
@@ -548,7 +535,7 @@ URL:https://collabo-cafe.com/events/collabo/cthulhu-trpg-jashin-kanshasai
 END:VEVENT
 BEGIN:VEVENT
 UID:c7be548755058484-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[마감] まなざしは閃光 × ファボテリア 12月25日
@@ -562,7 +549,7 @@ URL:https://collabo-cafe.com/events/collabo/manazashihasenkou-cafe-favote
 END:VEVENT
 BEGIN:VEVENT
 UID:57f1e4d6fd1263e8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] NARUTO疾風伝 ポップアップストア in 原宿 12
@@ -576,7 +563,7 @@ URL:https://collabo-cafe.com/events/collabo/naruto-shippuden-shinobi-chro
 END:VEVENT
 BEGIN:VEVENT
 UID:f92ba42f183ef5a3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 「ハローキティ」ズボラさんに優しい♪
@@ -590,7 +577,7 @@ URL:https://animeanime.jp/article/2026/12/18/105717.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a450ff7a61d19e6f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 『FF』植松伸夫楽曲のケルト音楽コンサー
@@ -602,7 +589,7 @@ URL:https://dengekionline.com/article/202612/97834
 END:VEVENT
 BEGIN:VEVENT
 UID:79ef928dc15f5cf6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 第一次世界大戦の塹壕戦をテーマにした
@@ -613,7 +600,7 @@ URL:https://www.4gamer.net/games/068/G106835/20261218012/
 END:VEVENT
 BEGIN:VEVENT
 UID:874825c25df3c4f4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] 「龍が如く 極」が90％オフ（税込298円）
@@ -623,7 +610,7 @@ URL:https://www.4gamer.net/games/423/G042335/20261218010/
 END:VEVENT
 BEGIN:VEVENT
 UID:983e0f1f75014233-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 幼い頃のアナとエルサが主役
@@ -636,7 +623,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2166069.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9f43ce42977855bd-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] 「タイトーくじ HORSE HEROES 2025
@@ -648,7 +635,7 @@ URL:https://game.watch.impress.co.jp/docs/kikaku/2162602.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7e396f7289f2ebbc-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[판매·추첨 시작] サブウェイ福袋が12月28日発売
@@ -660,7 +647,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165901.html
 END:VEVENT
 BEGIN:VEVENT
 UID:54ad2d52a1076e6a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 鬼灯の冷徹 POP UP SHOP in 東京交通会館 12月1
@@ -672,7 +659,7 @@ URL:https://collabo-cafe.com/events/collabo/hozukino-reitetsu-princesscaf
 END:VEVENT
 BEGIN:VEVENT
 UID:62affbd30de381b9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] BEYBLADE X POP UP SHOP mini in アニメイト 12月19
@@ -684,7 +671,7 @@ URL:https://collabo-cafe.com/events/collabo/beybladex-mini-popup-animate-
 END:VEVENT
 BEGIN:VEVENT
 UID:b51584f91237682d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:[마감] ガンダムSEED FREEDOM ZERO×JR東海 推し旅 1月18
@@ -696,7 +683,7 @@ URL:https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-jrto
 END:VEVENT
 BEGIN:VEVENT
 UID:ea137ddad6456165-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] ミルキーサブウェイ × ジョイポリス 12月2
@@ -708,7 +695,7 @@ URL:https://collabo-cafe.com/events/collabo/milkygalacticuniverse-theme-p
 END:VEVENT
 BEGIN:VEVENT
 UID:7819109e4820ca5d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[판매·추첨 시작] リトルツインスターズ 新作ア
@@ -720,7 +707,7 @@ URL:https://collabo-cafe.com/events/collabo/little-twin-stars-kikilala-bi
 END:VEVENT
 BEGIN:VEVENT
 UID:5c9e306ea228bdfb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20270102T025900Z
 DTEND:20270102T032900Z
 SUMMARY:[마감] 五等分の花嫁 × モンスト 12月18日よりク
@@ -737,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb36fd7a68dd8f2e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:[마감] 銀魂 立ち向かえ! 銀魂PLAZA in ロフト6店舗 
@@ -749,7 +736,7 @@ URL:https://collabo-cafe.com/events/collabo/gintama-tachimukae-plaza-loft
 END:VEVENT
 BEGIN:VEVENT
 UID:d3ce1d8a5efd25da-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:[마감] 転スラ × スイパラ 1月21日より4店舗でコ
@@ -761,7 +748,7 @@ URL:https://collabo-cafe.com/events/collabo/tensura-cafe-sweets-paradise-
 END:VEVENT
 BEGIN:VEVENT
 UID:6336dc6ddaa47b4a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] まとスレ POP UP SHOP in 上野マルイ 2027年1月8
@@ -773,7 +760,7 @@ URL:https://collabo-cafe.com/events/collabo/matoseiheislave-champagne-jac
 END:VEVENT
 BEGIN:VEVENT
 UID:5e378e2c3f809e9c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 進撃の巨人 星空コート POP UP STORE in 池袋
@@ -786,7 +773,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-hoshizora-coa
 END:VEVENT
 BEGIN:VEVENT
 UID:892fa30b83088c90-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 朱色の仮面 POP UP SHOP in 池袋PARCO 12月23日よ
@@ -799,7 +786,7 @@ URL:https://collabo-cafe.com/events/collabo/vermilion-mask-episode1-memor
 END:VEVENT
 BEGIN:VEVENT
 UID:06a512e0b156cf14-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 探偵はもう、死んでいる。 秋葉原でコラ
@@ -812,7 +799,7 @@ URL:https://collabo-cafe.com/events/collabo/tanmoshi-cafe-curemaid-cafe-a
 END:VEVENT
 BEGIN:VEVENT
 UID:02c225bcb8b3a5c2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 僕ヤバ 完結記念 POP UP SHOP in 大阪 12月18日
@@ -824,7 +811,7 @@ URL:https://collabo-cafe.com/events/collabo/bokuyaba-kanketsu-popup-shop-
 END:VEVENT
 BEGIN:VEVENT
 UID:90cb26bcab51f5ad-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 漫画家 しりあがり寿先生 POP UP in 浅草 12
@@ -836,7 +823,7 @@ URL:https://collabo-cafe.com/events/collabo/shiriagari-oyaji-popup-asakus
 END:VEVENT
 BEGIN:VEVENT
 UID:84d5b169f1153aa0-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261223T090000Z
 DTEND:20261223T093000Z
 SUMMARY:[판매·추첨 시작] 花譜の“もう一つの姿”廻花
@@ -852,7 +839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ade3762f0e22b63-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:[마감] ポケモン × よみうりランド  12月28日より3
@@ -864,7 +851,7 @@ URL:https://collabo-cafe.com/events/collabo/pokemon-yomiuriland-hanabiyor
 END:VEVENT
 BEGIN:VEVENT
 UID:52ce93dc7f2baf80-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:[마감] ポケモン30周年イベントがよみうりランド
@@ -876,7 +863,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165804.html
 END:VEVENT
 BEGIN:VEVENT
 UID:65e73a8d502bf315-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[판매·추첨 시작] 「WAH!」やタコパンチも！「Desk
@@ -888,7 +875,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165810.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cf0612b203806ab4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:[마감] リラックマ × おふろcafé 全国12店舗で1月8
@@ -900,7 +887,7 @@ URL:https://collabo-cafe.com/events/collabo/rilakkuma-cafe-ofuro-cafe-goy
 END:VEVENT
 BEGIN:VEVENT
 UID:7754eb4a168ad3f7-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:[판매·추첨 시작] トムとジェリー Happyくじ第6弾 
@@ -912,7 +899,7 @@ URL:https://collabo-cafe.com/events/collabo/tomandjerry-kuji-happy-kuji-f
 END:VEVENT
 BEGIN:VEVENT
 UID:627aa72182373797-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:[마감] 「原神」のオフラインイベント「雪国か
@@ -924,7 +911,7 @@ URL:https://www.4gamer.net/games/486/G048621/20261217019/
 END:VEVENT
 BEGIN:VEVENT
 UID:f303d20f6e4eb8d2-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[판매·추첨 시작] ディズニー「ミニーのファン
@@ -936,7 +923,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165784.html
 END:VEVENT
 BEGIN:VEVENT
 UID:73086439f3a3eab8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:[마감] 「原神」の世界が冬の横浜に！「雪国か
@@ -950,7 +937,7 @@ URL:https://game.watch.impress.co.jp/docs/kikaku/2165670.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e3375a14d24a6a9c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261223T145900Z
 DTEND:20261223T152900Z
 SUMMARY:[마감] Amazon「クリスマスSale」、12月23日23時59分
@@ -967,7 +954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d5d46c59ce4b7f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] スタバ「Red/Green Holiday キャンペーン」が12
@@ -979,7 +966,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165612.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1f16f657294f5ee6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20270106T145900Z
 DTEND:20270106T152900Z
 SUMMARY:[마감] マクドナルド、「鬼滅の刃クルーセット
@@ -996,7 +983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a294a3d206036225-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[마감] 最大70%オフ！ Switchタイトルを対象とした
@@ -1008,7 +995,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2165565.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fed61ba19a4387b3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] コードギアス 星追いのアスパル 2027年3月5
@@ -1020,7 +1007,7 @@ URL:https://collabo-cafe.com/events/collabo/code-geass-aspal-screening-sc
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4f3fb45b407b79-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] ダンダダン × #コンパス 12月21日よりモモ
@@ -1032,7 +1019,7 @@ URL:https://collabo-cafe.com/events/collabo/dandadan-event-sharp-compass-
 END:VEVENT
 BEGIN:VEVENT
 UID:71af25b8614a7870-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] ドラゴンクエスト アイランド ストア in 
@@ -1044,7 +1031,7 @@ URL:https://collabo-cafe.com/events/collabo/dragonquest-island-winter-car
 END:VEVENT
 BEGIN:VEVENT
 UID:a306d7d2ead8dc28-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] ブシロードクリエイティブ POP UP in 表参道
@@ -1057,7 +1044,7 @@ URL:https://collabo-cafe.com/events/collabo/bushiroad-creative-discover-y
 END:VEVENT
 BEGIN:VEVENT
 UID:0143319c0d8e4449-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] ブラッククローバー × 荒野行動 12月17日
@@ -1069,7 +1056,7 @@ URL:https://collabo-cafe.com/events/collabo/black-clover-event-knivesout-
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab0d476e796d4cc-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] VTuberの配信収益を徴収しない新事務所「NO
@@ -1079,7 +1066,7 @@ URL:https://kai-you.net/article/97468
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd684c50ced0966-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] TinyTAN POPUP STORE in イオンモール津田沼 12月
@@ -1091,7 +1078,7 @@ URL:https://collabo-cafe.com/events/collabo/tinytan-sangsangjapan-popup-a
 END:VEVENT
 BEGIN:VEVENT
 UID:1dfc6f50e80d7f55-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] フィニアスとファーブ POP UP STORE in 渋谷 12
@@ -1105,7 +1092,7 @@ URL:https://collabo-cafe.com/events/collabo/phineas-and-ferb-characolle-p
 END:VEVENT
 BEGIN:VEVENT
 UID:ea4e06bd45b5bf70-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] コミックガルド 10周年 ストア in ゲーマー
@@ -1118,7 +1105,7 @@ URL:https://collabo-cafe.com/events/collabo/comic-gardo-10th-anniv-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:045b2e12069096a2-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[판매·추첨 시작] ケロケロキング ポップアップ
@@ -1132,7 +1119,7 @@ URL:https://collabo-cafe.com/events/collabo/kerokeroking-diskunion-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:045b2e12069096a2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] ケロケロキング ポップアップショップ in 
@@ -1146,7 +1133,7 @@ URL:https://collabo-cafe.com/events/collabo/kerokeroking-diskunion-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:6b237857ee3fe3af-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] コードギアス × OK COFFEE コラボ第2弾 12月19
@@ -1159,7 +1146,7 @@ URL:https://collabo-cafe.com/events/collabo/code-geass-okcoffee-2nd-colla
 END:VEVENT
 BEGIN:VEVENT
 UID:b4afd1b70b18bf14-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:[마감] ラブライブ! 虹ヶ咲 × アクアシティお台
@@ -1174,7 +1161,7 @@ URL:https://collabo-cafe.com/events/collabo/lovelive-nijigaku-pop-up-stor
 END:VEVENT
 BEGIN:VEVENT
 UID:6c7af77c9e238328-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[판매·추첨 시작] ラブライブ!虹ヶ咲 完結編 最
@@ -1187,7 +1174,7 @@ URL:https://collabo-cafe.com/events/collabo/lovelive-nijigaku-chapter3-la
 END:VEVENT
 BEGIN:VEVENT
 UID:cadd9f2df21eb7cb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] Qpa お年賀フェア2027 × グラッテ 1月1日よ
@@ -1200,7 +1187,7 @@ URL:https://collabo-cafe.com/events/collabo/qpa-cafe-gratte-onenga-fair-2
 END:VEVENT
 BEGIN:VEVENT
 UID:b77805c6d044b180-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] FT4 GENTLEMEN記念カフェ 12月18日より渋谷で
@@ -1214,7 +1201,7 @@ URL:https://collabo-cafe.com/events/collabo/full-throttle4-cafe-shibuya10
 END:VEVENT
 BEGIN:VEVENT
 UID:127ea16e2ad727ce-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ぷりぷりうちゅうじん カフェ in 大阪 2027
@@ -1227,7 +1214,7 @@ URL:https://collabo-cafe.com/events/collabo/puripuri-uchujin-cafe-thechar
 END:VEVENT
 BEGIN:VEVENT
 UID:58dc467344b4eeae-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] hankachi POP-UP TOUR in キラリナ京王吉祥寺 1月
@@ -1240,7 +1227,7 @@ URL:https://collabo-cafe.com/events/collabo/hankachi-bringing-home-the-st
 END:VEVENT
 BEGIN:VEVENT
 UID:748a6d4b4b95a7a4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] トリッカル × キュアメイドカフェ 12月24
@@ -1253,7 +1240,7 @@ URL:https://collabo-cafe.com/events/collabo/trickcal-cafe-curemaid-cafe-a
 END:VEVENT
 BEGIN:VEVENT
 UID:ce1202a6237c6279-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] REALITY スターライバー コラボカフェ 12月17
@@ -1265,22 +1252,8 @@ URL:https://collabo-cafe.com/events/collabo/reality-cafe-asan-star-liver-
  christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:e447ddbd7816e52d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[판매·추첨 시작] 「ちいかわ」ハチワレ、うさ
- ぎ達が福を呼ぶ♪セブンの恵方巻とコラボ！サラダ＆
- 海老カツタルタルが登場
-DESCRIPTION:「치이카와」하치왈렛\, 토끼들이 복을 부른
- 다♪세븐의 혜방권과 콜라보레이션! 샐러드 & 새우 커
- 틀릿 타르가 등장\nアニメ!アニメ!\nhttps://animeanime.jp/art
- icle/2026/12/15/105652.html
-URL:https://animeanime.jp/article/2026/12/15/105652.html
-END:VEVENT
-BEGIN:VEVENT
 UID:af2deb64bf982fb9-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[판매·추첨 시작] グラニフ×「トイ・ストーリー
@@ -1295,7 +1268,7 @@ URL:https://www.inside-games.jp/article/2026/12/16/192766.html
 END:VEVENT
 BEGIN:VEVENT
 UID:863c847447a9f3f9-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261221T010000Z
 DTEND:20261221T013000Z
 SUMMARY:[판매·추첨 시작] 「ちいかわ」鎌倉店限定グッ
@@ -1314,7 +1287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01a1c251ad62cdde-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261229T145900Z
 DTEND:20261229T152900Z
 SUMMARY:[마감] 【Amazonセール】エナドリ「ZONe」×「呪術
@@ -1333,7 +1306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3aa873dce7f2d8d3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] 可哀想に! ギラギラサーカス団 POP UP in 3会
@@ -1346,7 +1319,7 @@ URL:https://collabo-cafe.com/events/collabo/kawaisouni-giragira-circus-to
 END:VEVENT
 BEGIN:VEVENT
 UID:b5b9c5a495d1276c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] まねけなくなったまねきねこ まねこ 原画
@@ -1359,7 +1332,7 @@ URL:https://collabo-cafe.com/events/collabo/maneko-gengaten-tenjikai-cats
 END:VEVENT
 BEGIN:VEVENT
 UID:609f6e9aa99a91b1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] キャッチ!ティニピン POP UP in 枚方モール 1
@@ -1372,7 +1345,7 @@ URL:https://collabo-cafe.com/events/collabo/catchteenieping-heisei-gyaru-
 END:VEVENT
 BEGIN:VEVENT
 UID:d1dc624dbc1e2b5d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] つくみずわーるど2027 3作品合同 in 秋葉原 
@@ -1386,7 +1359,7 @@ URL:https://collabo-cafe.com/events/collabo/tsukumizu-world-2027-volks-ak
 END:VEVENT
 BEGIN:VEVENT
 UID:ea576ff4e3babd0a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20270105T025900Z
 DTEND:20270105T032900Z
 SUMMARY:[마감] 薬屋のひとりごと × 逆転オセロニア 12月1
@@ -1404,7 +1377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5323f41a870b69d2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] Paradox Live on Stage POP UP STORE in 新宿 1月9日よ
@@ -1418,7 +1391,7 @@ URL:https://collabo-cafe.com/events/collabo/paradox-live-stage-rage-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:77c701996f9e1206-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 仮面ライダーストア ポップアップ in アテ
@@ -1431,7 +1404,7 @@ URL:https://collabo-cafe.com/events/collabo/kamen-rider-store-winter-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:5e4f31e70208ff39-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] beatmania IIDX & jubeat POP UP in 秋葉原 12月26日
@@ -1445,7 +1418,7 @@ URL:https://collabo-cafe.com/events/collabo/beatmania-iidx-jubeat-goods-p
 END:VEVENT
 BEGIN:VEVENT
 UID:660df09beb83766a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] からかい上手の高木さん POP UP in タワレコ
@@ -1460,7 +1433,7 @@ URL:https://collabo-cafe.com/events/collabo/karakai-takagisan-idol-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:9f8f6bfc309647b6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:[마감] フルバ × SENMARU 苺のコラボカフェ 1月14日
@@ -1473,7 +1446,7 @@ URL:https://collabo-cafe.com/events/collabo/fruits-basket-cafe-senmaru-fr
 END:VEVENT
 BEGIN:VEVENT
 UID:acc26669068c580f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] アズールレーン びそくぜんしんっ! スト
@@ -1487,7 +1460,7 @@ URL:https://collabo-cafe.com/events/collabo/azurlane-bisoku-water-sabage-
 END:VEVENT
 BEGIN:VEVENT
 UID:782be1e7fa11dad4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] マインクラフト × ファミマ コラボキャン
@@ -1500,7 +1473,7 @@ URL:https://collabo-cafe.com/events/collabo/minecraft-family-mart-campaig
 END:VEVENT
 BEGIN:VEVENT
 UID:19c5b04d43a66c0c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[마감] ANYCOLOR新プロジェクト「SKI:PHIX」の4人が渋
@@ -1514,7 +1487,7 @@ URL:https://panora.tokyo/archives/166856
 END:VEVENT
 BEGIN:VEVENT
 UID:28b91170d9c0c181-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] 「ブルーイのハッピースナップ」，クリ
@@ -1524,7 +1497,7 @@ URL:https://www.4gamer.net/games/993/G099378/20261214025/
 END:VEVENT
 BEGIN:VEVENT
 UID:5e80ec9f13d1b164-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:[판매·추첨 시작] GU×「サンリオ」コラボグッズ
@@ -1536,7 +1509,7 @@ URL:https://www.inside-games.jp/article/2026/12/14/192679.html
 END:VEVENT
 BEGIN:VEVENT
 UID:19deeca84e7b2f8b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:[마감] 「ガンダムSEED」シリーズを振り返る記念
@@ -1549,7 +1522,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2164870.html
 END:VEVENT
 BEGIN:VEVENT
 UID:98f34c448af7e7b1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] ペン付属のAndroidタブレット「Yoga Tab Plus」
@@ -1561,7 +1534,7 @@ URL:https://game.watch.impress.co.jp/docs/topic/special/2164652.html
 END:VEVENT
 BEGIN:VEVENT
 UID:4b11948b35cc1e97-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:[마감] 進撃の巨人 再響 POP UP SHOP in TSUTAYA 12月23日
@@ -1573,7 +1546,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-saikyou-rebui
 END:VEVENT
 BEGIN:VEVENT
 UID:a98e395968370144-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 教育番組 げんじつポップアップ in 静岡PAR
@@ -1585,7 +1558,7 @@ URL:https://collabo-cafe.com/events/collabo/kyoiku-tv-genjitsu-popup-good
 END:VEVENT
 BEGIN:VEVENT
 UID:cc75638bd8dce618-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] 麻倉もも 10th Tour 開催記念 POP UP SHOP in HMV 1
@@ -1597,7 +1570,7 @@ URL:https://collabo-cafe.com/events/collabo/asakura-momo-relier-popup-hmv
 END:VEVENT
 BEGIN:VEVENT
 UID:06a77f7323c4b1cb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] ブルブルくん × カピバラさん カフェ 2027
@@ -1609,7 +1582,7 @@ URL:https://collabo-cafe.com/events/collabo/buruburu-kapibarasan-cafe-wak
 END:VEVENT
 BEGIN:VEVENT
 UID:0cabded1748e66b4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:[마감] THE GUNDAM BASE POP-UP in ららぽーと富士見 1月7
@@ -1621,7 +1594,7 @@ URL:https://collabo-cafe.com/events/collabo/gundam-base-saitama-popup-lal
 END:VEVENT
 BEGIN:VEVENT
 UID:4b257767fbb8ab35-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] とんがり帽子のアトリエ POP UP SHOP in 秋葉
@@ -1634,7 +1607,7 @@ URL:https://collabo-cafe.com/events/collabo/tongariboushi-wonderland-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:4f1fb4c166238a7b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] シンフォギアXV 15周年 POP UP STORE in 秋葉原 
@@ -1647,7 +1620,7 @@ URL:https://collabo-cafe.com/events/collabo/symphogear-xv-flower-dress-po
 END:VEVENT
 BEGIN:VEVENT
 UID:89cac7b08e8bbf25-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] つぶらな瞳の仲間達 POPUP SHOP in ヤマシロ
@@ -1659,7 +1632,7 @@ URL:https://collabo-cafe.com/events/collabo/tsuburana-nakamatachi-powapow
 END:VEVENT
 BEGIN:VEVENT
 UID:d14bc92e44e011ba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] 桃源暗鬼 3タイトル発売記念連特典 in ア
@@ -1671,7 +1644,7 @@ URL:https://collabo-cafe.com/events/collabo/tougen-anki-3titles-animate-f
 END:VEVENT
 BEGIN:VEVENT
 UID:8d2824362f476699-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 黒留ハガネ「崩壊世界の魔法
@@ -1683,7 +1656,7 @@ URL:https://collabo-cafe.com/events/collabo/hokai-sekai-no-mahotsue-shoku
 END:VEVENT
 BEGIN:VEVENT
 UID:09df44be843dab96-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 「ポケットモンスタースペシ
@@ -1695,7 +1668,7 @@ URL:https://collabo-cafe.com/events/collabo/pokemon-special-comics65-rele
 END:VEVENT
 BEGIN:VEVENT
 UID:38d5d23b58bc55d2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] ベイブレードX POP UP SHOP in 渋谷 2027年1月7
@@ -1708,7 +1681,7 @@ URL:https://collabo-cafe.com/events/collabo/beybladex-jan-popup-tokyo-ani
 END:VEVENT
 BEGIN:VEVENT
 UID:3e3aa57f8cb34fca-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] とこクズ POP UP SHOP in 池袋P´PARCO 2027年1月7
@@ -1721,7 +1694,7 @@ URL:https://collabo-cafe.com/events/collabo/tokokuzu-pink-highschool-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:0bfc1c15327b9644-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[마감] 『超かぐや姫！』新作グッズがコミケ「C1
@@ -1732,7 +1705,7 @@ URL:https://kai-you.net/article/97433
 END:VEVENT
 BEGIN:VEVENT
 UID:acea2b11e8689189-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 人生を変えたコント POP UP in HMV&BOOKS渋谷 12
@@ -1745,7 +1718,7 @@ URL:https://collabo-cafe.com/events/collabo/jinsei-wo-kaeta-conte-hmv-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:87ba2e0ab0949dbe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] 鬼滅の刃 × マクドナルド クルーセット 12
@@ -1757,7 +1730,7 @@ URL:https://collabo-cafe.com/events/collabo/kimetsu-mcdonalds-crew-set-20
 END:VEVENT
 BEGIN:VEVENT
 UID:24795235dd072d07-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 恋と深空 ポップアップストア in アニメイ
@@ -1769,7 +1742,7 @@ URL:https://collabo-cafe.com/events/collabo/loveanddeepspace-onlyshop-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:b2e672df8272534d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] VIVANT POP-UP in あべのハルカス近鉄本店 12月
@@ -1782,7 +1755,7 @@ URL:https://collabo-cafe.com/events/collabo/vivant-25-popup-store-abeno-h
 END:VEVENT
 BEGIN:VEVENT
 UID:b01eb212c851ac2a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] プリオケ POP UP SHOP in あべのHoop 2027年1月16
@@ -1794,7 +1767,7 @@ URL:https://collabo-cafe.com/events/collabo/princess-session-bansna-naviy
 END:VEVENT
 BEGIN:VEVENT
 UID:59c85e30d02db8f1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] mofusand POP UP SHOP in 茨城 京成百貨店 12月18
@@ -1806,7 +1779,7 @@ URL:https://collabo-cafe.com/events/collabo/mofusand-keisei-popup-shop-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:362ab6d05028cab7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261221T045900Z
 DTEND:20261221T052900Z
 SUMMARY:[마감] メガドライブ向け名作シューティング「
@@ -1823,7 +1796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ea86b2f5be73bb5-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] シナモロール 25周年 in ハーモニーランド 
@@ -1835,7 +1808,7 @@ URL:https://collabo-cafe.com/events/collabo/cinnamoroll-25th-anniversary-
 END:VEVENT
 BEGIN:VEVENT
 UID:2c16f59718475a56-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] エスターバニー × マイメロディ ストア in
@@ -1847,7 +1820,7 @@ URL:https://collabo-cafe.com/events/collabo/esther-bunny-mymelody-after-s
 END:VEVENT
 BEGIN:VEVENT
 UID:90badb13270d8055-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:[판매·추첨 시작] 「ジョジョ」“メメタァ”…
@@ -1859,7 +1832,7 @@ URL:https://animeanime.jp/article/2026/12/12/105565.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9378ced1e62718ba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] サン宝石 ポップアップストア in イオンモ
@@ -1871,7 +1844,7 @@ URL:https://collabo-cafe.com/events/collabo/sunhoseki-popup-aeonmall-hama
 END:VEVENT
 BEGIN:VEVENT
 UID:c9e3fb851e807357-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:[마감] BinTRoLL × スイパラ 初のコラボカフェ 1月23
@@ -1883,7 +1856,7 @@ URL:https://collabo-cafe.com/events/collabo/bintroll-cafe-sweets-paradise
 END:VEVENT
 BEGIN:VEVENT
 UID:97c979ce1f1117b9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] コロコロ/ちゃお COMIXYZ編集部POPUP in池袋 12
@@ -1896,7 +1869,7 @@ URL:https://collabo-cafe.com/events/collabo/comixyz-popup-ikebukuro-parco
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3b70954aa5c1bf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] ストグラ × GiGO 12月19日より限定景品とた
@@ -1908,7 +1881,7 @@ URL:https://collabo-cafe.com/events/collabo/stgr-shop-tieup-gigo-2026-202
 END:VEVENT
 BEGIN:VEVENT
 UID:c190eb9ce8381134-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:[마감] #らぶしっく × and GALLERY 2027年1月9日よりコ
@@ -1920,7 +1893,7 @@ URL:https://collabo-cafe.com/events/collabo/lovesick-cafe-and-gallery-202
 END:VEVENT
 BEGIN:VEVENT
 UID:d70eac0ee8d76d3e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] NEW GAME!! 水着&ナイトウェア描き下ろしグ
@@ -1932,7 +1905,7 @@ URL:https://collabo-cafe.com/events/collabo/new-game-autumn-fair-hobbysto
 END:VEVENT
 BEGIN:VEVENT
 UID:fdba651e1aafe82b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:[마감] 花村えい子の画とことば 原画展 in 秋田 12
@@ -1944,7 +1917,7 @@ URL:https://collabo-cafe.com/events/collabo/hanamuraeiko-gengaten-tenjika
 END:VEVENT
 BEGIN:VEVENT
 UID:30379f9045407bc4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] ヒロアカ in よみうりランド 2027年1月8日よ
@@ -1956,7 +1929,7 @@ URL:https://collabo-cafe.com/events/collabo/heroaca-yomiuriland-2027-pre-
 END:VEVENT
 BEGIN:VEVENT
 UID:023bc55413a5fdaa-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[마감] キンプリ × クッピーラムネ カフェ in AMOCA
@@ -1967,32 +1940,8 @@ URL:https://collabo-cafe.com/events/collabo/kinpri-kuppy-ramune-cafe-amoc
  afe-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:21494c1f12ff7cf7-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[판매·추첨 시작] とんがり帽子のアトリエ × eart
- h music&ecology 12月21日まで受注中!
-DESCRIPTION:コラボカフェ\nhttps://collabo-cafe.com/events/collabo/t
- ongariboushi-earth-music-ecology-2026/
-URL:https://collabo-cafe.com/events/collabo/tongariboushi-earth-music-eco
- logy-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:21494c1f12ff7cf7-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] とんがり帽子のアトリエ × earth music&ecology
-  12月21日まで受注中!
-DESCRIPTION:コラボカフェ\nhttps://collabo-cafe.com/events/collabo/t
- ongariboushi-earth-music-ecology-2026/
-URL:https://collabo-cafe.com/events/collabo/tongariboushi-earth-music-eco
- logy-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:de3271fcee7f516e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] レイトン教授と蒸気の新世界 × ORBcafe 12月
@@ -2004,7 +1953,7 @@ URL:https://collabo-cafe.com/events/collabo/layton-jouki-cafe-orbcafe-202
 END:VEVENT
 BEGIN:VEVENT
 UID:c698863767fa2afa-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:[판매·추첨 시작] HoneyWorks×兎田ぺこら、アニメ
@@ -2014,7 +1963,7 @@ URL:https://kai-you.net/article/97419
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c952a4548985e6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] スヌーピーたちが“ふわもこ”クリスマ
@@ -2028,7 +1977,7 @@ URL:https://animeanime.jp/article/2026/12/11/105548.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7c10bb14994eceff-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[마감] 「ドールズフロントライン2：エクシリウ
@@ -2043,7 +1992,7 @@ URL:https://www.4gamer.net/games/548/G054848/20261211100/
 END:VEVENT
 BEGIN:VEVENT
 UID:01cc513d85c9772d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[마감] 「カリアのアトリエ」などの描き下ろし
@@ -2057,7 +2006,7 @@ URL:https://www.4gamer.net/games/015/G101585/20261211099/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b8695a45d7c38d4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] ゲオのセール「GEO クリスマス SALE 2026」が
@@ -2071,7 +2020,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2163382.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e7010c29e7bfc075-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] 魔法少女まどか☆マギカ カフェ in 横浜み
@@ -2086,7 +2035,7 @@ URL:https://collabo-cafe.com/events/collabo/madoka-magica-cafe-fan-base-y
 END:VEVENT
 BEGIN:VEVENT
 UID:282fcd29396a38f4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[마감] 終末のワルキューレⅢ POP UP SHOP in 東京・
@@ -2099,7 +2048,7 @@ URL:https://collabo-cafe.com/events/collabo/walkure-hades-qinshihuang-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:4d94077c89a64895-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[마감] 忘却バッテリー POP UP SHOP in 東京/大阪 1月1
@@ -2112,7 +2061,7 @@ URL:https://collabo-cafe.com/events/collabo/boukyaku-battery-obakeyashiki
 END:VEVENT
 BEGIN:VEVENT
 UID:ce9a298053842d3d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:[마감] かみさまキツネとサラリーマン POP UP in 新
@@ -2126,7 +2075,7 @@ URL:https://collabo-cafe.com/events/collabo/kamisama-kitsune-baby-popup-m
 END:VEVENT
 BEGIN:VEVENT
 UID:14a48e0df2f95688-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:[마감] さくらももこ ゆめいろ商店 in デパートリ
@@ -2139,7 +2088,7 @@ URL:https://collabo-cafe.com/events/collabo/sakura-momoko-yumeiro-shoten-
 END:VEVENT
 BEGIN:VEVENT
 UID:edf56055d2981a3f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] 東リベ カフェ in since1984 西麻布 1月8日よ
@@ -2152,7 +2101,7 @@ URL:https://collabo-cafe.com/events/collabo/tokyo-revengers-toman-cafe-si
 END:VEVENT
 BEGIN:VEVENT
 UID:159af3ceac7ddc1c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[마감] ドクスト カフェ in X CAFEほか 12月18日より
@@ -2165,7 +2114,7 @@ URL:https://collabo-cafe.com/events/collabo/dr-stone-cafe-x-cafe-science-
 END:VEVENT
 BEGIN:VEVENT
 UID:9f09d56d9ba92b00-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] ヤマハ、「超かぐや姫！」コラボイベン
@@ -2177,7 +2126,7 @@ URL:https://panora.tokyo/archives/166467
 END:VEVENT
 BEGIN:VEVENT
 UID:38e413829be05974-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 「ソニックランブル パーティ」，ハッピ
@@ -2187,7 +2136,7 @@ URL:https://www.4gamer.net/games/797/G079769/20261210054/
 END:VEVENT
 BEGIN:VEVENT
 UID:35693f948b94fbd9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] THE★JOJO WORLD POP UP SHOP in PARCO 1月2日より開
@@ -2199,7 +2148,7 @@ URL:https://collabo-cafe.com/events/collabo/jojo-the-jojo-world-popup-par
 END:VEVENT
 BEGIN:VEVENT
 UID:0664e40ed88e5b25-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 進撃の巨人 月と太陽 POP UP in 新宿マルイ
@@ -2212,7 +2161,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-moon-and-sun-
 END:VEVENT
 BEGIN:VEVENT
 UID:9745329daf2b78d7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] ブルーアーカイブ 特設展 in animate 秋葉原A
@@ -2225,7 +2174,7 @@ URL:https://collabo-cafe.com/events/collabo/bluearchive-special-exhibitio
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0755507553f2cb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] バンドリ! × GiGO キャンペーン2026 12月24日
@@ -2237,7 +2186,7 @@ URL:https://collabo-cafe.com/events/collabo/bang-dream-prize-gigo-campaig
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4841e266cd1faf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] にじさんじ カフェ in タワレコカフェ3店
@@ -2250,7 +2199,7 @@ URL:https://collabo-cafe.com/events/collabo/nijisanji-cafe-tower-records-
 END:VEVENT
 BEGIN:VEVENT
 UID:ec752a2670aef711-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] おにまい テーマパーク POP UP in 東京・大
@@ -2262,7 +2211,7 @@ URL:https://collabo-cafe.com/events/collabo/onimai-themepark-popup-akihab
 END:VEVENT
 BEGIN:VEVENT
 UID:399f1f8c6a3ee77c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] ウルトラマン 60周年 POP-UP STORE in 東京 12月
@@ -2275,7 +2224,7 @@ URL:https://collabo-cafe.com/events/collabo/ultraman-60th-anniv-popup-sto
 END:VEVENT
 BEGIN:VEVENT
 UID:5d088e4d6d12e741-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ミセス × ローソン 12月15日よりコラボキ
@@ -2287,7 +2236,7 @@ URL:https://collabo-cafe.com/events/collabo/mrs-green-apple-shop-tieup-la
 END:VEVENT
 BEGIN:VEVENT
 UID:4dd74c557aefbed2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 教育番組 ポップアップストア in 静岡PARCO 
@@ -2299,7 +2248,7 @@ URL:https://collabo-cafe.com/events/collabo/kyoiku-tv-winter-sale-popup-s
 END:VEVENT
 BEGIN:VEVENT
 UID:fc7ccace9b3e6fed-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] ちいかわ寿司 POP UP STORE in 京都髙島屋S.C. 1
@@ -2311,7 +2260,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-muchauma-sushi-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:b5e9d25f3ac24e5c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[마감] 日本骨髄バンクが「コミケ」初出展、若
@@ -2322,7 +2271,7 @@ URL:https://kai-you.net/article/97409
 END:VEVENT
 BEGIN:VEVENT
 UID:d461e3598c191515-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[마감] D3P、Switch 2/Switch「ウィンターセール」開
@@ -2334,7 +2283,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2163600.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f46f9a4fd4b4157a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20270112T085900Z
 DTEND:20270112T092900Z
 SUMMARY:[마감] 「DMM GAMES」15周年の大感謝祭「DMM GAMES 15th 
@@ -2350,7 +2299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e7871963fb028ac-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 風を継ぐもの × きゃらドリ!!BLANC 2027年1月
@@ -2362,7 +2311,7 @@ URL:https://collabo-cafe.com/events/collabo/kaze-tsugu-kurosuke-chaya-cha
 END:VEVENT
 BEGIN:VEVENT
 UID:148fab220fd16019-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:[마감] ジョジョ × パルコグランバザール&POP UP 12
@@ -2373,7 +2322,7 @@ URL:https://collabo-cafe.com/events/collabo/jojo-parco-grand-bazar-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2ac41cfd565b0437-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] ノラネコぐんだん POP UP SHOP in 東京駅 12月1
@@ -2386,7 +2335,7 @@ URL:https://collabo-cafe.com/events/collabo/noraneko-gundan-dec-popup-cha
 END:VEVENT
 BEGIN:VEVENT
 UID:ee72555d2d46df00-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] あぶない刑事 POP UP SHOP in アミュプラザ博
@@ -2398,7 +2347,7 @@ URL:https://collabo-cafe.com/events/collabo/abunai-deka-abdk40-popup-amu-
 END:VEVENT
 BEGIN:VEVENT
 UID:f7039395a1e50b9f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] ナガノマーケット POP UP SHOP in 京都 12月23
@@ -2410,7 +2359,7 @@ URL:https://collabo-cafe.com/events/collabo/nagano-market-dec-popup-kyoto
 END:VEVENT
 BEGIN:VEVENT
 UID:629aef5dec18f6fe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ちいかわ寿司 ポップアップストア in 川越
@@ -2422,7 +2371,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-muchauma-sushi-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:b523926df801ab9d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] ちいかわ POP UP STORE in 京都髙島屋S.C. 12月23
@@ -2434,7 +2383,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-kyot
 END:VEVENT
 BEGIN:VEVENT
 UID:65616243f1316ef3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 東リベ ポップアップストア in 渋谷・阿倍
@@ -2447,7 +2396,7 @@ URL:https://collabo-cafe.com/events/collabo/tokyo-revengers-collabo-appar
 END:VEVENT
 BEGIN:VEVENT
 UID:de9cfa06315b3f57-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] リラックマ POP-UP SHOP in 渋谷モディ 12月18
@@ -2460,7 +2409,7 @@ URL:https://collabo-cafe.com/events/collabo/rilakkuma-anime-popup-shibuya
 END:VEVENT
 BEGIN:VEVENT
 UID:369375661fa33ae6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ポムポムプリン POP-UP STORE in 米子天満屋 12
@@ -2472,7 +2421,7 @@ URL:https://collabo-cafe.com/events/collabo/pompompurin-pomfes-popup-yona
 END:VEVENT
 BEGIN:VEVENT
 UID:cc9850e109ed0dba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 【推しの子】アイやアクアたちの“おう
@@ -2484,7 +2433,7 @@ URL:https://animeanime.jp/article/2026/12/09/105462.html
 END:VEVENT
 BEGIN:VEVENT
 UID:97f9b1476d4310ef-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261227T185900Z
 DTEND:20261227T192900Z
 SUMMARY:[마감] 「Pokémon Sleep」，ホリデーイベントでユキ
@@ -2500,7 +2449,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:12bfe870ef57332b-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[판매·추첨 시작] 「バイオハザード」を大特集
@@ -2512,7 +2461,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2163188.html
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd48bbd66c37309-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[마감] ちいかわ POP UP STORE in そごう大宮店 12月18
@@ -2524,7 +2473,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-sogo-omiya
 END:VEVENT
 BEGIN:VEVENT
 UID:ff5fdc6d38d1e139-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] ちいかわ POP UP STORE in 近鉄百貨店奈良店 12
@@ -2536,7 +2485,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-kintetsu-n
 END:VEVENT
 BEGIN:VEVENT
 UID:9e4eab68dab5e756-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] アイナナ アニメイトカフェ 最終弾 モフ
@@ -2548,7 +2497,7 @@ URL:https://collabo-cafe.com/events/collabo/idolish7-animate-cafe-harmony
 END:VEVENT
 BEGIN:VEVENT
 UID:4ef1e68d607e2d4c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] ちいかわパーク 新キャラ登場のグリーテ
@@ -2560,7 +2509,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-theme-park-greeting-
 END:VEVENT
 BEGIN:VEVENT
 UID:871a084a58b9e126-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:[마감] 超かぐや姫! ツクヨミ感謝祭記念アニメイ
@@ -2572,7 +2521,7 @@ URL:https://collabo-cafe.com/events/collabo/cho-kaguyahime-tsukuyomi-kans
 END:VEVENT
 BEGIN:VEVENT
 UID:7fe65d7e157bce1a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 魔法使いの夜 POP UP SHOP in 梅田PACKS 1月8日
@@ -2585,7 +2534,7 @@ URL:https://collabo-cafe.com/events/collabo/mahoyo-movie-release-popup-um
 END:VEVENT
 BEGIN:VEVENT
 UID:3de851d4b73e4739-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261221T030000Z
 DTEND:20261221T033000Z
 SUMMARY:[판매·추첨 시작] ポケモン × ユーハイム バレン
@@ -2602,7 +2551,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c898fcdea4ea60d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ハローキティ 50 ARTS BOOK POP-UP in 池袋 12月11
@@ -2615,7 +2564,7 @@ URL:https://collabo-cafe.com/events/collabo/hello-kitty-50-arts-book-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:cc410a5c8cda9123-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] KAWAII LAB. クリスマス in 渋谷 12月18日より
@@ -2628,7 +2577,7 @@ URL:https://collabo-cafe.com/events/collabo/kawaii-lab-event-merry-kawaii
 END:VEVENT
 BEGIN:VEVENT
 UID:855499affc6f528b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 映画 ガンダムSEED × マリオンクレープ 1月
@@ -2640,7 +2589,7 @@ URL:https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-shop
 END:VEVENT
 BEGIN:VEVENT
 UID:d7208f85675dae51-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[마감] 文スト 出張POP UP SHOP in 東京駅一番街 2027
@@ -2653,7 +2602,7 @@ URL:https://collabo-cafe.com/events/collabo/bungo-stray-dogs-shutcho-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:12bcb28f31f8a51a-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[판매·추첨 시작] 原神CAFE 有楽町 来店予約の事
@@ -2666,7 +2615,7 @@ URL:https://collabo-cafe.com/events/collabo/genshin-cafe-yurakucho-menu-r
 END:VEVENT
 BEGIN:VEVENT
 UID:864b16f23e504d53-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] ナルミヤキャラクターズ POP UP SHOP in 広島 
@@ -2678,7 +2627,7 @@ URL:https://collabo-cafe.com/events/collabo/narumiya-characters-okonomiya
 END:VEVENT
 BEGIN:VEVENT
 UID:8e757b26ff94acfa-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] ちいかわ × 9090 コラボ第二弾 POPUP in 8会場
@@ -2690,7 +2639,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-9090-gal-2nd-popup-t
 END:VEVENT
 BEGIN:VEVENT
 UID:a03032ab70db85b5-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 日本三國 カフェ in 洒落CAFE有楽町 12月18日
@@ -2704,7 +2653,7 @@ URL:https://collabo-cafe.com/events/collabo/nipponsangoku-cafe-sharecafe-
 END:VEVENT
 BEGIN:VEVENT
 UID:8f632b9e157173c1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] mofusand TOKYO POP UP SHOP in 高崎髙島屋 12月16日
@@ -2716,7 +2665,7 @@ URL:https://collabo-cafe.com/events/collabo/mofusand-tokyo-popup-shop-tak
 END:VEVENT
 BEGIN:VEVENT
 UID:371ca1274ba9657c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] NERDOGキャラクターズ POP UP in 吉祥寺 12月15
@@ -2728,7 +2677,7 @@ URL:https://collabo-cafe.com/events/collabo/nerdog-2nd-anniv-popup-kirari
 END:VEVENT
 BEGIN:VEVENT
 UID:911bd3c46c8a9682-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[판매·추첨 시작] 「ラブライブ！スーパースタ
@@ -2742,7 +2691,7 @@ URL:https://animeanime.jp/article/2026/12/08/105450.html
 END:VEVENT
 BEGIN:VEVENT
 UID:792c5753651f456d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[판매·추첨 시작] 「呪術廻戦」乙骨“おいで リ
@@ -2757,7 +2706,7 @@ URL:https://animeanime.jp/article/2026/12/08/105445.html
 END:VEVENT
 BEGIN:VEVENT
 UID:7905a142567a177f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] うさまる展 in 大丸梅田店 12月12日より開
@@ -2772,7 +2721,7 @@ URL:https://collabo-cafe.com/events/collabo/usamaru-exhibition-daimaru-um
 END:VEVENT
 BEGIN:VEVENT
 UID:6bfd280af705a166-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:[마감] ピンクハートジャム カフェ in 3都市 12月10
@@ -2785,7 +2734,7 @@ URL:https://collabo-cafe.com/events/collabo/phj-cafe-smile-base-cafe-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:e015db6e76d7c58d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[판매·추첨 시작] 冬アニメ「気になってる人が
@@ -2798,7 +2747,7 @@ URL:https://animeanime.jp/article/2026/12/08/105437.html
 END:VEVENT
 BEGIN:VEVENT
 UID:745d7bdf35168aa0-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[판매·추첨 시작] 9090の「ちいかわ」コラボグッ
@@ -2810,20 +2759,8 @@ DESCRIPTION:インサイド\nhttps://www.inside-games.jp/article/2026/12/
 URL:https://www.inside-games.jp/article/2026/12/08/192276.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ebb805cf123ee2a6-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] KEY TO LIT × タワレコ 12月8日よりタワラブ!
- 開催!
-DESCRIPTION:コラボカフェ\nhttps://collabo-cafe.com/events/collabo/k
- ey-to-lit-shop-tieup-tower-records-towalove-2026/
-URL:https://collabo-cafe.com/events/collabo/key-to-lit-shop-tieup-tower-r
- ecords-towalove-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:48d484dce65073cf-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:[판매·추첨 시작] モクモクれん「光が死んだ夏
@@ -2836,7 +2773,7 @@ URL:https://collabo-cafe.com/events/collabo/hikarugashinda-comics10-relea
 END:VEVENT
 BEGIN:VEVENT
 UID:e3c6f1f150e7f461-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] 夜桜さんちの大作戦 クリスマスのオンラ
@@ -2849,7 +2786,7 @@ URL:https://collabo-cafe.com/events/collabo/yozakura-xmas-online-kuji-202
 END:VEVENT
 BEGIN:VEVENT
 UID:fec40c4b97e57841-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] CCさくら POPUP SHOP in 横浜赤レンガ倉庫 12月
@@ -2863,7 +2800,7 @@ URL:https://collabo-cafe.com/events/collabo/ccsakura-takarabako-popup-yok
 END:VEVENT
 BEGIN:VEVENT
 UID:126bfc6702602c9d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:[마감] ちいかわぽけっと POP UP STORE in 5会場 12月19
@@ -2876,7 +2813,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-pocket-5th-popup-sto
 END:VEVENT
 BEGIN:VEVENT
 UID:502c34ba67e4a1fe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] キキ&ララ POP-UP STORE in 東京駅一番街 12月11
@@ -2891,7 +2828,7 @@ URL:https://collabo-cafe.com/events/collabo/little-twin-stars-munyugurumi
 END:VEVENT
 BEGIN:VEVENT
 UID:43bfc0fc35906a94-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ファインダーシリーズ × 洒落CAFE 有楽町 1
@@ -2905,7 +2842,7 @@ URL:https://collabo-cafe.com/events/collabo/finder-series-cafe-share-cafe
 END:VEVENT
 BEGIN:VEVENT
 UID:0a1907293d37ad69-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[마감] =LOVE × 三井アウトレットパーク・ららぽ
@@ -2919,7 +2856,7 @@ URL:https://collabo-cafe.com/events/collabo/equal-love-shop-tieup-mitsui-
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8c3dca75690f07-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 虚無かわいいアデリーペンギン POPUP in 新
@@ -2933,7 +2870,7 @@ URL:https://collabo-cafe.com/events/collabo/adelie-penguin-oshigoto-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:239bfb151a710467-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ウマ娘 POP UP SHOP in ハンズ20店舗 12月18日よ
@@ -2946,7 +2883,7 @@ URL:https://collabo-cafe.com/events/collabo/umamusume-houkago-muso-sengen
 END:VEVENT
 BEGIN:VEVENT
 UID:73a6cadab88c9e0c-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[판매·추첨 시작] GUの「Honda」コラボがエモい！8
@@ -2960,7 +2897,7 @@ URL:https://www.inside-games.jp/article/2026/12/05/192145.html
 END:VEVENT
 BEGIN:VEVENT
 UID:db2c1d17fb5878c8-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 鵜飼有志「死亡遊戯で飯を食
@@ -2972,7 +2909,7 @@ URL:https://collabo-cafe.com/events/collabo/shiboyugi-novel11-release/
 END:VEVENT
 BEGIN:VEVENT
 UID:ee6181ae6a08a248-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[판매·추첨 시작] 「ツイステ エピソード オブ 
@@ -2986,7 +2923,7 @@ URL:https://animeanime.jp/article/2026/12/04/105350.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8d806b8520f1f294-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] 「maimai でらっくす」「CHUNITHM」「オンゲ
@@ -3000,7 +2937,7 @@ URL:https://www.4gamer.net/games/043/G104364/20261204061/
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8f5c0e79856e92-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 恋する小惑星 POP UP SHOP in 新宿 2027年1月9日
@@ -3013,7 +2950,7 @@ URL:https://collabo-cafe.com/events/collabo/koias-jan-popup-kirara-fuz-st
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea68e20795afca7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] ハイキュー!! 全国遠征 POP UP STORE  in 香川 1
@@ -3025,7 +2962,7 @@ URL:https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-la
 END:VEVENT
 BEGIN:VEVENT
 UID:206b1f90bcc0579c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] ピングー × 阪神梅田本店 クリスマスコラ
@@ -3038,7 +2975,7 @@ URL:https://collabo-cafe.com/events/collabo/pingu-hanshin-umeda-christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:eda70ef86691d600-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[마감] ホロライブ × ららぽーと ほろぽ～と2027 1
@@ -3050,7 +2987,7 @@ URL:https://collabo-cafe.com/events/collabo/hololive-event-lalaport-holop
 END:VEVENT
 BEGIN:VEVENT
 UID:d0c6271068b8eaf9-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[판매·추첨 시작] アズールレーン 嫁艦船福袋 202
@@ -3062,7 +2999,7 @@ URL:https://collabo-cafe.com/events/collabo/azurlane-goods-donki-yomekans
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7b95dd7b9deebe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261223T145900Z
 DTEND:20261223T152900Z
 SUMMARY:[마감] MMORPG「ラグナロク：ニューワールド」，
@@ -3078,7 +3015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06581e8ff365faf5-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:[마감] 「パラッパラッパー」発売30周年記念特設
@@ -3090,7 +3027,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2162069.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c4829ed777208fa7-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[판매·추첨 시작] DLsiteがたちあがる！C109で「全
@@ -3103,7 +3040,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2161974.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f2d6f49c8476d24e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 【ゲオ】「GEO クリスマス SALE 2026」、12月1
@@ -3115,7 +3052,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2161931.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1ebdf5ed573b74ff-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] くら寿司「サンエックスユニバース」コ
@@ -3127,7 +3064,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2161872.html
 END:VEVENT
 BEGIN:VEVENT
 UID:784df107239ff539-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[마감] 氷の城壁 ポップアップストア in 東京・大
@@ -3139,7 +3076,7 @@ URL:https://collabo-cafe.com/events/collabo/ramparts-of-ice-medicos-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:15adff2c48823063-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:[마감] 日本三國 妖 POP UP SHOP in 東京・大阪 2027年1
@@ -3151,7 +3088,7 @@ URL:https://collabo-cafe.com/events/collabo/nipponsangoku-ayakashi-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:3077e51057192cb8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] シャフト50周年展 大丸ミュージアム〈京
@@ -3164,7 +3101,7 @@ URL:https://collabo-cafe.com/events/collabo/shaft-50th-anniversary-exhibi
 END:VEVENT
 BEGIN:VEVENT
 UID:1b44e15f132dcf87-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:[마감] 墓場昇天録カイジ POP UP in 墓場の画廊 中
@@ -3177,7 +3114,7 @@ URL:https://collabo-cafe.com/events/collabo/kaiji-revenge-game-movie-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1e1015f53f96b9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[마감] アイドルマスター 寶島紀行 POP-UP STORE in 
@@ -3189,7 +3126,7 @@ URL:https://collabo-cafe.com/events/collabo/idolmaster-houtou-kikou-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:a1a48be86a0895d7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] サンエックスユニバース × くら寿司 12月1
@@ -3201,7 +3138,7 @@ URL:https://collabo-cafe.com/events/collabo/san-x-shop-tieup-kura-sushi-u
 END:VEVENT
 BEGIN:VEVENT
 UID:406fc20f59f77a0f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:[마감] リラックマ × 鬼滅の刃 ポップアップスト
@@ -3213,7 +3150,7 @@ URL:https://collabo-cafe.com/events/collabo/rilakkuma-kimetsu-popup-store
 END:VEVENT
 BEGIN:VEVENT
 UID:f5dfff45521a6a7f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:[마감] 薬屋のひとりごと POP UP SHOP in マルイ 12月2
@@ -3226,7 +3163,7 @@ URL:https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-toho-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:8ada73b5963345cb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] ポピープレイタイム POP UP STORE in 池袋 12月
@@ -3239,7 +3176,7 @@ URL:https://collabo-cafe.com/events/collabo/poppy-playtime-xmas-pop-up-st
 END:VEVENT
 BEGIN:VEVENT
 UID:bd6f4fef7bacfc59-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] ぽこあポケモン「デリバードのギフトあ
@@ -3251,7 +3188,7 @@ URL:https://collabo-cafe.com/events/collabo/pocoapokemon-delibird-gift-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:c381e4bc4a0ffbd6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:[마감] 爆走兄弟レッツ&ゴー!! POP UP SHOP in 渋谷 1
@@ -3264,7 +3201,7 @@ URL:https://collabo-cafe.com/events/collabo/lets-and-go-ani-art-popup-amn
 END:VEVENT
 BEGIN:VEVENT
 UID:26632bc97351f617-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:[마감] 第五人格 POP UP SHOP in ハンズ横浜・心斎橋 
@@ -3276,7 +3213,7 @@ URL:https://collabo-cafe.com/events/collabo/identity-v-dark-pop-vol5-hand
 END:VEVENT
 BEGIN:VEVENT
 UID:707e0994c522a0a9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ブルーアーカイブ × 博多 12月25日より5周
@@ -3288,7 +3225,7 @@ URL:https://collabo-cafe.com/events/collabo/bluearchive-event-5th-stamp-r
 END:VEVENT
 BEGIN:VEVENT
 UID:9435d9be89cb2bf5-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] 楢島さち先生 画業10周年記念 POPUP in 渋谷 
@@ -3301,7 +3238,7 @@ URL:https://collabo-cafe.com/events/collabo/narashima-sachi-10th-anniv-po
 END:VEVENT
 BEGIN:VEVENT
 UID:1c7de0e47a3cff1e-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261221T010000Z
 DTEND:20261221T013000Z
 SUMMARY:[판매·추첨 시작] ちいかわ 恵方巻 12月21日より
@@ -3318,7 +3255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3389006f823789b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] アオのハコ ショッピング POP UP SHOP in 渋谷
@@ -3331,7 +3268,7 @@ URL:https://collabo-cafe.com/events/collabo/aonohako-machiawase-popup-amn
 END:VEVENT
 BEGIN:VEVENT
 UID:42f2087bb5d76516-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 『ジョジョ』第7部が有馬記念とコラボ　
@@ -3341,7 +3278,7 @@ URL:https://kai-you.net/article/97339
 END:VEVENT
 BEGIN:VEVENT
 UID:c799734d3b28d2e1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] 「テイルズウィーバー」×「メイプルスト
@@ -3351,7 +3288,7 @@ URL:https://www.4gamer.net/games/006/G000648/20261202060/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1209115178f7d02-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] トイザらス、VRChatにクリスマス特設ワー
@@ -3362,7 +3299,7 @@ URL:https://www.moguravr.com/toysrus-vrchat-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:abecf85fc3131fd0-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] 魚豊十周年展 UO10. 12月19日より有楽町で開
@@ -3376,7 +3313,7 @@ URL:https://collabo-cafe.com/events/collabo/uoto-10th-anniversary-gengate
 END:VEVENT
 BEGIN:VEVENT
 UID:e2e313d89c756d81-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] GERA 思い出し笑い POP UP in 渋谷ヒカリエ 12
@@ -3390,7 +3327,7 @@ URL:https://collabo-cafe.com/events/collabo/gera-omoidashiwarai-popup-shi
 END:VEVENT
 BEGIN:VEVENT
 UID:f3f73e7992f6a3b9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 青ブタ ディアフレンド フェア in ゲーマ
@@ -3402,7 +3339,7 @@ URL:https://collabo-cafe.com/events/collabo/aobuta-dearfriend-fair-gamers
 END:VEVENT
 BEGIN:VEVENT
 UID:03a9815896d047ac-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 傷モノの花嫁 描き下ろしコラボ in 渋谷/
@@ -3414,7 +3351,7 @@ URL:https://collabo-cafe.com/events/collabo/kizumono-yome-cafe-medicos-sh
 END:VEVENT
 BEGIN:VEVENT
 UID:3c71a495b9c3af7b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] beatmania IIDX & jubeat POP UP SHOP in 秋葉原 12月26
@@ -3427,7 +3364,7 @@ URL:https://collabo-cafe.com/events/collabo/beatmania-iidx-jubeat-dec-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:ed1e34cd4af5bf92-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ドラえもん × アイムドーナツ 12月11日よ
@@ -3439,7 +3376,7 @@ URL:https://collabo-cafe.com/events/collabo/doraemon-shop-tieup-im-donut-
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1c2c6a21ec5b9c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] ちいかわ POP UP STORE in イオンモール木更津
@@ -3451,7 +3388,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-aeon
 END:VEVENT
 BEGIN:VEVENT
 UID:1c649674c513086e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[마감] 早川書房「ハヤカワSF映画祭」開催 『2001
@@ -3461,7 +3398,7 @@ URL:https://kai-you.net/article/97319
 END:VEVENT
 BEGIN:VEVENT
 UID:013528709f35588e-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[판매·추첨 시작] 音声認識AIで妹に運転を指導す
@@ -3474,20 +3411,8 @@ DESCRIPTION:음성 인식 AI로 여동생에게 운전을 지도하는
 URL:https://www.4gamer.net/games/031/G103109/20261201057/
 END:VEVENT
 BEGIN:VEVENT
-UID:1977ec36a5e2e5d9-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 「龍が如く 極＆龍が如く 極２セットパッ
- ク」が30%オフに。セガ「12月オススメセール」開催中
-DESCRIPTION:"용과 같이 극 & 용과 같이 극 2 세트 팩"이 30% 
- 할인. 세가 "12 월 추천 판매"개최 중\nGAME Watch\nhttps://gam
- e.watch.impress.co.jp/docs/news/2161184.html
-URL:https://game.watch.impress.co.jp/docs/news/2161184.html
-END:VEVENT
-BEGIN:VEVENT
 UID:47b43f09f20785e9-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[판매·추첨 시작] まさかのマルチプレイが実装
@@ -3501,7 +3426,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2161026.html
 END:VEVENT
 BEGIN:VEVENT
 UID:eaa1d862362090df-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[판매·추첨 시작] Dr.STONE 和装 POP UP SHOP in 渋谷 12
@@ -3515,7 +3440,7 @@ URL:https://collabo-cafe.com/events/collabo/dr-stone-charaditional-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:eaa1d862362090df-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] Dr.STONE 和装 POP UP SHOP in 渋谷 12月25日より
@@ -3529,7 +3454,7 @@ URL:https://collabo-cafe.com/events/collabo/dr-stone-charaditional-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:606211fd9b209085-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] まちカドまぞく 猫と戯れ POP UP SHOP in 新宿
@@ -3543,7 +3468,7 @@ URL:https://collabo-cafe.com/events/collabo/machikadomazoku-neko-popup-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:0d0ce1171331b8c3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] シャインポスト 冬私服 POP UP SHOP in 新宿 12
@@ -3557,7 +3482,7 @@ URL:https://collabo-cafe.com/events/collabo/shinepost-winter-casual-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:989712f9ed5b76ba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:[마감] 『カラフルピーチ』ウィンターフェア in 
@@ -3570,7 +3495,7 @@ URL:https://collabo-cafe.com/events/collabo/colorful-peach-fruit-winter-f
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b99347e72e0889-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] ラブライブ!サンシャイン!! POP UP in 4会場 1
@@ -3583,7 +3508,7 @@ URL:https://collabo-cafe.com/events/collabo/lovelive-sunshine-denim-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:5cad99813b0b76ef-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[판매·추첨 시작] 静馬レイ ポップアップストア 
@@ -3596,7 +3521,7 @@ URL:https://collabo-cafe.com/events/collabo/sizma-rei-additional-popup-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:5cad99813b0b76ef-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 静馬レイ ポップアップストア in 未来屋書
@@ -3608,19 +3533,8 @@ URL:https://collabo-cafe.com/events/collabo/sizma-rei-additional-popup-mi
  raiya-shoten-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:ed5bffc2b278ed9f-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 「アーケードアーカイブス」冬のセール
- 開催中。「サムライスピリッツ零SPECIAL」や「ソニッ
- クウィングス」など20作品が最大50％オフ
-DESCRIPTION:4Gamer\nhttps://www.4gamer.net/games/801/G080129/20261201017/
-URL:https://www.4gamer.net/games/801/G080129/20261201017/
-END:VEVENT
-BEGIN:VEVENT
 UID:65bb548cb69295c3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] キノコ大陸に巨人が襲来。「キノコ伝説
@@ -3631,20 +3545,8 @@ DESCRIPTION:4Gamer\nhttps://www.4gamer.net/games/777/G077792/20261127027/
 URL:https://www.4gamer.net/games/777/G077792/20261127027/
 END:VEVENT
 BEGIN:VEVENT
-UID:8675daeadec05cb1-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 「キングダム ハーツ コレクション」が初
- セール40％オフ！ Switch2/Switchで「スクエニ DECEMBER SALE
- 」開催12月21日まで
-DESCRIPTION:GAME Watch\nhttps://game.watch.impress.co.jp/docs/news/216069
- 5.html
-URL:https://game.watch.impress.co.jp/docs/news/2160695.html
-END:VEVENT
-BEGIN:VEVENT
 UID:fe487cccd9ac1cf5-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[판매·추첨 시작] 「ブルーピリオド 公式アート
@@ -3655,7 +3557,7 @@ URL:https://collabo-cafe.com/events/collabo/blueperiod-artwork-release/
 END:VEVENT
 BEGIN:VEVENT
 UID:c84bb9116dbf11f6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] ペルソナ30th ポップアップストア in 新宿 1
@@ -3668,7 +3570,7 @@ URL:https://collabo-cafe.com/events/collabo/persona-30th-grapht-popup-kei
 END:VEVENT
 BEGIN:VEVENT
 UID:45fe865536a9dbb4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] ちいかわ POP UP STORE in 神奈川・栃木・青森
@@ -3680,7 +3582,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-dec-popup-store-mizo
 END:VEVENT
 BEGIN:VEVENT
 UID:7f95e2a4f8c85d85-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ピングー × PEZ POP UP STAND in ソラマチ 12月9
@@ -3693,7 +3595,7 @@ URL:https://collabo-cafe.com/events/collabo/pingu-pez-popup-stand-tokyo-s
 END:VEVENT
 BEGIN:VEVENT
 UID:2d44596ea3a6182b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] NTE ネバエバ × 東京タワー 12月3日よりコ
@@ -3706,7 +3608,7 @@ URL:https://collabo-cafe.com/events/collabo/nte-event-tokyo-tower-christm
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd1625927772739-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[마감] D.Gray-man × サンリオ POP UP in 東京・大阪 12
@@ -3717,36 +3619,8 @@ URL:https://collabo-cafe.com/events/collabo/d-gray-man-sanrio-characters-
  popup-tokyo-osaka-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:47f55096471ffcdd-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 【PS5/PS4】PSストアで最大80％OFF！「歳末感
- 謝セール」2\,240点対象に開催「RDR2」「デススト2」「
- ブラッドボーン」「魔法使いの夜」など
-DESCRIPTION:【PS5/PS4】PS스토어에서 최대 80%OFF! 「세말 감
- 사 세일」 2\,240점 대상으로 개최 「RDR2」 「데스스트 2
- 」 「블러드본」 「마법사의 밤」 등\nGAME Watch\nhttps://g
- ame.watch.impress.co.jp/docs/news/2160373.html
-URL:https://game.watch.impress.co.jp/docs/news/2160373.html
-END:VEVENT
-BEGIN:VEVENT
-UID:791c74b2e54fad66-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] PS5、PS4タイトルがお買い得！ PSストア「2\
- ,000円以下セール」12月21日まで開催10周年を迎えた「FF
- 15」追加コンテンツが半額に！
-DESCRIPTION:PS5\, PS4 타이틀이 이득! PS 스토어 「2\,000엔 이
- 하 세일」 12월 21일까지 개최 10주년을 맞이한 「FF15」
- 추가 컨텐츠가 반액에!\nGAME Watch\nhttps://game.watch.impress.c
- o.jp/docs/news/2160370.html
-URL:https://game.watch.impress.co.jp/docs/news/2160370.html
-END:VEVENT
-BEGIN:VEVENT
 UID:18ab46788ab6526e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] NIKKE × and GALLERY 12月9日よりクリスマスカ
@@ -3759,7 +3633,7 @@ URL:https://collabo-cafe.com/events/collabo/nikke-cafe-and-gallery-starli
 END:VEVENT
 BEGIN:VEVENT
 UID:71f290b9386f929b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[마감] ケツバトラー ポップアップストア in 新宿
@@ -3773,7 +3647,7 @@ URL:https://collabo-cafe.com/events/collabo/ketsu-battler-dec-popup-medic
 END:VEVENT
 BEGIN:VEVENT
 UID:471cb88686f284fa-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:[마감] パンどろぼうひろば にいがた 1月16日より
@@ -3786,7 +3660,7 @@ URL:https://collabo-cafe.com/events/collabo/pandorobou-event-hiroba-niiga
 END:VEVENT
 BEGIN:VEVENT
 UID:e4b6cbd4b0df12b7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] マンウィズ × 渋谷TSUTAYA 12月28日よりコラ
@@ -3800,7 +3674,7 @@ URL:https://collabo-cafe.com/events/collabo/man-with-a-mission-cafe-shibu
 END:VEVENT
 BEGIN:VEVENT
 UID:d245404a730965d0-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] ポメラニアンもち コラボカフェ in 梅田・
@@ -3815,7 +3689,7 @@ URL:https://collabo-cafe.com/events/collabo/pomeranian-mochi-winter-illum
 END:VEVENT
 BEGIN:VEVENT
 UID:84944d55cfc265c4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:[마감] 黒子のバスケ × GiGOコラボカフェ 12月19日
@@ -3829,7 +3703,7 @@ URL:https://collabo-cafe.com/events/collabo/kurobas-cafe-gigo-ikebukuro2-
 END:VEVENT
 BEGIN:VEVENT
 UID:6824fabd2f663a8b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:[마감] SAKAMOTO DAYS 童話 POP UP STORE in 池袋 1月8日よ
@@ -3843,7 +3717,7 @@ URL:https://collabo-cafe.com/events/collabo/sakamoto-days-fairytale-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:c71216a091027cc4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:[마감] WIND BREAKER 28巻 発売記念フェア in アニメイ
@@ -3856,7 +3730,7 @@ URL:https://collabo-cafe.com/events/collabo/wind-breaker-comics28-fair-an
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6aa4e1a5bae34c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 日本三國 POP UP SHOP in 池袋スクエア 12月18
@@ -3870,7 +3744,7 @@ URL:https://collabo-cafe.com/events/collabo/nipponsangoku-whispering-chai
 END:VEVENT
 BEGIN:VEVENT
 UID:7b64e25dc159f3fc-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] Summer Days 20周年 POP UP SHOP in 秋葉原 12月18日
@@ -3884,7 +3758,7 @@ URL:https://collabo-cafe.com/events/collabo/summer-days-20th-anniv-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:d9c0a52ea310d203-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[마감] テニプリ クリスマス テニプリスト in 新
@@ -3899,7 +3773,7 @@ URL:https://collabo-cafe.com/events/collabo/tenipuri-christmas-tenipurist
 END:VEVENT
 BEGIN:VEVENT
 UID:86d0a48d001213e9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] サンリオ × 牧場の朝ヨーグルト コラボパ
@@ -3912,7 +3786,7 @@ URL:https://collabo-cafe.com/events/collabo/sanrio-makiba-no-asa-yogurt-c
 END:VEVENT
 BEGIN:VEVENT
 UID:1f089bf8d3bbd228-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ReGLOSS × 豊島園 庭の湯 12月18日よりコラボ
@@ -3925,7 +3799,7 @@ URL:https://collabo-cafe.com/events/collabo/hololive-event-regloss-toshim
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4c125f317029e4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 鳴潮 × ピザハット 12月1日よりコラボキャ
@@ -3938,7 +3812,7 @@ URL:https://collabo-cafe.com/events/collabo/wutheringwaves-shop-tieup-piz
 END:VEVENT
 BEGIN:VEVENT
 UID:4aa82c5c049b5bb6-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[판매·추첨 시작] 大穢 × グラッテ 12月24日よりSw
@@ -3951,7 +3825,7 @@ URL:https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2
 END:VEVENT
 BEGIN:VEVENT
 UID:4aa82c5c049b5bb6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 大穢 × グラッテ 12月24日よりSwitch発売記
@@ -3964,7 +3838,7 @@ URL:https://collabo-cafe.com/events/collabo/ooe-cafe-gratte-switch-2026-2
 END:VEVENT
 BEGIN:VEVENT
 UID:1ee47c2f19314b4e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ユーフォ 全国タワーツアー 京都タワーで
@@ -3977,7 +3851,7 @@ URL:https://collabo-cafe.com/events/collabo/eupho-event-memorial-tower-to
 END:VEVENT
 BEGIN:VEVENT
 UID:e6d23f5cc03266aa-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 葬送のフリーレンカフェ in 東京 / 大阪 12
@@ -3989,21 +3863,8 @@ URL:https://collabo-cafe.com/events/collabo/frieren-winter-journey-cafe-b
  oxcafe-2026-2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:c02fdab58eaa18d6-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] ちいかわ × 東京ばな奈 ポップアップスト
- ア in 上野駅 12月1日開催!
-DESCRIPTION:치이카와 × 도쿄 바나나 팝업 스토어 in 우에
- 노역 12월 1일 개최!\nコラボカフェ\nhttps://collabo-cafe.com/
- events/collabo/chiikawa-tokyobanana-popup-ueno-station-2026/
-URL:https://collabo-cafe.com/events/collabo/chiikawa-tokyobanana-popup-ue
- no-station-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:bd71f68318fe2ff8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] クロミ クリスマスキャンペーン&POP-UP in 
@@ -4017,7 +3878,7 @@ URL:https://collabo-cafe.com/events/collabo/kuromi-christmas-campaign-yok
 END:VEVENT
 BEGIN:VEVENT
 UID:0996bb64474c1272-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 幼馴染コンプレックス POP UP SHOP in 池袋 12
@@ -4032,7 +3893,7 @@ URL:https://collabo-cafe.com/events/collabo/osananajimi-complex-birthday-
 END:VEVENT
 BEGIN:VEVENT
 UID:ab48236867e126ad-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ツキウタ。 × オシアド3店舗 12月1日より
@@ -4046,7 +3907,7 @@ URL:https://collabo-cafe.com/events/collabo/tsukiuta-cafe-oshiado-six-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:8f2ecce15399dfb7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 上伊那ぼたん POP UP SHOP in 東京・大阪 12月1
@@ -4059,7 +3920,7 @@ URL:https://collabo-cafe.com/events/collabo/kamiina-botan-miko-popup-voke
 END:VEVENT
 BEGIN:VEVENT
 UID:faa91acc82e1bb7c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] わたなれ ロリータファッション POP UP in 4
@@ -4072,7 +3933,7 @@ URL:https://collabo-cafe.com/events/collabo/watanare-lolita-fashion-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:59711b19b1cb91d7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] Meta Questと「超かぐや姫！」がコラボ　無
@@ -4086,7 +3947,7 @@ URL:https://panora.tokyo/archives/164963
 END:VEVENT
 BEGIN:VEVENT
 UID:eab17f5180dab37a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:[마감] SideM Teddy’s Collection III ストア in 3都市 1月
@@ -4099,7 +3960,7 @@ URL:https://collabo-cafe.com/events/collabo/idolmaster-sidem-teddys-colle
 END:VEVENT
 BEGIN:VEVENT
 UID:1f1cb5ad4d0b233c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:[마감] AdoがRobloxに登場！ 『Sol’s RNG』 アバター
@@ -4109,7 +3970,7 @@ URL:https://www.moguravr.com/ado-sols-rng-roblox/
 END:VEVENT
 BEGIN:VEVENT
 UID:f3fbd8d60f8b2954-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] ディズニーファンタジーショップ POP UP in 
@@ -4121,7 +3982,7 @@ URL:https://collabo-cafe.com/events/collabo/disney-fantasy-shop-popup-you
 END:VEVENT
 BEGIN:VEVENT
 UID:b2b13369602bc3d6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] 18TRIP × ツリービレッジ 12月1日よりホリデ
@@ -4133,7 +3994,7 @@ URL:https://collabo-cafe.com/events/collabo/18trip-cafe-tree-village-holi
 END:VEVENT
 BEGIN:VEVENT
 UID:355e359b55cb57b7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[마감] ユーリ!!! on ICE 10周年 グラッテ 12月8日よ
@@ -4145,7 +4006,7 @@ URL:https://collabo-cafe.com/events/collabo/yuri-on-ice-cafe-gratte-10th-
 END:VEVENT
 BEGIN:VEVENT
 UID:55c699c0a98d78e6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] ミルキー☆サブウェイ × ジョイポリス 12
@@ -4157,7 +4018,7 @@ URL:https://collabo-cafe.com/events/collabo/milkygalacticuniverse-theme-p
 END:VEVENT
 BEGIN:VEVENT
 UID:b2cdef22c7cd9700-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] SAO × GiGO 11月28日よりコラボキャンペーン
@@ -4169,7 +4030,7 @@ URL:https://collabo-cafe.com/events/collabo/sword-art-online-shop-tieup-g
 END:VEVENT
 BEGIN:VEVENT
 UID:5712474e069c644d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 「Delta Force」×「METAL GEAR SOLID Δ: SNAKE EATER
@@ -4183,7 +4044,7 @@ URL:https://www.4gamer.net/games/732/G073256/20261125060/
 END:VEVENT
 BEGIN:VEVENT
 UID:303db5ec8b04c0a2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 3年Z組銀八先生 POP UP in テレ東本舗。4店舗
@@ -4195,7 +4056,7 @@ URL:https://collabo-cafe.com/events/collabo/3z-ginpachi-sensei-retropop-p
 END:VEVENT
 BEGIN:VEVENT
 UID:89cfdec5f8df5ba2-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[판매·추첨 시작] ニディガ × NOÉMIE POPUP in 有楽
@@ -4208,7 +4069,7 @@ URL:https://collabo-cafe.com/events/collabo/needy-girl-overdose-noemie-po
 END:VEVENT
 BEGIN:VEVENT
 UID:08cf005daeb051a4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] うたプリ × グラッテ 12月17日よりシャニ
@@ -4220,7 +4081,7 @@ URL:https://collabo-cafe.com/events/collabo/utapri-cafe-gratte-shining-li
 END:VEVENT
 BEGIN:VEVENT
 UID:b636966c5983c830-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 千本桜展 15周年記念 12月19日より有楽町マ
@@ -4234,7 +4095,7 @@ URL:https://collabo-cafe.com/events/collabo/hatsune-miku-gengaten-tenjika
 END:VEVENT
 BEGIN:VEVENT
 UID:f3565ee4322d77ba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] VRChat ポップアップストア in 京都 IP書店 12
@@ -4246,7 +4107,7 @@ URL:https://collabo-cafe.com/events/collabo/vrchat-real-instance-popup-ky
 END:VEVENT
 BEGIN:VEVENT
 UID:28ef5aee993dfac8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] パワーパフガールズ ガールズの休日 POPUP 
@@ -4259,7 +4120,7 @@ URL:https://collabo-cafe.com/events/collabo/the-powerpuff-girls-girls-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:b2bda62243ad3922-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:[마감] リコリコ × JR東海 推し旅 新ビジュアル解
@@ -4271,7 +4132,7 @@ URL:https://collabo-cafe.com/events/collabo/lycoris-recoil-event-jr-tokai
 END:VEVENT
 BEGIN:VEVENT
 UID:689a8ab7350f666f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 初音ミク「ART OF MIKU」POP-UP in HMV 11月27日よ
@@ -4283,7 +4144,7 @@ URL:https://collabo-cafe.com/events/collabo/art-of-miku-taipei-popup-hmv-
 END:VEVENT
 BEGIN:VEVENT
 UID:50fbe83ac2c60489-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] 青鬼VRが沖縄に上陸　「青鬼VR ブルーベリ
@@ -4294,7 +4155,7 @@ URL:https://panora.tokyo/archives/164448
 END:VEVENT
 BEGIN:VEVENT
 UID:598517fbdd072cd7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART:20261231T145900Z
 DTEND:20261231T152900Z
 SUMMARY:[마감] 「麻雀一番街」×「逆転無頼カイジ 破戒
@@ -4313,7 +4174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b883276206a3b5ba-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[판매·추첨 시작] マクドナルドとPLAZAが初コラボ
@@ -4328,7 +4189,7 @@ URL:https://game.watch.impress.co.jp/docs/kikaku/2158316.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9c9089c07cf816-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[판매·추첨 시작] SteelSeriesと「T1」がコラボ！Fake
@@ -4342,7 +4203,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2158643.html
 END:VEVENT
 BEGIN:VEVENT
 UID:b09ae1466009f662-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[마감] EVERYDAY SUNDAY POP-UP STORE in 梅田 12月1日より
@@ -4357,7 +4218,7 @@ URL:https://collabo-cafe.com/events/collabo/everyday-sunday-umeda-2nd-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:190474be2668025a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ちいかわベーカリー POP UP SHOP in 名古屋 12
@@ -4370,7 +4231,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-bakery-nagoya-popup-
 END:VEVENT
 BEGIN:VEVENT
 UID:6296eac49148ee28-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] リコリコ × Blue Turtle 12月19日より宮古島で
@@ -4383,7 +4244,7 @@ URL:https://collabo-cafe.com/events/collabo/lycoris-recoil-cafe-blue-turt
 END:VEVENT
 BEGIN:VEVENT
 UID:fdd493485db1bb59-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 初音ミク レーシングミク POP UP in 秋葉原 1
@@ -4397,7 +4258,7 @@ URL:https://collabo-cafe.com/events/collabo/hatsune-miku-racing-2026-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:78203dd953e8c8a9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] にじさんじ × スイパラ 第17弾 12月29日よ
@@ -4410,7 +4271,7 @@ URL:https://collabo-cafe.com/events/collabo/nijisanji-cafe-sweets-paradis
 END:VEVENT
 BEGIN:VEVENT
 UID:ffd9a28a2feca8d7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:[마감] 進撃の巨人 再響 POP UP SHOP in 5会場 12月23日
@@ -4423,7 +4284,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-saikyou-popup
 END:VEVENT
 BEGIN:VEVENT
 UID:9ad456b759d89cd7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 『PSYЯEN -サイレン-』アニメイトフェア 12
@@ -4436,7 +4297,7 @@ URL:https://collabo-cafe.com/events/collabo/psyren-psi-no-kakusei-fair-an
 END:VEVENT
 BEGIN:VEVENT
 UID:e6c48f15d385d950-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ナガノマーケット POP UP SHOP in 静岡パルコ 
@@ -4449,7 +4310,7 @@ URL:https://collabo-cafe.com/events/collabo/nagano-market-dec-popup-shizu
 END:VEVENT
 BEGIN:VEVENT
 UID:b31cf7211952bd27-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 「ゴールデンカムイ」杉元や尾形らが浴
@@ -4463,7 +4324,7 @@ URL:https://animeanime.jp/article/2026/11/23/105034.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a2ccbd05ebac6745-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] まほいく POP-UP SHOP in 秋葉原ホビー天国2 12
@@ -4477,7 +4338,7 @@ URL:https://collabo-cafe.com/events/collabo/mahoiku-restart-christmas-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3227ff881c818d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[마감] ユーリ!!! on ICE × アニメイトカフェ 12月8
@@ -4490,7 +4351,7 @@ URL:https://collabo-cafe.com/events/collabo/yuri-on-ice-10th-anniversary-
 END:VEVENT
 BEGIN:VEVENT
 UID:4ee81f4b1bcf220f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] Dr.STONE 五知将大集合 POP UP STORE in 池袋 12月
@@ -4503,7 +4364,7 @@ URL:https://collabo-cafe.com/events/collabo/dr-stone-gochisho-popup-eeo-i
 END:VEVENT
 BEGIN:VEVENT
 UID:177b189ee3efd4b6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] リバースブルー×リバースエンド ストア i
@@ -4515,7 +4376,7 @@ URL:https://collabo-cafe.com/events/collabo/rxr-ura8-kanon-fuga-popup-sho
 END:VEVENT
 BEGIN:VEVENT
 UID:d311eb1f998a387a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 「SAO」キリトやアスナたちが晴れ着を披
@@ -4527,7 +4388,7 @@ URL:https://animeanime.jp/article/2026/11/21/104992.html
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1342e0563e090d-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 「薬屋のひとりごと」グラサ
@@ -4542,22 +4403,8 @@ DESCRIPTION:「약사의 혼잣말」그라산 진시＆하프 트윈 경
 URL:https://animeanime.jp/article/2026/11/20/104951.html
 END:VEVENT
 BEGIN:VEVENT
-UID:ec8a460951c714f2-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 「崩壊：スターレイル」×モバイルSuica，
- タイアップ企画を11月23日から実施。限定カードフェ
- イスが抽選でもらえる
-DESCRIPTION:「붕괴: 스타레일」×모바일 Suica\, 타이업 기
- 획을 11월 23일부터 실시. 한정 카드 페이스가 추첨을 
- 받을 수 있다\n4Gamer\nhttps://www.4gamer.net/games/599/G059954/2026
- 1120036/
-URL:https://www.4gamer.net/games/599/G059954/20261120036/
-END:VEVENT
-BEGIN:VEVENT
 UID:0b673c1837741077-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[판매·추첨 시작] 【福袋】エクセルシオール カ
@@ -4570,7 +4417,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2158104.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a02d236bcbc3781a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] VRChat、初の公式ポップアップストアを京
@@ -4582,7 +4429,7 @@ URL:https://www.moguravr.com/vrchat-real-instance-kyoto-popup/
 END:VEVENT
 BEGIN:VEVENT
 UID:144208bc1ce707aa-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 少女星間漂流記 和風ロリータ POP UP in 新
@@ -4597,7 +4444,7 @@ URL:https://collabo-cafe.com/events/collabo/shoujo-seikan-hyouryuuki-wafu
 END:VEVENT
 BEGIN:VEVENT
 UID:2388e79de5e21f62-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 美男高校地球防衛部 POP UP SHOP in 新宿 12月1
@@ -4612,7 +4459,7 @@ URL:https://collabo-cafe.com/events/collabo/boueibu-eternal-love-white-ch
 END:VEVENT
 BEGIN:VEVENT
 UID:5e3a8f3826fc0c1a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] ガンバレ!中村くん!! いっちゃん飯店 カフ
@@ -4625,7 +4472,7 @@ URL:https://collabo-cafe.com/events/collabo/nakamura-kun-cafe-mixx-garden
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1e1e46aff7af7c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] ガルパンらぶらぶ × 洒落CAFE 12月11日より
@@ -4639,7 +4486,7 @@ URL:https://collabo-cafe.com/events/collabo/girls-und-panzer-motto-love-l
 END:VEVENT
 BEGIN:VEVENT
 UID:1746205a2eea7abf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 第五人格 × ウェンディーズ・ファースト
@@ -4652,7 +4499,7 @@ URL:https://collabo-cafe.com/events/collabo/identity-v-shop-tieup-wendys-
 END:VEVENT
 BEGIN:VEVENT
 UID:1057e9fd05eb5cbd-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] ヨルムンガンド20周年 × HUB コラボ in 4店
@@ -4665,7 +4512,7 @@ URL:https://collabo-cafe.com/events/collabo/jormungand-20th-anniv-hub-col
 END:VEVENT
 BEGIN:VEVENT
 UID:350ed2f2e6f017d8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] アズールレーン × ドンキ 12月5日より「ニ
@@ -4678,7 +4525,7 @@ URL:https://collabo-cafe.com/events/collabo/azurlane-goods-donki-knit-202
 END:VEVENT
 BEGIN:VEVENT
 UID:ce1d88283f0604b7-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ライチ☆光クラブ × まねきねこ 12月3日よ
@@ -4691,7 +4538,7 @@ URL:https://collabo-cafe.com/events/collabo/litchi-hikari-club-neko-no-ky
 END:VEVENT
 BEGIN:VEVENT
 UID:b8d61b01415c3335-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] まのさば ウィンターオンリーショップ in 
@@ -4705,7 +4552,7 @@ URL:https://collabo-cafe.com/events/collabo/manosaba-winter-onlyshop-anim
 END:VEVENT
 BEGIN:VEVENT
 UID:f00f859283901fde-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 終わりのセラフ ドレスアップ ストア in 
@@ -4717,20 +4564,8 @@ URL:https://collabo-cafe.com/events/collabo/owarinoseraph-dressup-popup-m
  arui-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:67b1d49984b2d836-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:[마감] 龍が如く × 紅虎餃子房・万豚記 11月21日
- よりコラボ開催!
-DESCRIPTION:コラボカフェ\nhttps://collabo-cafe.com/events/collabo/r
- yu-ga-gotoku-benitora-wanzhuji-2026/
-URL:https://collabo-cafe.com/events/collabo/ryu-ga-gotoku-benitora-wanzhu
- ji-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:e54a6f5ecb06d27b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] BE:FIRST × ファミマ 11月24日よりコラボ商品
@@ -4742,7 +4577,7 @@ URL:https://collabo-cafe.com/events/collabo/befirst-shop-tieup-familymart
 END:VEVENT
 BEGIN:VEVENT
 UID:eb4308bf3780abf4-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 教育番組 × GiGO全国 11月28日よりキャンペ
@@ -4753,7 +4588,7 @@ URL:https://collabo-cafe.com/events/collabo/kyoiku-tv-gigo-campaign-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:1cc5d5158f0657bb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] モナキ × ZOZOTOWN 11月27日より限定アイテム
@@ -4764,7 +4599,7 @@ URL:https://collabo-cafe.com/events/collabo/monaki-zozotown-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:7cf8f7ba0fd1960f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] わたモテ ポップアップストア in 秋葉原 12
@@ -4777,7 +4612,7 @@ URL:https://collabo-cafe.com/events/collabo/watamote-dec-popup-bcr-akihab
 END:VEVENT
 BEGIN:VEVENT
 UID:cddbc3c877a4893b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 魔法使いの夜 × GiGO 12月5日よりキャンペ
@@ -4789,7 +4624,7 @@ URL:https://collabo-cafe.com/events/collabo/mahoyo-shop-tieup-gigo-campai
 END:VEVENT
 BEGIN:VEVENT
 UID:02f0d626563cb61e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 名探偵プリキュア! × スイパラ 11月26日よ
@@ -4801,7 +4636,7 @@ URL:https://collabo-cafe.com/events/collabo/meitantei-precure-cafe-sweets
 END:VEVENT
 BEGIN:VEVENT
 UID:bc1343aee0fd5cd3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] えらぶ!ポケモンイルミネーション 11月25
@@ -4813,7 +4648,7 @@ URL:https://collabo-cafe.com/events/collabo/pokemon-event-erabu-illuminat
 END:VEVENT
 BEGIN:VEVENT
 UID:5020662306579cdf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] M!LK イルミルク 代々木公園・ハラカド 12
@@ -4825,7 +4660,7 @@ URL:https://collabo-cafe.com/events/collabo/mlk-event-illu-milk-illuminat
 END:VEVENT
 BEGIN:VEVENT
 UID:1a01ae49c5b86133-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] BoA 日本デビュー25周年カフェ 11月28日より
@@ -4837,7 +4672,7 @@ URL:https://collabo-cafe.com/events/collabo/boa-cafe-tree-village-25th-an
 END:VEVENT
 BEGIN:VEVENT
 UID:f8b91aeecc5fce8a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] ジグザグ × ラウンドワン 12月1日よりコラ
@@ -4849,7 +4684,7 @@ URL:https://collabo-cafe.com/events/collabo/zigzag-shop-tieup-round1-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:366d80b48fbd5deb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[마감] ハイキュー!! × ジョイフル 12月1日よりコ
@@ -4861,7 +4696,7 @@ URL:https://collabo-cafe.com/events/collabo/haikyu-shop-tieup-joyfull-202
 END:VEVENT
 BEGIN:VEVENT
 UID:9fa9facbf0ac7b47-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] FANTASTICS Xmas CAMPAIGN in 東京・大阪 12月1日よ
@@ -4874,7 +4709,7 @@ URL:https://collabo-cafe.com/events/collabo/fantastics-echoes-popup-shibu
 END:VEVENT
 BEGIN:VEVENT
 UID:369d5ad0afa49ab6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] FANTASTICS “Echoes” POP-UP in 東京・大阪 12月1
@@ -4886,7 +4721,7 @@ URL:https://collabo-cafe.com/events/collabo/fantastics-echoes-popup-shibu
 END:VEVENT
 BEGIN:VEVENT
 UID:f75897faa8469089-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] SideM Mフェス2026 × グラッテ 12月1日よりコ
@@ -4898,7 +4733,7 @@ URL:https://collabo-cafe.com/events/collabo/idolmaster-sidem-cafe-gratte-
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b9b69045d288c8-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[판매·추첨 시작] 「ラブライブ AiScReam」四季ち
@@ -4910,22 +4745,8 @@ DESCRIPTION:アニメ!アニメ!\nhttps://animeanime.jp/article/2026/11/1
 URL:https://animeanime.jp/article/2026/11/17/104837.html
 END:VEVENT
 BEGIN:VEVENT
-UID:eedab5b019aef922-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:[판매·추첨 시작] タミヤのRCカーを実車化、11月2
- 1日タミヤフェアで初公開…米砂漠レース「ザ・ミン
- ト400」に挑戦へ
-DESCRIPTION:타미야의 RC카를 실차화\, 11월 21일 타미야 페
- 어로 첫 공개…미 사막 레이스 「더·민트 400」에 도전
- 에\nインサイド\nhttps://www.inside-games.jp/article/2026/11/16/191
- 060.html
-URL:https://www.inside-games.jp/article/2026/11/16/191060.html
-END:VEVENT
-BEGIN:VEVENT
 UID:0683f93b08d699bb-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[마감] 聖闘士星矢 コラボカフェ in 渋谷/大阪 12
@@ -4939,7 +4760,7 @@ URL:https://collabo-cafe.com/events/collabo/saintseiya-cafe-chugai-grace-
 END:VEVENT
 BEGIN:VEVENT
 UID:472320ee1cf5f81b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 舞台 魔法使いの約束 5周年展 in 池袋 1月2
@@ -4953,7 +4774,7 @@ URL:https://collabo-cafe.com/events/collabo/mahoyaku-stage-5th-anniversar
 END:VEVENT
 BEGIN:VEVENT
 UID:28e6bcd04ff2ee8b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:[마감] 約束のネバーランド ツリービレッジ 12月1
@@ -4966,7 +4787,7 @@ URL:https://collabo-cafe.com/events/collabo/neverland-cafe-tree-village-t
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ea90bb8406ce12-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] アイスト 100話記念カフェ in 東京ミズマチ
@@ -4979,7 +4800,7 @@ URL:https://collabo-cafe.com/events/collabo/idol2story-cafe-lattest-mizum
 END:VEVENT
 BEGIN:VEVENT
 UID:911ee93697fb3669-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[마감] 銀魂 × 鳴門鯛焼本舗 11月27日より全国30店
@@ -4992,20 +4813,8 @@ URL:https://collabo-cafe.com/events/collabo/gintama-shop-tieup-naruto-tai
  yaki-honpo-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:34a3f4fcb83bf31b-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:[마감] ブラッククローバー × 小田急 11月21日よ
- りスタンプラリー開催!
-DESCRIPTION:コラボカフェ\nhttps://collabo-cafe.com/events/collabo/b
- lack-clover-event-odakyu-stamp-rally-2026/
-URL:https://collabo-cafe.com/events/collabo/black-clover-event-odakyu-sta
- mp-rally-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:68b2f02be5c5db37-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 呪術廻戦 ファンパレ 3周年 ストア in 池袋
@@ -5018,7 +4827,7 @@ URL:https://collabo-cafe.com/events/collabo/jujutsukaisen-phanpara-3rd-an
 END:VEVENT
 BEGIN:VEVENT
 UID:eb668dc6fbe2d02a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:[마감] 「パンどろぼう」限定グッズ満載の福袋
@@ -5031,7 +4840,7 @@ URL:https://animeanime.jp/article/2026/11/14/104761.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bbb51bdb192395a8-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[판매·추첨 시작] 【2027年1月15日発売】『Fit Boxing
@@ -5046,7 +4855,7 @@ URL:https://dengekionline.com/article/202611/94018
 END:VEVENT
 BEGIN:VEVENT
 UID:239e13789d6e6a83-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 可哀想に! × スシロー 11月25日よりピック
@@ -5059,7 +4868,7 @@ URL:https://collabo-cafe.com/events/collabo/kawaisouni-shop-tieup-sushiro
 END:VEVENT
 BEGIN:VEVENT
 UID:95fdee72d1f9cf88-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[판매·추첨 시작] 「GU」×「Honda」コラボが楽し
@@ -5073,7 +4882,7 @@ URL:https://www.inside-games.jp/article/2026/11/13/190910.html
 END:VEVENT
 BEGIN:VEVENT
 UID:54501f6103999d5d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 鎧真伝サムライトルーパー POP UP in 東京/
@@ -5087,7 +4896,7 @@ URL:https://collabo-cafe.com/events/collabo/yoroishinden-samurai-troopers
 END:VEVENT
 BEGIN:VEVENT
 UID:faa7704f2e3bd2c1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] デート・ア・ライブ POP UP SHOP in 渋谷 12月1
@@ -5101,7 +4910,7 @@ URL:https://collabo-cafe.com/events/collabo/date-a-live-kadomix-popup-amn
 END:VEVENT
 BEGIN:VEVENT
 UID:b931390ca64541d8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:[마감] 超かぐや姫! × ファントエス 11月26日より
@@ -5114,7 +4923,7 @@ URL:https://collabo-cafe.com/events/collabo/cho-kaguyahime-shop-tieup-fun
 END:VEVENT
 BEGIN:VEVENT
 UID:a93d83c5a10d927c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] ごちうさ ご注文はアトレですか? in 秋葉
@@ -5128,7 +4937,7 @@ URL:https://collabo-cafe.com/events/collabo/gochiusa-sailor-atre-desuka-a
 END:VEVENT
 BEGIN:VEVENT
 UID:271142df323f544d-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ブルーアーカイブ × サンシャイン水族館 
@@ -5141,7 +4950,7 @@ URL:https://collabo-cafe.com/events/collabo/bluearchive-event-sunshine-aq
 END:VEVENT
 BEGIN:VEVENT
 UID:c55efaf93ae80437-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] ダンガンロンパ × ORIHARA POP UP in 東京・大
@@ -5154,7 +4963,7 @@ URL:https://collabo-cafe.com/events/collabo/danganronpa-orihara-wasou-pop
 END:VEVENT
 BEGIN:VEVENT
 UID:774733c54d765f5b-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[판매·추첨 시작] 『鬼武者』シリーズコラボ腕
@@ -5168,7 +4977,7 @@ URL:https://www.inside-games.jp/article/2026/11/13/190871.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c40bea58cd7f3cb6-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 東京喰種 POP UP SHOP in ドンキホーテ秋葉原 
@@ -5182,7 +4991,7 @@ URL:https://collabo-cafe.com/events/collabo/tokyoghoul-tohakusha-popup-sh
 END:VEVENT
 BEGIN:VEVENT
 UID:e71bbcce2a82bbf9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] ペルソナ30周年 × 望月けい in ロフト10店
@@ -5195,7 +5004,7 @@ URL:https://collabo-cafe.com/events/collabo/persona-30th-kei-mochizuki-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:696c1cbd2c72d6ba-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] KING OF PRISM 10周年記念 POP UP in 新宿 12月12日
@@ -5209,7 +5018,7 @@ URL:https://collabo-cafe.com/events/collabo/kinpri-10th-anniv-kirameki-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:c14d4a64378e6efe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] 『ブルアカ』ホシノと一緒に水族館巡り
@@ -5223,7 +5032,7 @@ URL:https://www.inside-games.jp/article/2026/11/12/190836.html
 END:VEVENT
 BEGIN:VEVENT
 UID:4c7d62fd62d0be12-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 【ホロライブ】秘密結社holoX、〈物語〉シ
@@ -5235,7 +5044,7 @@ URL:https://www.moguravr.com/holox-monogatari-exhibition/
 END:VEVENT
 BEGIN:VEVENT
 UID:5414d04b071dbf4a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 『ちいかわクリニック』 in 全国19か所 11
@@ -5248,7 +5057,7 @@ URL:https://collabo-cafe.com/events/collabo/chiikawa-clinic-popup-kiddyla
 END:VEVENT
 BEGIN:VEVENT
 UID:7788fd2d587a5d75-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] バンドリ! アワーノーツ × グラッテ 12月21
@@ -5261,7 +5070,7 @@ URL:https://collabo-cafe.com/events/collabo/bang-dream-our-notes-cafe-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6ba06593dd9029-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 逆転裁判 25周年カフェ in 東京・大阪 12月2
@@ -5274,7 +5083,7 @@ URL:https://collabo-cafe.com/events/collabo/gyakuten-saiban-cafe-charaum-
 END:VEVENT
 BEGIN:VEVENT
 UID:d80bd6f0bbdb1c77-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:[마감] 呪術廻戦 × サンシャインシティプリンス
@@ -5288,7 +5097,7 @@ URL:https://collabo-cafe.com/events/collabo/jujutsukaisen-cafe-ikepri-can
 END:VEVENT
 BEGIN:VEVENT
 UID:21cda421cb482099-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] 涼宮ハルヒ100版突破記念 POP UP in マルイ 12
@@ -5302,7 +5111,7 @@ URL:https://collabo-cafe.com/events/collabo/suzumiya-haruhi-100th-printin
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5c472680721256-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 鋼の錬金術師×黄泉のツガイ展 in 大阪 12
@@ -5316,7 +5125,7 @@ URL:https://collabo-cafe.com/events/collabo/fullmetal-alchemist-yominotsu
 END:VEVENT
 BEGIN:VEVENT
 UID:5e96a0abce37072a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] VIVANT カフェ in ブランチパーク 12月2日よ
@@ -5329,7 +5138,7 @@ URL:https://collabo-cafe.com/events/collabo/vivant-cafe-brunchpark-final-
 END:VEVENT
 BEGIN:VEVENT
 UID:fe16913ab3d5f552-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] ニジガク × チュッパチャプス POP-UP in 池
@@ -5343,7 +5152,7 @@ URL:https://collabo-cafe.com/events/collabo/lovelive-nijigaku-chupa-chups
 END:VEVENT
 BEGIN:VEVENT
 UID:f286e93b65abcd0e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 「〈物語〉シリーズ」×ホロライブ「秘密
@@ -5357,7 +5166,7 @@ URL:https://animeanime.jp/article/2026/11/12/104709.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8a8c9a05927e5889-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:[판매·추첨 시작] 「仮面ライダーマイス」×「ト
@@ -5373,7 +5182,7 @@ URL:https://www.inside-games.jp/article/2026/11/12/190794.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d755de6d1155f906-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 「〈物語〉シリーズ」×「秘密結社holoX」
@@ -5387,7 +5196,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2155733.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d4fba58b48a3b7f8-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] ゆゆ式 POP UP in 新宿マルイ アネックス 11
@@ -5401,7 +5210,7 @@ URL:https://collabo-cafe.com/events/collabo/yuyushiki-nov-popup-kirara-fu
 END:VEVENT
 BEGIN:VEVENT
 UID:062962ea4835a66e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 戦国 A LIVE × グラッテ 3.5周年 12月11日より
@@ -5414,7 +5223,7 @@ URL:https://collabo-cafe.com/events/collabo/sengoku-a-live-cafe-gratte-3-
 END:VEVENT
 BEGIN:VEVENT
 UID:652b124c926189d0-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:[마감] 極小ビキニに、すけすけジャケットが大
@@ -5428,7 +5237,7 @@ URL:https://animeanime.jp/article/2026/11/11/104691.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0919d1a4731ed134-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] リラックマ × アクアシティお台場 11月25
@@ -5442,7 +5251,7 @@ URL:https://collabo-cafe.com/events/collabo/rilakkuma-cafe-rostar-seaside
 END:VEVENT
 BEGIN:VEVENT
 UID:8c9d8f765aa87fe3-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] まほやく 7周年 ストア in 東京・大阪・福
@@ -5456,7 +5265,7 @@ URL:https://collabo-cafe.com/events/collabo/mahoyaku-7th-anniv-store-coly
 END:VEVENT
 BEGIN:VEVENT
 UID:8d0d4a6c93a4a6f7-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[판매·추첨 시작] 『鬼武者』シリーズコラボ腕
@@ -5470,7 +5279,7 @@ URL:https://www.inside-games.jp/article/2026/11/10/190705.html
 END:VEVENT
 BEGIN:VEVENT
 UID:a7c092d2820e6e41-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:[마감] ポムポムプリン × ホテルニューオータニ
@@ -5482,22 +5291,8 @@ URL:https://collabo-cafe.com/events/collabo/pompompurin-jan-feb-stay-hote
  l-new-otani-hakata-2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:fb88535d70a3956e-deadline@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[마감] 恋する(おとめ)の作り方 POP UP SHOP in 渋谷 1
- 2月9日より開催!
-LOCATION:渋谷周辺 東京都渋谷区
-DESCRIPTION:사랑하는 (오토메) 만드는 법 POP UP SHOP in 시부
- 야 12월 9일부터 개최!\nコラボカフェ\nhttps://collabo-cafe.c
- om/events/collabo/koisuruotome-dec-popup-medicos-shibuya-2026/
-URL:https://collabo-cafe.com/events/collabo/koisuruotome-dec-popup-medico
- s-shibuya-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:cf7363a82e18ecaf-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] OPERA100展 in ヴァニラ画廊 12月26日より開催
@@ -5510,7 +5305,7 @@ URL:https://collabo-cafe.com/events/collabo/opera-100-exhibition-vanilla-
 END:VEVENT
 BEGIN:VEVENT
 UID:83db487d5188e09e-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[판매·추첨 시작] GUが「Honda」とコラボ！80～90年
@@ -5523,7 +5318,7 @@ URL:https://www.inside-games.jp/article/2026/11/09/190594.html
 END:VEVENT
 BEGIN:VEVENT
 UID:b87f274e5f2daa98-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 学マス スチームパンク POP UP in 5都市 12月2
@@ -5536,7 +5331,7 @@ URL:https://collabo-cafe.com/events/collabo/gakuen-idolmaster-gearbeat-co
 END:VEVENT
 BEGIN:VEVENT
 UID:507617f8b8bac7b1-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 吸血鬼すぐ死ぬ展 FINAL in 吉祥寺 12月5日よ
@@ -5549,7 +5344,7 @@ URL:https://collabo-cafe.com/events/collabo/kyuushi-gengaten-tenjikai-10t
 END:VEVENT
 BEGIN:VEVENT
 UID:763bb6f860d51a9b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:[마감] ミニーのリボンでカチューシャなどをカ
@@ -5563,7 +5358,7 @@ URL:https://animeanime.jp/article/2026/11/08/104592.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0f3b9599e66dae66-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:[마감] ツキウタ。 POP UP SHOP in 東京・大阪 12月23
@@ -5576,7 +5371,7 @@ URL:https://collabo-cafe.com/events/collabo/tsukiuta-white-christmas-popu
 END:VEVENT
 BEGIN:VEVENT
 UID:313168dc6d8b6ebe-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:[마감] おそ松さん 束縛彼氏 POP UP in 東京・大阪 1
@@ -5590,7 +5385,7 @@ URL:https://collabo-cafe.com/events/collabo/osomatsusan-sokubaku-kareshi-
 END:VEVENT
 BEGIN:VEVENT
 UID:d94ab69b31f03568-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 無原唱レコード × BOOKOFF Happy Holiday グッズ
@@ -5603,7 +5398,7 @@ URL:https://collabo-cafe.com/events/collabo/mugensho-record-happy-holiday
 END:VEVENT
 BEGIN:VEVENT
 UID:01f5b4a42e1f6119-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] オオカミくんは襲われたい POP UP in 池袋 12
@@ -5618,7 +5413,7 @@ URL:https://collabo-cafe.com/events/collabo/ookamikun-osowaretai-scarlet-
 END:VEVENT
 BEGIN:VEVENT
 UID:425fae010888ac25-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] タヌキツ × ロールアイスクリームファク
@@ -5631,7 +5426,7 @@ URL:https://collabo-cafe.com/events/collabo/tanu-kitsu-cafe-roll-ice-crea
 END:VEVENT
 BEGIN:VEVENT
 UID:e328df8c84b5a884-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 進撃の巨人 × プリンスホテル 12月1日より
@@ -5645,7 +5440,7 @@ URL:https://collabo-cafe.com/events/collabo/attack-on-titan-event-sunshin
 END:VEVENT
 BEGIN:VEVENT
 UID:dff32e8a55bb68ee-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 蓮ノ空 × 8番らーめん 第2弾 11月25日より
@@ -5658,7 +5453,7 @@ URL:https://collabo-cafe.com/events/collabo/hasunosora-shop-tieup-hachiba
 END:VEVENT
 BEGIN:VEVENT
 UID:02c5e3e3e8c0997c-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] アズレン クリスマス POP UP SHOP in 池袋 12月
@@ -5672,7 +5467,7 @@ URL:https://collabo-cafe.com/events/collabo/azurlane-dec-popup-ikebukuro-
 END:VEVENT
 BEGIN:VEVENT
 UID:b8b07809c17eaab0-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:[마감] ヘタリア × グラッテ 周年カフェのリバイ
@@ -5685,7 +5480,7 @@ URL:https://collabo-cafe.com/events/collabo/hetalia-world-stars-cafe-grat
 END:VEVENT
 BEGIN:VEVENT
 UID:125518fc5843a98e-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[마감] 弱虫ペダル × プリンセスカフェ池袋 11月2
@@ -5700,7 +5495,7 @@ URL:https://collabo-cafe.com/events/collabo/yowapeda-cafe-princess-cafe-i
 END:VEVENT
 BEGIN:VEVENT
 UID:0d22663e711d4c53-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 大『ダイヤのA act Ⅱ』原画展 POP UP in 栃木
@@ -5713,7 +5508,7 @@ URL:https://collabo-cafe.com/events/collabo/diaace-act2-gengaten-popup-to
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fde1e72751a49b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[마감] 「文豪ストレイドッグス DEAD APPLE」12月25
@@ -5725,7 +5520,7 @@ URL:https://anime.eiga.com/news/127697/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc7cf024d40b570a-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 1986年放送「宇宙船サジタリウス」が帰っ
@@ -5738,21 +5533,8 @@ DESCRIPTION:1986년 방송 「우주선 사지타리우스」가 돌아
 URL:https://animeanime.jp/article/2026/11/03/104436.html
 END:VEVENT
 BEGIN:VEVENT
-UID:e85c50e789931c1f-ticketOpen@matome-board
-DTSTAMP:20261220T091150Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:[판매·추첨 시작] 鬼滅の刃 一番くじ 兄妹の鬼 12
- 月21日発売! A賞宇髄天元解禁!
-DESCRIPTION:귀멸의 칼날 이치 반 쿠지 형제의 악마 12 월 21
-  일 발매!\nコラボカフェ\nhttps://collabo-cafe.com/events/collab
- o/kimetsu-ichiban-kuji-kyoudai-no-oni-2026-pre-info/
-URL:https://collabo-cafe.com/events/collabo/kimetsu-ichiban-kuji-kyoudai-
- no-oni-2026-pre-info/
-END:VEVENT
-BEGIN:VEVENT
 UID:6732e4e56ecd63c2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 体験型イベント「ちいかわクリスマスマ
@@ -5767,7 +5549,7 @@ URL:https://game.watch.impress.co.jp/docs/news/2152840.html
 END:VEVENT
 BEGIN:VEVENT
 UID:85dc599525a0bdf2-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:[마감] 「暁のヨナ」完結記念 アニメイトフェア 
@@ -5780,7 +5562,7 @@ URL:https://collabo-cafe.com/events/collabo/akatsuki-no-yona-kanketsu-ani
 END:VEVENT
 BEGIN:VEVENT
 UID:7254e0d4914787f9-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 鋼の錬金術師 × JR東海 推し旅 第2弾 11月27
@@ -5793,7 +5575,7 @@ URL:https://collabo-cafe.com/events/collabo/fullmetal-alchemist-event-osh
 END:VEVENT
 BEGIN:VEVENT
 UID:2213c8c0a38c0f65-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 超かぐや姫! × 東京ドームシティ 11月27日
@@ -5808,7 +5590,7 @@ URL:https://collabo-cafe.com/events/collabo/cho-kaguyahime-event-tokyo-do
 END:VEVENT
 BEGIN:VEVENT
 UID:cfaa3f150784a849-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] タコピーの原罪 × ばくだん焼本舗 11月25
@@ -5823,7 +5605,7 @@ URL:https://collabo-cafe.com/events/collabo/takopis-original-sin-shop-tie
 END:VEVENT
 BEGIN:VEVENT
 UID:0c70232868ddcb4b-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] 学生によるゲーム制作イベント「holo Indie 
@@ -5837,7 +5619,7 @@ URL:https://panora.tokyo/archives/161256
 END:VEVENT
 BEGIN:VEVENT
 UID:35bd0020700f1a77-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] ウマ娘 × 北海道日高 スタンプラリー 12月
@@ -5850,7 +5632,7 @@ URL:https://collabo-cafe.com/events/collabo/umamusume-hidaka-stamp-rally-
 END:VEVENT
 BEGIN:VEVENT
 UID:f557d570a0f8749f-deadline@matome-board
-DTSTAMP:20261220T091150Z
+DTSTAMP:20261220T191144Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[마감] 『超かぐや姫！』×東京ドームシティがコ

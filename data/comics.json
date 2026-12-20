@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-20T18:17:46.822510+09:00",
+ "updated": "2026-12-21T04:16:23.762326+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1190,7 +1190,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9ba8ec328327071e605c824337124fb9b81eedd6668de4cc181211929dd3412697691705026b124eecc1a9890119adf78ad05d0",
-   "seenTo": 7596854,
+   "seenTo": 7602588,
    "coverNo": "comic_new6/7572246",
    "updatedAt": "2026-12-18T19:40"
   },
@@ -2369,16 +2369,31 @@
      "no": 7596854,
      "title": "번역) 나니와 금융도 234화",
      "date": "2026-12-20T17:37"
+    },
+    {
+     "no": 7600251,
+     "title": "번역) 나니와 금융도 235화",
+     "date": "2026-12-20T22:12"
+    },
+    {
+     "no": 7601598,
+     "title": "번역) 나니와 금융도 236화",
+     "date": "2026-12-21T00:00"
+    },
+    {
+     "no": 7602588,
+     "title": "번역) 나니와 금융도 237화 (초 처 녀)",
+     "date": "2026-12-21T01:28"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767e84543f3b57e74d36c082745cb9b567d263078589229bd0973b90b9318d8e3a80b7cca77e105de739ac922802a2fa7f7248038383bf22a7",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767f8454f349bc1c862fed87137e44ac4c6b1cad0bac8b23ad88e24e03ab9207f9149cc3fc692b70281446cad20036505b5b4eb80b5d7b7e4c",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7596854,
-   "coverNo": "comic_new6/7596854",
-   "updatedAt": "2026-12-20T17:37"
+   "seenTo": 7602588,
+   "coverNo": "comic_new6/7602588",
+   "updatedAt": "2026-12-21T01:28"
   },
   {
    "id": "닌자슬레이어|",
@@ -3666,6 +3681,12 @@
      "g": "yukiyogo",
      "title": "헬 온 어스 #6",
      "u": "https://m.dcinside.com/board/comic_new6/7188169"
+    },
+    {
+     "no": 373,
+     "g": "yukiyogo",
+     "title": "헬 온 어스 #7",
+     "u": "https://m.dcinside.com/board/comic_new6/7599451"
     },
     {
      "no": 67,
@@ -5741,6 +5762,12 @@
          "u": "https://m.dcinside.com/board/comic_new6/7188169",
          "g": "yukiyogo",
          "no": 371
+        },
+        {
+         "label": "#7",
+         "u": "https://m.dcinside.com/board/comic_new6/7599451",
+         "g": "yukiyogo",
+         "no": 373
         }
        ]
       }
@@ -6275,7 +6302,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-20T18:19",
+   "updatedAt": "2026-12-21T04:17",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -7926,6 +7953,12 @@
      "ok": true,
      "n": 0,
      "t": "2026-12-07"
+    },
+    "https://m.dcinside.com/mini/yukiyogo/373": {
+     "u": "https://m.dcinside.com/board/comic_new6/7599451",
+     "ok": true,
+     "n": 0,
+     "t": "2026-12-21"
     }
    }
   }
@@ -8168,7 +8201,10 @@
   7569099,
   7572246,
   7594015,
-  7596854
+  7596854,
+  7600251,
+  7601598,
+  7602588
  ],
  "bad": [
   "comic_new6/6742384",
