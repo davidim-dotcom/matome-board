@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-24T19:04:04.993130+09:00",
+ "updated": "2026-12-25T05:33:30.742632+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1195,7 +1195,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767c8454bd50615303e58b02db5bc2f4dd7317d43d15e869883f1f444fb539d5d719360598256214c0cc6d2e1ee0a1a6301b42a710ef20f893",
-   "seenTo": 7651086,
+   "seenTo": 7657364,
    "coverNo": "comic_new6/7619474",
    "updatedAt": "2026-12-22T12:12"
   },
@@ -2439,16 +2439,21 @@
      "no": 7647452,
      "title": "번역) 나니와 금융도 247화",
      "date": "2026-12-24T13:30"
+    },
+    {
+     "no": 7657364,
+     "title": "번역) 나니와 금융도 248화(소바랜드, 가지 그래!)",
+     "date": "2026-12-25T02:37"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767a84543e62e98c43ab987e3cea44f951fcacb2e674c42709abe9b01e6ede55833fc771121fec45feab9f83fb051ed6553158502a48c82137",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767b8454d58d5abd59d6cf750fb07e1c20424aed686031e154468a87c1de8293c42ad543926d66fcd5053ffcf92e7ec1bd8064b74471e9ae21",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7651086,
-   "coverNo": "comic_new6/7647452",
-   "updatedAt": "2026-12-24T13:30"
+   "seenTo": 7657364,
+   "coverNo": "comic_new6/7657364",
+   "updatedAt": "2026-12-25T02:37"
   },
   {
    "id": "닌자슬레이어|",
@@ -6357,7 +6362,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-24T19:05",
+   "updatedAt": "2026-12-25T05:34",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8270,7 +8275,8 @@
   7632908,
   7633855,
   7642557,
-  7647452
+  7647452,
+  7657364
  ],
  "bad": [
   "comic_new6/6742384",
