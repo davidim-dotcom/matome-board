@@ -1,12 +1,10 @@
 [
  {
-  "title": "「ぶいすぽっ！」ローソンとのコラボが決定！ エプロン姿の描き下ろしイラスト公開ーオリジナルグッズなど発売へ",
+  "title": "「クロミ当りくじ」が2027年2月発売！子分の「バク」を連れた保冷バッグ、ホットサンドメーカーなどをラインナップ",
   "category": "goods",
   "source": "アニメ!アニメ!",
   "platform": "site",
-  "works": [
-   "ぶいすぽっ"
-  ],
+  "works": [],
   "eventDate": "",
   "endDate": "",
   "ticketOpen": "",
@@ -14,22 +12,20 @@
   "venue": "",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/12/23/105906.html",
-  "summary": "花芽すみれさんや一ノ瀬うるはさんら6名がデニムエプロン姿の描き起こしイラストで登場し、店内放送や記念配信なども実施されます。",
-  "image": "https://animeanime.jp/imgs/rss/972035.jpg",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00",
-  "scanned": true,
-  "title_ko": "「부이스뽀!」로손과의 콜라보레이션이 결정! 앞치마 모습의 신작 일러스트 공개 - 오리지널 상품 등 발매에",
-  "summary_ko": "꽃봉오리 스미레 씨와 이치노세 우루하 씨 등 6명이 데님 앞치마 모습의 그린 일러스트로 등장해, 점내 방송이나 기념 전달 등도 실시됩니다.",
-  "tg": "16186"
+  "url": "https://animeanime.jp/article/2026/12/24/105912.html",
+  "summary": "サンリオ当りくじの新作「クロミ当りくじ」が全国のサンリオショップ、コンビニエンスストアほかで2027年2月に発売！",
+  "image": "https://animeanime.jp/imgs/rss/972271.jpg",
+  "addedAt": "2026-12-24T10:17:32.003202+09:00",
+  "scanned": true
  },
  {
-  "title": "アニメ化してほしい大好きなキャラクターは？ おぱんちゅうさぎ、カラフルピーチ…「薬屋のひとりごと」原作者のアバターにも投票が！＜26年下半期版＞",
-  "category": "other",
+  "title": "【コスプレ】スタイル抜群な「ホロライブ」大空スバル、『NIKKE』シンデレラやバニーな初音ミクまで！何度でも見たい美女レイヤーまとめ",
+  "category": "doujin",
   "source": "アニメ!アニメ!",
   "platform": "site",
   "works": [
-   "薬屋のひとりごと"
+   "ホロライブ",
+   "初音ミク"
   ],
   "eventDate": "",
   "endDate": "",
@@ -38,14 +34,49 @@
   "venue": "",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/12/23/105902.html",
-  "summary": "アニメ！アニメ！では「アニメ化してほしい大好きなキャラクターは？」と題した読者アンケートを実施しました。結果を発表します。",
-  "image": "https://animeanime.jp/imgs/rss/970448.jpg",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00",
-  "scanned": true,
-  "title_ko": "애니메이션화해 주었으면 하는 좋아하는 캐릭터는? 오빠츄우사기, 화려한 피치… 「약사의 혼잣말」 원작자의 아바타에도 투표가! <26년 하반기판>",
-  "summary_ko": "애니메이션! 애니메이션! 그럼 「애니메이션화해 주었으면 하는 좋아하는 캐릭터는?」라고 제목을 붙인 독자 앙케이트를 실시했습니다. 결과를 발표합니다.",
-  "tg": "16186"
+  "url": "https://animeanime.jp/article/2026/12/24/105910.html",
+  "summary": "「コミックマーケット108」一般参加の美女レイヤーをプレイバック！",
+  "image": "https://animeanime.jp/imgs/rss/972143.jpg",
+  "addedAt": "2026-12-24T10:17:32.003202+09:00",
+  "scanned": true
+ },
+ {
+  "title": "『アリスギア』×『銀河特急 ミルキー☆サブウェイ』コラボが12月24日（木）より開催！「チハル」と「マキナ」の専用ギア設定画を先行公開",
+  "category": "collab",
+  "source": "アニメ!アニメ!",
+  "platform": "site",
+  "works": [],
+  "eventDate": "2026-12-24T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://animeanime.jp/article/2026/12/23/105898.html",
+  "summary": "強化人間のチハルとサイボーグのマキナが『アリスギア』に登場。ふたりの専用ギア設定画をインサイド含む数メディア限定で先行公開します！",
+  "image": "https://animeanime.jp/imgs/rss/972084.jpg",
+  "addedAt": "2026-12-24T10:17:32.003202+09:00",
+  "scanned": true
+ },
+ {
+  "title": "アニメ化してほしいマンガは？「俺様ティーチャー」「青野くんに触りたいから死にたい」…「左門くんはサモナー」は思わぬサプライズも♪【完結作品編】＜26年下半期版＞",
+  "category": "manga",
+  "source": "アニメ!アニメ!",
+  "platform": "site",
+  "works": [],
+  "eventDate": "",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://animeanime.jp/article/2026/12/22/105869.html",
+  "summary": "アニメ！アニメ！では「アニメ化してほしいマンガは？（2026年下半期）」と題した読者アンケートを実施しました。本記事では完結作品部門の結果を発表します。",
+  "image": "https://animeanime.jp/imgs/rss/971443.jpg",
+  "addedAt": "2026-12-24T10:17:32.003202+09:00",
+  "scanned": true
  },
  {
   "title": "「とらドラ」「Angel Beats!」「ひぐらし」「School Days」…平成彩る名作まみれ！ C109にあの頃のオタク歓喜なアパレル販売",
@@ -67,50 +98,6 @@
   "scanned": true,
   "title_ko": "「토라도라」 「Angel Beats!」 「히구라시」 「School Days」… C109에 그때의 오타쿠 환희 의류 판매",
   "summary_ko": "『토라도라! 」, 「Angel Beats!」, 「히구라시가 없을 무렵에」, 「School Days」의 4 작품과의 콜라보레이션한, 셀렉트 숍・패션 브랜드의 「Chillweeb(칠위브)」에 의한 어패럴 아이템이 등장. 2026년 12월 29일부터 개최되는 「코미",
-  "tg": "16186"
- },
- {
-  "title": "このロゴはもしや…!? ローソン公式の意味深な投稿に「ヒロアカ」ファンがざわつく！「嬉しすぎて逆立ちして待ってるわ」「うぉぉおおおおおおおおお!!!!」",
-  "category": "other",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/12/23/105875.html",
-  "summary": "コンビニエンスストア・ローソンの公式Xが更新された。TVアニメ『僕のヒーローアカデミア』を彷彿とさせるロゴが公開され、ファンから期待の声が寄せられている。",
-  "image": "https://animeanime.jp/imgs/rss/971712.png",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00",
-  "scanned": true,
-  "title_ko": "이 로고는 만약...!? 로손 공식의 의미심장한 투고에 「히로아카」팬이 거슬러 올라간다! 「너무 기뻐하고 거꾸로 기다리고 있어」 「우우오오오오오오오오오오!!!!」",
-  "summary_ko": "편의점 로손의 공식 X가 업데이트됐다. TV애니메이션 '나의 히어로 아카데미아'를 방불케 하는 로고가 공개되어 팬들로부터 기대의 목소리가 전해지고 있다.",
-  "tg": "16186"
- },
- {
-  "title": "鈴代紗弓、水瀬いのり、夏吉ゆうこら注目声優の2026年を総括！「My Girl vol.47」発売♪ 裏表紙には「いきづらい部！」が登場",
-  "category": "goods",
-  "source": "アニメ!アニメ!",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/12/23/105872.html",
-  "summary": "女性声優のビジュアルブック『My Girl vol.47』が発売中。鈴代紗弓、水瀬いのり、夏吉ゆうこらが登場するほか、裏表紙と32ページ特集には『イキヅライブ！ LOVELIVE! BLUEBIRD』のスクールアイドルグループ・いきづらい部！が登場する。",
-  "image": "https://animeanime.jp/imgs/rss/971120.jpg",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00",
-  "scanned": true,
-  "title_ko": "스즈요 사궁, 미나세 이노리, 나츠요시 유코라 주목 성우의 2026년을 총괄! 「My Girl vol.47」발매♪ 뒷표지에는 「이키 어려운 부분!」",
-  "summary_ko": "여성 성우의 비주얼 북 「My Girl vol.47」이 발매중. 스즈시로 활, 미나세 이노리, 나츠요시 유코라가 등장하는 것 외에, 뒷표지와 32페이지 특집에는 “이키즈 라이브! LOVELIVE! BLUEBIRD』의 스쿨 아이돌 그룹·이키 어려운 부! 가 등장한다.",
   "tg": "16186"
  },
  {
@@ -954,7 +941,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xRVN3dkJ5c0k1MFItWXJ1aFIweFJIdnJvcXZTcjBBUFRxX01BVTQ3SnppeWp6WUNYQzlRLUZvOTVVZ1d4dDdqMHhBSmF1c3dIVDBPdEZjOGV2bUZLTXMtclN6TnVDZWlnTnRuT3FmZw?oc=5",
   "summary": "",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00"
+  "addedAt": "2026-12-24T05:31:40.914792+09:00",
+  "scanned": true
  },
  {
   "title": "『BLEACH』生誕25周年記念原画展「BLEACH EX. II」が2027年7月17日から渋谷ヒカリエで開催！刀を構える一護のビジュアルに注目",
@@ -979,6 +967,7 @@
    139.7005
   ],
   "address": "東京都渋谷区",
+  "scanned": true,
   "placeGuess": true
  },
  {
@@ -996,7 +985,8 @@
   "ticketUrls": [],
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wSGFWVzNfempLRktlY01KYmViLWlJRXc2ZXJMOUJ4YkNyWWYxUC1UMk1fd2V4SlNLdlFabjRiMV84NUdfNjVIaDR0aUxrYlNGdVRhNDM2MkJmQzg5VDJN?oc=5",
   "summary": "",
-  "addedAt": "2026-12-24T05:31:40.914792+09:00"
+  "addedAt": "2026-12-24T05:31:40.914792+09:00",
+  "scanned": true
  },
  {
   "title": "「ちいかわ」ハチワレ、うさぎがバレンタインでソワソワ♪ 限定衣装がかわいい☆「ちいかわパーク」特別なグリーティング＆グッズが登場",
