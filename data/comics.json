@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-26T10:04:59.435966+09:00",
+ "updated": "2026-12-26T18:45:14.027610+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1195,7 +1195,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767c8454bd50615303e58b02db5bc2f4dd7317d43d15e869883f1f444fb539d5d719360598256214c0cc6d2e1ee0a1a6301b42a710ef20f893",
-   "seenTo": 7673816,
+   "seenTo": 7678395,
    "coverNo": "comic_new6/7619474",
    "updatedAt": "2026-12-22T12:12"
   },
@@ -2454,16 +2454,26 @@
      "no": 7663269,
      "title": "번역) 나니와 금융도 250화",
      "date": "2026-12-25T14:36"
+    },
+    {
+     "no": 7674910,
+     "title": "번역) 나니와 금융도 251화",
+     "date": "2026-12-26T11:04"
+    },
+    {
+     "no": 7676351,
+     "title": "번역) 나니와 금융도 252화",
+     "date": "2026-12-26T13:37"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767b8454d58d5abd59d6cf750fb07e1c20424ab68b7981e9fe1a3b6c6ad55e9af61328ae7ea956dd22bac0393fcd26292f588d99f8b5d4dfe9",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e76788454e97bcb2b9ed150e5b0573f54da089b7e8ffecd357450378338e39da3d1589b0d3c4418283b00291b81d271cb69b5a6b9bb5494f984",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7673816,
-   "coverNo": "comic_new6/7663269",
-   "updatedAt": "2026-12-25T14:36"
+   "seenTo": 7678395,
+   "coverNo": "comic_new6/7676351",
+   "updatedAt": "2026-12-26T13:37"
   },
   {
    "id": "닌자슬레이어|",
@@ -6372,7 +6382,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-26T10:06",
+   "updatedAt": "2026-12-26T18:46",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8288,7 +8298,9 @@
   7647452,
   7657364,
   7662181,
-  7663269
+  7663269,
+  7674910,
+  7676351
  ],
  "bad": [
   "comic_new6/6742384",

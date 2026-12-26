@@ -1,389 +1,623 @@
 [
  {
-  "title": "「仮面ライダー電王」20周年記念「MEGA電王展」27年4月開催！ 高岩成二＆関俊彦がモモタロスに命を吹き込む超特報も",
-  "category": "exhibit",
+  "title": "添い寝ロキシーにドキドキ☆「無職転生」師匠に守ってもらえそうな刺繍パーカーも登場！ シルフィも大胆姿のアクスタに♪【コミケ先行販売】",
+  "category": "doujin",
   "source": "アニメ!アニメ!",
   "platform": "site",
   "works": [],
-  "eventDate": "2027-05-16T00:00",
+  "eventDate": "",
   "endDate": "",
   "ticketOpen": "",
-  "deadline": "2027-04-23T00:00",
-  "venue": "サンシャインシティ",
+  "deadline": "2027-01-24T00:00",
+  "venue": "",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://animeanime.jp/article/2026/12/26/105978.html",
-  "summary": "2027年に放送20周年を迎える『仮面ライダー電王』の展覧会「仮面ライダー電王20周年記念『MEGA電王展』」の開催が決定した。2027年4月23日から5月16日まで、池袋・サンシャインシティ 展示ホールDにて行われる。",
-  "image": "https://animeanime.jp/imgs/rss/973806.jpg",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
+  "url": "https://animeanime.jp/article/2026/12/26/105994.html",
+  "summary": "「添い寝をしましょう」なんて声が聞こえてきそうなロキシー師匠のアクスタが登場！",
+  "image": "https://animeanime.jp/imgs/rss/972303.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
   "scanned": true,
-  "title_ko": "「가면 라이더 전왕」20주년 기념 「MEGA 전왕전」27년 4월 개최! 타카이와 세이지 & 세키 토시히코가 모모타로스에 생명을 불어넣는 초특보도",
-  "summary_ko": "2027년 방송 20주년을 맞이하는 '가면라이더 전왕'의 전람회 '가면라이더 전왕 20주년 기념 'MEGA전왕전' 개최가 결정됐다. 2027년 4월 23일부터 5월 16일까지 이케부쿠로·선샤인 시티 전시홀 D에서 열린다.",
-  "tg": "11579",
+  "phases": [
+   {
+    "n": "一般販売",
+    "s": "",
+    "e": "2027-01-24T00:00"
+   }
+  ],
+  "title_ko": "함께 자 록시에 두근 두근 ☆ \"무직 전생\" 스승에게 지켜 줄 것 같은 자수 파커도 등장! 실피도 대담한 모습의 악스타에♪【코미케 선행 판매】",
+  "summary_ko": "「곁들여 자자」라는 목소리가 들릴 것 같은 록시 스승의 악스타가 등장!",
+  "tg": "157b1"
+ },
+ {
+  "title": "「サンリオ」マイスウィートピアノが“鏡餅”に!?「未年」の主役が新コスで登場♪「サンリオピューロランド」年末年始イベントが開催【12月26日～】",
+  "category": "event",
+  "source": "アニメ!アニメ!",
+  "platform": "site",
+  "works": [],
+  "eventDate": "2026-12-26T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-12T00:00",
+  "venue": "サンリオピューロランド",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://animeanime.jp/article/2026/12/26/105982.html",
+  "summary": "東京都多摩市にあるサンリオの屋内型テーマパーク「サンリオピューロランド」では、2026年12月26日から2027年1月12日までの期間限定で年末年始イベント「NEW YEAR PUROLAND 2027」が開催される。晴れ着姿のキャラクターたちと年末年始をお祝いできるもので、事前",
+  "image": "https://animeanime.jp/imgs/rss/968740.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "「산리오」마이 스위트 피아노가 「거울 떡」에!? 「미년」의 주역이 새로운 코스로 등장♪ 「산리오 퓨로랜드」연말 연시 이벤트가 개최【12월 26일～】",
+  "summary_ko": "도쿄도 타마시에 있는 산리오의 실내형 테마파크 「산리오 퓨로랜드」에서는, 2026년 12월 26일부터 2027년 1월 12일까지의 기간 한정으로 연말 연시 이벤트 「NEW YEAR PUROLAND 2027」이 개최된다. 맑은 옷차림의 캐릭터들과 연말 연시를 축하할 수 있는 것으로, 사전",
+  "tg": "157b1",
   "geo": [
-   35.7289,
-   139.7193
+   35.6245,
+   139.4282
+  ],
+  "address": "東京都多摩市",
+  "placeGuess": true
+ },
+ {
+  "title": "東方Project CYBERPUNK POP UP CORNER in アキバホビー 12月26日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-26T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-10T00:00",
+  "venue": "秋葉原周辺",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/toho-project-cyberpunk-popup-corner-akbh-2027/",
+  "summary": "株式会社ベルファインが企画・運営する「東方Project CYBERPUNK Ver. POP UP CORNER in アキバホビー」が、2026年12月26日から2027年1月10日まで開催されます。 会場はアキバホ…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/touhou-project-cyberpunk-popup-akbh-kv-768x1086.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "동방 Project CYBERPUNK POP UP CORNER in 아키바 취미 12월 26일부터 개최!",
+  "summary_ko": "주식회사 벨파인이 기획·운영하는 “동방 Project CYBERPUNK Ver. POP UP CORNER in 아키바 하비”가 2026년 12월 26일부터 2027년 1월 10일까지 개최됩니다. 회장은 아키바호…",
+  "tg": "157b1",
+  "geo": [
+   35.6996,
+   139.7713
+  ],
+  "address": "東京都千代田区",
+  "placeGuess": true
+ },
+ {
+  "title": "蓮ノ空 金沢ゲーマーズ出張所 1月16日より秋葉原で開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ラブライブ"
+  ],
+  "eventDate": "2027-01-16T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "秋葉原周辺",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/hasunosora-kanazawa-gamers-tieup-shop-2027/",
+  "summary": "「ラブライブ!蓮ノ空女学院スクールアイドルクラブ」のオフィシャルタイアップショップ「～いこうよ!石川～ 金沢ゲーマーズ出張所」の開催が決定しました。 大好評のうちに終了した石川県×蓮ノ空第五弾コラボ「おいでよ!石川大観光…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/hasunosora-kanazawa-gamers-tieup-shop-kv-768x432.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "연꽃 하늘 가나자와 게이머즈 출장소 1월 16일부터 아키하바라에서 개최!",
+  "summary_ko": "「러브라이브! 연꽃 공녀 학원 스쿨 아이돌 클럽」의 공식 타이 업 숍 「~이자! 이시카와~ 가나자와 게이머즈 출장소」의 개최가 결정되었습니다. 대호평 가운데 종료된 이시카와현 × 연꽃 하늘 제5탄 콜라보레이션 「어서! 이시카와 대관광…",
+  "tg": "157b1",
+  "geo": [
+   35.6996,
+   139.7713
+  ],
+  "address": "東京都千代田区",
+  "placeGuess": true
+ },
+ {
+  "title": "デート・ア・ライブF × ゲーマーズ 3.26より上映記念フェア開催!",
+  "category": "event",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-03-26T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-04-18T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/date-a-live-f-last-date-gamers-fair-2027/",
+  "summary": "劇場アニメ「デート・ア・ライブF Last Date」の公開を記念した上映記念フェアが、2027年3月26日(金)から4月18日(日)まで、ゲーマーズ各店およびゲーマーズオンラインショップで開催されます。 期間中に『デー…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/date-a-live-f-gamers-fair-01-768x432.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "데이트 어 라이브 F × 게이머즈 3.26부터 상영 기념 페어 개최!",
+  "summary_ko": "극장 애니메이션 「데이트 어 라이브 F Last Date」의 공개를 기념한 상영 기념 페어가, 2027년 3월 26일(금)부터 4월 18일(일)까지, 게이머즈 각점 및 게이머즈 온라인 숍에서 개최됩니다. 기간중 『데이…",
+  "tg": "157b1"
+ },
+ {
+  "title": "Acacia 新春祭 2027 グッズ公開! 1月11日ラフォーレ原宿で開催",
+  "category": "event",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-11T00:00",
+  "endDate": "",
+  "ticketOpen": "2026-12-24T20:00",
+  "deadline": "2027-01-10T23:59",
+  "venue": "ラフォーレ原宿",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/acacia-shinshunsai-2027-goods/",
+  "summary": "クリエイターブランド「Acacia」が2027年1月11日(月・祝)に開催するイベント「Acacia 新春祭 2027」のグッズラインナップが公開されました。 登場するのは、缶バッジセット・アクリルスタンド(2種)・台紙…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/acacia-shinshunsai-2027-goods-768x543.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "phases": [
+   {
+    "n": "一般先着",
+    "s": "2026-12-24T20:00",
+    "e": "2027-01-10T23:59"
+   }
+  ],
+  "title_ko": "Acacia 신춘 축제 2027 상품 공개! 1월 11일 라포레 하라주쿠에서 개최",
+  "summary_ko": "크리에이터 브랜드 「Acacia」가 2027년 1월 11일(월・축)에 개최하는 이벤트 「Acacia 신춘 축제 2027」의 상품 라인업이 공개되었습니다. 등장하는 것은, 캔 배지 세트·아크릴 스탠드(2종)·대지…",
+  "tg": "157b1",
+  "geo": [
+   35.6687,
+   139.7052
+  ],
+  "address": "東京都渋谷区",
+  "placeGuess": true
+ },
+ {
+  "title": "ホロライブ ポップアップ in なんばマルイ 1月9日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ホロライブ"
+  ],
+  "eventDate": "2027-01-09T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/hololive-popup-shop-osaka-namba-marui-2027/",
+  "summary": "マルイのアニメ・ゲームコラボ公式「SUKI PLACE」(@marui_anime)が2026年12月25日、「hololive production official pop up shop in OSAKA」をなんば…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/hololive-popup-osaka-namba-marui-kv-768x1086.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "홀로라이브 팝업 in 난바 마루이 1 월 9 일부터 개최!",
+  "summary_ko": "마루이의 애니메이션·게임 콜라보 공식 「SUKI PLACE」(@marui_anime)가 2026년 12월 25일, 「홀로라이브 official pop up shop in OSAKA」를 따로…",
+  "tg": "157b1"
+ },
+ {
+  "title": "キンツア 新ルート上映記念グッズ全10種 1月8日より販売!",
+  "category": "live",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-25T00:00",
+  "endDate": "",
+  "ticketOpen": "2027-01-08T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/kinpri-kintsua-new-route-goods-2027/",
+  "summary": "劇場アニメ「KING OF PRISM -Your Endless Call- み～んなきらめけ!プリズム☆ツアーズ」(キンツア)の新ルート上映を記念した新作グッズが、2026年12月25日に解禁されました。 お気に入り…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/kinpri-kintsua-new-route-goods-2027-main-768x1085.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "킨투아 신 루트 상영 기념 상품 전 10종 1월 8일부터 판매!",
+  "summary_ko": "극장 애니메이션 「KING OF PRISM -Your Endless Call- 미~인나 반짝반짝! 프리즘☆투어즈」(킨투아)의 새로운 루트 상영을 기념한 신작 상품이, 2026년 12월 25일에 해금되었습니다. 즐겨찾기…",
+  "tg": "157b1"
+ },
+ {
+  "title": "ホタルの嫁入り POP UP STORE in ロフト5店舗 2月2日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-02-02T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/hotaru-no-yomeiri-popup-store-loft-2027/",
+  "summary": "TVアニメ「ホタルの嫁入り」のPOP UP STOREが2027年2月2日の仙台ロフトを皮切りに、栃・梅田・横浜・吉祥寺の全国ロフト5店舗を巡回! 描きおろしメインビジュアルと描きおこしミニキャラも公開されました。",
+  "image": "https://collabo-cafe.com/wp-content/uploads/hotaru-no-yomeiri-popup-loft-2027-kv-768x1086.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "반딧불의 아내들이 POP UP STORE in 로프트 5 점포 2월 2일부터 개최!",
+  "summary_ko": "TV 애니메이션 「반딧불의 아내들이」의 POP UP STORE가 2027년 2월 2일의 센다이 로프트를 시작으로 도치·우메다·요코하마·키치죠지의 전국 로프트 5점포를 순회!",
+  "tg": "157b1"
+ },
+ {
+  "title": "ヒロアカ in よみうりランド グッズ・フード詳細公開!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "ヒロアカ"
+  ],
+  "eventDate": "2027-01-08T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "https://livepocket.jp/e/nu0ry",
+  "ticketUrls": [
+   "https://livepocket.jp/e/nu0ry"
+  ],
+  "url": "https://collabo-cafe.com/events/collabo/heroaca-yomiuriland-2027-goods-food/",
+  "summary": "アニメ『僕のヒーローアカデミア』10周年を記念したコラボイベント「アニメ『僕のヒーローアカデミア』 in よみうりランド ～よみランでPLUS ULTRA!～」のイベント詳細が公開されました。開催期間は2027年1月8日…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/heroaca-yomiuriland-eyecatch-768x431.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "히로아카 in 요미우리 랜드 굿즈 푸드 상세 공개!",
+  "summary_ko": "애니메이션 “내 히어로 아카데미아” 10주년을 기념한 콜라보레이션 이벤트 “애니메이션 “나의 히어로 아카데미아” in 요미우리 랜드 ~요미 런에서 PLUS ULTRA!~”의 이벤트 상세가 공개되었습니다. 개최 기간은 2027년 1월 8일…",
+  "tg": "157b1"
+ },
+ {
+  "title": "クリィミーマミ POP UP in HMV渋谷/難波 12月29日より順次開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2026-12-29T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-03-31T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/creamy-mami-tokimeki-time-slip-popup-hmv-2026/",
+  "summary": "「魔法の天使クリィミーマミ」の期間限定POP UP STORE「ときめきタイムスリップ 魔法の天使クリィミーマミ」が、12月29日から2027年3月31日まで東京・大阪のHMV＆BOOKS 2会場にて巡回開催決定!「昭和アイドル」をテーマに、当時のアイドルを思わせる衣装とメイクの",
+  "image": "https://collabo-cafe.com/wp-content/uploads/creamy-mami-tokimeki-time-slip-popup-eyecatch-768x290.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "크리미 마미 POP UP in HMV 시부야/난바 12월 29일부터 순차적으로 개최!",
+  "summary_ko": "「마법의 천사 크리미 마미」의 기간 한정 POP UP STORE 「토키메키 타임 슬립 마법의 천사 크리미 마미」가, 12월 29일부터 2027년 3월 31일까지 도쿄・오사카의 HMV&BOOKS 2 회장에서 순회 개최 결정! 「쇼와 아이돌」을 테마로,",
+  "tg": "157b1"
+ },
+ {
+  "title": "ユーリ!!! on ICE × サントリー自販機 1月7日よりラベル缶発売!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-07T00:00",
+  "endDate": "",
+  "ticketOpen": "2027-01-07T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/yurionice-10th-taglive-suntory-can-2027/",
+  "summary": "TVアニメ「ユーリ!!! on ICE」の10周年を記念したオリジナルラベル缶が、2027年1月7日(木)より全国のサントリー自販機にて発売されます。アニメラベル缶のブランド「TAG-LIVE!」の企画です。 ラベルはT…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/yurionice-10th-taglive-suntory-can-01-768x864.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "유리!!! on ICE × 산토리 자판기 1월 7일부터 라벨 캔 발매!",
+  "summary_ko": "TV 애니메이션 「유리!!! on ICE」의 10주년을 기념한 오리지널 라벨 캔이, 2027년 1월 7일(목)부터 전국의 산토리 자판기에서 발매됩니다. 애니메이션 라벨 캔의 브랜드 「TAG-LIVE!」의 기획입니다. 라벨은 T…",
+  "tg": "157b1"
+ },
+ {
+  "title": "桃源暗鬼 × オシアド3店舗 1月14日よりコラボカフェ開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-14T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-02-04T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/tougen-anki-oshiado-cafe-2027/",
+  "summary": "TVアニメ「桃源暗鬼」と紅茶専門店オシアドのコラボカフェが、2027年1月14日(木)から2月4日(木)まで開催される。 会場は「紅茶専門店オシアド原宿」「紅茶専門店テシエ代官山」「紅茶専門店テシエ金沢」の3店舗。執事風…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/tougen-anki-oshiado-cafe-2027-kv-768x629.png",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "도원암귀 × 오시아드 3 점포 1월 14일부터 콜라보 카페 개최!",
+  "summary_ko": "TV 애니메이션 ‘도원암귀’와 홍차 전문점 오시아드의 콜라보레이션 카페가 2027년 1월 14일(목)부터 2월 4일(목)까지 개최된다. 회장은 “홍차 전문점 오시아드 하라주쿠” “홍차 전문점 테시에 다이칸야마” “홍차 전문점 테시에 가나자와”의 3 점포. 집사풍…",
+  "tg": "157b1"
+ },
+ {
+  "title": "らき☆すた らっきー☆にゅーいやー POPUP SHOP 1.13より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-13T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-02-01T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/lucky-star-lucky-new-year-popup-shop-2027/",
+  "summary": "美水かがみ先生の漫画を原作とする『らき☆すた』のポップアップストア「らっきー☆にゅーいやー POPUP SHOP」の開催が決定しました。期間は2027年1月13日(水)から2月1日(月)まで、会場は東京交通会館B1Fです…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/lucky-star-lucky-new-year-popup-2027-768x1082.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "라키 ☆ 스타 라키 ☆ 니이 야 - POPUP SHOP 1.13부터 개최!",
+  "summary_ko": "미수 카가미 선생님의 만화를 원작으로 하는 「라키☆스타」의 팝업 스토어 「라키-☆니이야ー POPUP SHOP」의 개최가 결정되었습니다. 기간은 2027년 1월 13일(수)부터 2월 1일(월)까지, 회장은 도쿄 교통 회관 B1F입니다…",
+  "tg": "157b1"
+ },
+ {
+  "title": "FF40周年カフェ in 上野公園前 1月8日より開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-08T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-04-04T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/final-fantasy-40th-anniversary-cafe-ueno-2027/",
+  "summary": "『ファイナルファンタジー』シリーズ40周年を記念したコラボカフェ『FINAL FANTASY 40th Anniversary Cafe』の開催が決定しました。 開催期間は2027年1月8日(金)から4月4日(日)まで。…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/ff40th-cafe-banner.webp",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "FF40주년 카페 in 우에노 공원 앞 1월 8일부터 개최!",
+  "summary_ko": "「파이널 판타지」시리즈 40주년을 기념한 콜라보 카페 「FINAL FANTASY 40th Anniversary Cafe」의 개최가 결정되었습니다. 개최 기간은 2027년 1월 8일(금)부터 4월 4일(일)까지. …",
+  "tg": "157b1"
+ },
+ {
+  "title": "憂国のモリアーティ × カラオケの鉄人 1月29日よりコラボ開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-29T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-03-07T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/moriarty-karatetsu-2027/",
+  "summary": "TVアニメ『憂国のモリアーティ』と「カラオケの鉄人」のコラボレーションイベントが、、2027年1月29日(金)から3月7日(日)まで開催予定。 ファーマントを身にまとった新規描き下ろしイラストを使用したオリジナルグッズの…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/moriarty-karatetsu-2027-kv-768x512.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "우국의 모리 아티 × 노래방의 철인 1 월 29 일부터 콜라보레이션 개최!",
+  "summary_ko": "TV애니메이션 「우국의 모리어티」와 「가라오케의 철인」의 콜라보레이션 이벤트가, 2027년 1월 29일(금)부터 3월 7일(일)까지 개최 예정. 퍼먼트를 입은 신규 신작 일러스트를 사용한 오리지널 상품의…",
+  "tg": "157b1"
+ },
+ {
+  "title": "まどかマギカ 一番くじ 2月6日発売! 5人のフィギュア先行公開!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-02-06T00:00",
+  "endDate": "",
+  "ticketOpen": "2027-02-06T00:00",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/ichibankuji-madoka-magica-walpurgis-2027/",
+  "summary": "劇場版の公開を記念した「一番くじ 劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉」が、2027年2月6日よりローソンなどで順次発売。全ラインナップの解禁に先駆け、まどか・マミ・さやか・杏子・ほむらの約17cmのフィギュア5種が先行公開!",
+  "image": "https://collabo-cafe.com/wp-content/uploads/madoka-ichibankuji-walpurgis-main1-768x432.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "마도카 마기카 이치 반 쿠지 2 월 6 일 발매! 5 명의 피규어 선공개!",
+  "summary_ko": "극장판의 공개를 기념한 「이치 반 쿠지 극장판 마법 소녀 마도카 ☆ 마기카 <바르푸르기스의 환천>」이 2027 년 2 월 6 일부터 로손 등에서 순차적으로 발매. 모든 라인업의 해금에 앞서 마도카 · 마미 · 사야카 · 안코 · 호무라의 약 17cm의 피규어 5 종이 선행 공개!",
+  "tg": "157b1"
+ },
+ {
+  "title": "ギルティクラウン 15周年記念第2クール 1.9 よりノイタミナで開催!",
+  "category": "campaign",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-09T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-31T00:00",
+  "venue": "アクアシティお台場",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/guilty-crown-15th-anniversary-campaign-2nd-noitamina-shop/",
+  "summary": "TVアニメ『ギルティクラウン』のTV放道15周年を記念したキャンペーンの第二クールが、2027年1月9日(土)から1月31日(日)まで、ノイタミナショップ&カフェシアター(アクアシティお台場4F)およびノイタミ…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/guiltycrown-15th-redjuice-ending-768x546.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "길티 크라운 15 주년 기념 제 2 쿨 1.9부터 노이타미나에서 개최!",
+  "summary_ko": "TV 애니메이션 '길티 크라운'의 TV 방도 15주년을 기념한 캠페인의 제2 쿨이, 2027년 1월 9일(토)부터 1월 31일(일)까지, 노이타미나 숍&카페 극장(아쿠아 시티 오다이바 4F) 및 노이타미…",
+  "tg": "157b1",
+  "geo": [
+   35.6282,
+   139.7742
+  ],
+  "address": "東京都港区",
+  "placeGuess": true
+ },
+ {
+  "title": "甲鉄城のカバネリ POP UP SHOP in ボークス 1月16日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-16T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-31T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/kabaneri-popup-shop-volks-2027/",
+  "summary": "TVアニメ『甲鉄城のカバネリ』の「甲鉄城のカバネリ POP UP SHOP in ボークス」が開催決定しました。期間は2027年1月16日(土)から1月31日(日)までで、ボークス秋葉原ホビー天国2 1Fとボークス大阪シ…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/kabaneri-volks-popup-2027-kv-768x1024.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "갑철성의 카바네리 POP UP SHOP in 보크스 1월 16일부터 개최!",
+  "summary_ko": "TV애니메이션 「코테츠성의 카바네리」의 「코테츠성의 카바네리 POP UP SHOP in 보크스」가 개최 결정했습니다. 기간은 2027년 1월 16일(토)부터 1월 31일(일)까지로, 보크스 아키하바라 하비 천국 2 1F와 보크스 오사카 시…",
+  "tg": "157b1"
+ },
+ {
+  "title": "シノビNEXUS 閃乱カグラ POPUP in ゲーマーズ 1月9日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-09T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "2027-01-24T00:00",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/shinobi-nexus-senran-kagura-popup-store-gamers-2027/",
+  "summary": "『シノビNEXUS -閃乱カグラ-』のゲーマーズ限定ポップアップストアが、2027年1月9日(土)から1月24日(日)まで、AKIHABARAゲーマーズ本店7Fなど全国6店舗およびゲーマーズオンラインショップにて開催され…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/shinobi-nexus-senran-kagura-popup-gamers-kv-768x403.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "시노비 NEXUS 섬란 카구라 POPUP in 게이머즈 1월 9일부터 개최!",
+  "summary_ko": "『시노비 NEXUS -섬란 카그라-』의 게이머즈 한정 팝업 스토어가, 2027년 1월 9일(토)부터 1월 24일(일)까지, AKIHABARA 게이머즈 본점 7F 등 전국 6점포 및 게이머즈 온라인 숍에서 개최되고…",
+  "tg": "157b1"
+ },
+ {
+  "title": "ココス×mofusand コラボキャンペーンが1月19日より全国で開催!",
+  "category": "collab",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [],
+  "eventDate": "2027-01-19T00:00",
+  "endDate": "",
+  "ticketOpen": "",
+  "deadline": "",
+  "venue": "",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/cocos-mofusand-campaign-2027/",
+  "summary": "ファミリーレストラン「ココス」と、さめさんどう先生が生み出した人気キャラクター『mofusand(もふさんど)』のコラボキャンペーンが開催決定しました。ティーザーサイトによると、2027年1月19日(火)からスタートしま…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/cocos-mofusand-2027-teaser-768x461.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "코코스 × mofusand 콜라보 캠페인이 1 월 19 일부터 전국에서 개최!",
+  "summary_ko": "패밀리 레스토랑 '코코스'와 사메씨도 선생님이 만들어낸 인기 캐릭터 'mofusand(모후산도)'의 콜라보레이션 캠페인이 개최 결정되었습니다. 티저 사이트에 의하면, 2027년 1월 19일(화)부터 스타트합니다…",
+  "tg": "157b1"
+ },
+ {
+  "title": "夏目友人帳 × サンリオキャラクターズ グッズ 1月8日 池袋で発売!",
+  "category": "goods",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
+  "works": [
+   "サンリオキャラクターズ"
+  ],
+  "eventDate": "2027-01-08T00:00",
+  "endDate": "",
+  "ticketOpen": "2027-01-08T00:00",
+  "deadline": "",
+  "venue": "池袋周辺",
+  "ticketUrl": "",
+  "ticketUrls": [],
+  "url": "https://collabo-cafe.com/events/collabo/natsume-sanrio-amusement-park-goods-animestore-2026/",
+  "summary": "TVアニメ「夏目友人帳」と「サンリオキャラクターズ」のコラボグッズが、2027年1月8日よりサンリオアニメストア池袋P’PARCO店にて発売!遊園地で楽しむキャラクターたちの新規コラボイラストを使用した缶バッジやアクリルスタンドプレートなど全8アイテムが登場し、同日よりサンリオア",
+  "image": "https://collabo-cafe.com/wp-content/uploads/natsume-sanrio-amusement-park-goods-eyecatch-768x543.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
+  "scanned": true,
+  "title_ko": "나츠메 친구장 × 산리오 캐릭터즈 상품 1월 8일 이케부쿠로에서 발매!",
+  "summary_ko": "TV애니메이션 「나츠메 친구장」과 「산리오 캐릭터즈」의 콜라보레이션 상품이 2027년 1월 8일부터 산리오 애니메이션 스토어 이케부쿠로 P’PARCO점에서 발매!",
+  "tg": "157b1",
+  "geo": [
+   35.7295,
+   139.7109
   ],
   "address": "東京都豊島区",
   "placeGuess": true
  },
  {
-  "title": "TVアニメ『マッシュル-MASHLE-』第3期「三魔対争神覚者最終試験編」ジャパンプレミア【1回目】",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
+  "title": "リゼロ ラムとレムの誕生日生活2027 in マルイ 1月29日より開催!",
+  "category": "popup",
+  "source": "コラボカフェ",
+  "platform": "wpjson",
   "works": [],
-  "eventDate": "2026-12-13T17:00",
+  "eventDate": "2027-01-29T00:00",
   "endDate": "",
-  "ticketOpen": "2026-11-11T21:00",
-  "deadline": "2026-11-29T23:59",
-  "venue": "TOHOシネマズ六本木ヒルズ",
-  "ticketUrl": "https://eplus.jp/mashle/",
-  "ticketUrls": [
-   "https://eplus.jp/mashle/"
-  ],
-  "url": "https://anime.eiga.com/event/174989/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.659653,
-   139.729326
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-11T21:00",
-    "e": "2026-11-29T23:59"
-   }
-  ],
-  "title_ko": "TV 애니메이션 “매쉬르-MASHLE-” 제3기 “삼마 대쟁 신각자 최종 시험편” 재팬 프리미어【1회째】",
-  "summary_ko": "애니메이션 공식 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "TVアニメ『マッシュル-MASHLE-』第3期「三魔対争神覚者最終試験編」ジャパンプレミア【2回目】",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-13T19:10",
-  "endDate": "",
-  "ticketOpen": "2026-11-11T21:00",
-  "deadline": "2026-11-29T23:59",
-  "venue": "TOHOシネマズ六本木ヒルズ",
-  "ticketUrl": "https://eplus.jp/mashle/",
-  "ticketUrls": [
-   "https://eplus.jp/mashle/"
-  ],
-  "url": "https://anime.eiga.com/event/174990/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.659653,
-   139.729326
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-11T21:00",
-    "e": "2026-11-29T23:59"
-   }
-  ],
-  "title_ko": "TV 애니메이션 “매쉬르-MASHLE-” 제3기 “삼마 대쟁 신각자 최종 시험편” 재팬 프리미어【2회째】",
-  "summary_ko": "애니메이션 공식 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "『装甲騎兵ボトムズ 灰色の魔女』スタッフトークイベント",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-18T18:30",
-  "endDate": "",
-  "ticketOpen": "2026-11-27T18:00",
-  "deadline": "2026-12-08T23:59",
-  "venue": "TOHOシネマズ新宿",
-  "ticketUrl": "https://w.pia.jp/t/votoms-gh/",
-  "ticketUrls": [
-   "https://w.pia.jp/t/votoms-gh/"
-  ],
-  "url": "https://anime.eiga.com/event/175050/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.695321,
-   139.701969
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-27T18:00",
-    "e": "2026-12-08T23:59"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-12-10T10:00"
-   }
-  ],
-  "title_ko": "「장갑기병 보톰즈 회색의 마녀」스탭 토크 이벤트",
-  "summary_ko": "애니메이션 공식 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【1回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-19T14:30",
-  "endDate": "",
-  "ticketOpen": "2026-11-06T19:00",
-  "deadline": "",
-  "venue": "新国立劇場 中劇場",
+  "ticketOpen": "",
+  "deadline": "2027-02-07T00:00",
+  "venue": "新宿マルイ",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174959/",
-  "summary": "声優イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.682443,
-   139.68588
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
+  "url": "https://collabo-cafe.com/events/collabo/rezero-ram-rem-birthday-2027-marui/",
+  "summary": "『Re:ゼロから始める異世界生活』のポップアップストア「Re:ゼロから始めるラムとレムの誕生日生活2027 in マルイ」の開催が決定した。 第一弾は2027年1月29日(金)から2月7日(日)まで新宿マルイ メン 8F…",
+  "image": "https://collabo-cafe.com/wp-content/uploads/rezero-ram-rem-birthday-2027-marui-kv-768x1087.jpg",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
   "scanned": true,
-  "phases": [
-   {
-    "n": "オフィシャル先行(抽選)",
-    "s": "2026-11-06T19:00"
-   }
+  "title_ko": "리제로 럼과 렘의 생일 생활 2027 in 마루이 1월 29일부터 개최!",
+  "summary_ko": "『Re:제로부터 시작하는 이세계 생활』의 팝업 스토어 「Re:제로부터 시작하는 램과 렘의 생일 생활 2027 in 마루이」의 개최가 결정되었다. 제1탄은 2027년 1월 29일(금)부터 2월 7일(일)까지 신주쿠 마루이멘 8F…",
+  "tg": "157b1",
+  "geo": [
+   35.6912,
+   139.7062
   ],
-  "title_ko": "READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【1회째】",
-  "summary_ko": "성우 이벤트",
-  "tg": "11579"
+  "address": "東京都新宿区",
+  "placeGuess": true
  },
  {
-  "title": "READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【2回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-19T18:30",
+  "title": "にじさんじから「開運!?Oriens福袋 2027」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+  "category": "goods",
+  "source": "にじさんじ公式",
+  "platform": "json",
+  "works": [
+   "にじさんじ"
+  ],
+  "eventDate": "",
   "endDate": "",
-  "ticketOpen": "2026-11-06T19:00",
+  "ticketOpen": "2027-01-01T12:00",
   "deadline": "",
-  "venue": "新国立劇場 中劇場",
+  "venue": "",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174960/",
-  "summary": "声優イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.682443,
-   139.68588
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
+  "url": "https://www.nijisanji.jp/news/m0agmr59q0",
+  "summary": "",
+  "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/93a051a654ce4e0f8791a049460d3ea5/KV_CMS.png",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
   "scanned": true,
-  "phases": [
-   {
-    "n": "オフィシャル先行(抽選)",
-    "s": "2026-11-06T19:00"
-   }
-  ],
-  "title_ko": "READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【2회째】",
-  "summary_ko": "성우 이벤트",
-  "tg": "11579"
+  "title_ko": "니지산지로부터 「개운!?Oriens 복주머니 2027」굿즈가 등장! 2027년 1월 1일(금·축) 12시부터 판매 개시!",
+  "summary_ko": "",
+  "tg": "157b1"
  },
  {
-  "title": "READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【3回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-20T13:00",
+  "title": "にじさんじから「にじいろクローゼット もこもこスタイル」グッズが登場！2027年1月1日(金・祝)12時より販売開始！",
+  "category": "goods",
+  "source": "にじさんじ公式",
+  "platform": "json",
+  "works": [
+   "にじさんじ"
+  ],
+  "eventDate": "",
   "endDate": "",
-  "ticketOpen": "2026-11-06T19:00",
+  "ticketOpen": "2027-01-01T12:00",
   "deadline": "",
-  "venue": "新国立劇場 中劇場",
+  "venue": "",
   "ticketUrl": "",
   "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174961/",
-  "summary": "声優イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.682443,
-   139.68588
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
+  "url": "https://www.nijisanji.jp/news/7wl4w2qq-w",
+  "summary": "",
+  "image": "https://images.microcms-assets.io/assets/5694fd90407444338a64d654e407cc0e/592876d27ac24237a79f50e797869fb6/KV_CMS.png",
+  "addedAt": "2026-12-26T18:39:39.828806+09:00",
   "scanned": true,
-  "phases": [
-   {
-    "n": "オフィシャル先行(抽選)",
-    "s": "2026-11-06T19:00"
-   }
-  ],
-  "title_ko": "READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【3회째】",
-  "summary_ko": "성우 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【4回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-20T17:00",
-  "endDate": "",
-  "ticketOpen": "2026-11-06T19:00",
-  "deadline": "",
-  "venue": "新国立劇場 中劇場",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174962/",
-  "summary": "声優イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.682443,
-   139.68588
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "オフィシャル先行(抽選)",
-    "s": "2026-11-06T19:00"
-   }
-  ],
-  "title_ko": "READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【4회째】",
-  "summary_ko": "성우 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "TVアニメ『アオハル・ワンスモア』放送開始記念イベント",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-22T19:00",
-  "endDate": "",
-  "ticketOpen": "2026-11-11T12:00",
-  "deadline": "",
-  "venue": "池袋アニメイトシアター",
-  "ticketUrl": "https://livepocket.jp/e/cvquw",
-  "ticketUrls": [
-   "https://livepocket.jp/e/cvquw"
-  ],
-  "url": "https://anime.eiga.com/event/174991/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.734831,
-   139.707731
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-11T12:00"
-   }
-  ],
-  "title_ko": "TV 애니메이션 '아오하르 원스모어' 방송 개시 기념 이벤트",
-  "summary_ko": "애니메이션 공식 이벤트",
-  "tg": "11579"
- },
- {
-  "title": "ミュージカル『バッカーノ！』【1回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-24T18:30",
-  "endDate": "",
-  "ticketOpen": "2026-09-09T12:00",
-  "deadline": "2026-09-23T23:59",
-  "venue": "シアター1010",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174829/",
-  "summary": "舞台・2.5D",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.750848,
-   139.804595
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "FC先行",
-    "s": "2026-09-09T12:00",
-    "e": "2026-09-23T23:59"
-   },
-   {
-    "n": "プレリクエスト先行",
-    "s": "2026-09-29T18:00",
-    "e": "2026-10-04T22:00"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-10-10T10:00",
-    "e": "2026-12-23T22:00"
-   }
-  ],
-  "title_ko": "뮤지컬 『바카노! 』【1회째】",
-  "summary_ko": "무대·2.5D",
-  "tg": "11579"
- },
- {
-  "title": "TVアニメ「ヒストリエ」キャスト舞台挨拶付き 第1話〜第3話 先行上映会",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-24T19:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-09T11:00",
-  "deadline": "",
-  "venue": "新宿バルト9",
-  "ticketUrl": "https://w.pia.jp/t/historie/",
-  "ticketUrls": [
-   "https://w.pia.jp/t/historie/"
-  ],
-  "url": "https://anime.eiga.com/event/175034/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.690157,
-   139.705896
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-26T10:00:24.687829+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-12-09T11:00"
-   }
-  ],
-  "title_ko": "TV애니메이션 「히스토리에」캐스트 무대 인사 첨부 제1화~제3화 선행 상영회",
-  "summary_ko": "애니메이션 공식 이벤트",
-  "tg": "11579"
+  "title_ko": "니지산지로부터 「니지이로 옷장 모코모코 스타일」굿즈가 등장! 2027년 1월 1일(금·축) 12시부터 판매 개시!",
+  "summary_ko": "",
+  "tg": "157b1"
  },
  {
   "title": "入間くん バビルスジュエルコレクション カフェ 2月10日より開催!",
@@ -2553,27 +2787,6 @@
   "placeGuess": true
  },
  {
-  "title": "【大阪】古舘春一 ハイキュー!!展 挑戦者たち：2027年4月24日（土）- 6月20日（日）",
-  "category": "exhibit",
-  "source": "原画展.info",
-  "platform": "site",
-  "works": [
-   "ハイキュー!!"
-  ],
-  "eventDate": "2027-04-24T00:00",
-  "endDate": "2027-06-20T00:00",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://gengaten.info/2027/04/11326/",
-  "summary": "青春バレー漫画の金字塔『ハイキュー!!』の3度目となる原画展です。日向翔陽と影山飛雄を中心としたキャラクターの歩みと成長を、古舘春一氏による貴重な原稿と本展のための新規描きおろしイラストとともに振り返ります。 古舘春一 […] 投稿 【大阪】古舘春一 ハイキュー!!展 挑戦者たち",
-  "image": "https://gengaten.info/wp-content/uploads/cocoon-resources/blog-card-cache/81885754d60c460fb181034b0651af6b.jpg",
-  "addedAt": "2026-12-25T05:31:26.108768+09:00",
-  "scanned": true
- },
- {
   "title": "【大阪】エリック・カール展　はじまりは、はらぺこあおむし：2027年3月20日（土）- 5月9日（日）",
   "category": "exhibit",
   "source": "原画展.info",
@@ -2737,68 +2950,6 @@
   "scanned": true
  },
  {
-  "title": "「第43回アンデルセンのメルヘン大賞」原画展を開催～受賞作品の世界を彩る挿絵の原画を紹介～ 10月2日から15日",
-  "category": "exhibit",
-  "source": "山陽新聞",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2027-10-02T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xRVN3dkJ5c0k1MFItWXJ1aFIweFJIdnJvcXZTcjBBUFRxX01BVTQ3SnppeWp6WUNYQzlRLUZvOTVVZ1d4dDdqMHhBSmF1c3dIVDBPdEZjOGV2bUZLTXMtclN6TnVDZWlnTnRuT3FmZw?oc=5",
-  "summary": "",
-  "addedAt": "2026-12-25T05:31:26.108768+09:00",
-  "scanned": true
- },
- {
-  "title": "『BLEACH』生誕25周年記念原画展「BLEACH EX. II」が2027年7月17日から渋谷ヒカリエで開催！刀を構える一護のビジュアルに注目",
-  "category": "exhibit",
-  "source": "Excite エキサイト",
-  "platform": "rss",
-  "works": [
-   "BLEACH"
-  ],
-  "eventDate": "2027-07-17T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "渋谷周辺",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iRHp4dGM3eFNtaU5SS3RTVERMR1oteUFaMG93RGJLR29TOVRINzYyc2RRbm9CSjJXS1dmUVlTandkV253d2hianM3X0t4LXdtczBtQmtCaUhMRjQtZmQ1QWFfWUFjYV93V29henB0b2g5QjhocEhCbVlFdw?oc=5",
-  "summary": "",
-  "addedAt": "2026-12-25T05:31:26.108768+09:00",
-  "geo": [
-   35.6595,
-   139.7005
-  ],
-  "address": "東京都渋谷区",
-  "scanned": true,
-  "placeGuess": true
- },
- {
-  "title": "連載30周年記念大型原画展「封神演義展」2027年4月21日より開催。藤崎竜氏描きおろしキービジュアルやオリジナルグッズの一部も公開",
-  "category": "exhibit",
-  "source": "ライブドアニュース",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2027-04-21T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wSGFWVzNfempLRktlY01KYmViLWlJRXc2ZXJMOUJ4YkNyWWYxUC1UMk1fd2V4SlNLdlFabjRiMV84NUdfNjVIaDR0aUxrYlNGdVRhNDM2MkJmQzg5VDJN?oc=5",
-  "summary": "",
-  "addedAt": "2026-12-25T05:31:26.108768+09:00",
-  "scanned": true
- },
- {
   "title": "「コードギアス」ルルーシュなど人気男性キャラ10名が描き下ろし♪サンライズワールドで「推しキャラフェア」開催【1月22日～】",
   "category": "event",
   "source": "アニメ!アニメ!",
@@ -2871,25 +3022,6 @@
   "url": "https://www.inside-games.jp/article/2026/12/24/193299.html",
   "summary": "アベイル店舗にて、「名探偵プリキュア！」のグッズが2027年1月1日より発売！1月4日12時よりオンラインストアでも取り扱われます。",
   "image": "https://www.inside-games.jp/imgs/rss/1825518.jpg",
-  "addedAt": "2026-12-24T19:01:36.083293+09:00",
-  "scanned": true
- },
- {
-  "title": "不良漫画の金字塔「クローズ」グッズが、しまむらでオンライン販売！「T.F.O.A」デザインなどメンズTシャツ2種",
-  "category": "goods",
-  "source": "インサイド",
-  "platform": "site",
-  "works": [],
-  "eventDate": "",
-  "endDate": "",
-  "ticketOpen": "2026-12-26T15:00",
-  "deadline": "",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://www.inside-games.jp/article/2026/12/24/193292.html",
-  "summary": "しまむらパーク（オンラインストア）にて、「クローズ」のTシャツが2026年12月26日15時より受注販売！",
-  "image": "https://www.inside-games.jp/imgs/rss/1825230.jpg",
   "addedAt": "2026-12-24T19:01:36.083293+09:00",
   "scanned": true
  },
@@ -3466,39 +3598,6 @@
   "image": "https://img.kai-you.net/storage/2026/12/6ceb6929-04d6-43ee-816b-b3a9cae19a5a/main/dragon_sneakers.webp",
   "addedAt": "2026-12-24T19:01:36.083293+09:00",
   "scanned": true
- },
- {
-  "title": "ラッパーNORIKIYO、8年ぶりのワンマンライブ開催　獄中で交わしたファンとの約束を果たす",
-  "category": "live",
-  "source": "KAI-YOU",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2027-07-19T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-25T12:00",
-  "deadline": "",
-  "venue": "ぴあアリーナMM",
-  "ticketUrl": "https://eplus.jp/norikiyo/",
-  "ticketUrls": [
-   "https://eplus.jp/norikiyo/"
-  ],
-  "url": "https://kai-you.net/article/97536",
-  "summary": "ラッパーのNORIKIYOさんが、2027年7月19日（月・祝）に神奈川・ぴあアリーナMMでワンマンライブ「THA GREAT ESCAPE ～横浜事変～」を開催する。実に8年ぶりとなるワンマンライブ。NORIKIYOさんは服役中の2025年、出所後のワンマンライブ開催に向けて獄",
-  "phases": [
-   {
-    "n": "第1次先行受付",
-    "s": "2026-12-25T12:00"
-   }
-  ],
-  "image": "https://img.kai-you.net/storage/2026/12/a6b5c9b2-e08b-49c5-9a5c-6f1d0e42f80b/main/norikiyo.webp",
-  "addedAt": "2026-12-24T19:01:36.083293+09:00",
-  "geo": [
-   35.4593,
-   139.6328
-  ],
-  "address": "神奈川県",
-  "scanned": true,
-  "placeGuess": true
  },
  {
   "title": "「とらドラ」「Angel Beats!」「ひぐらし」「School Days」…平成彩る名作まみれ！ C109にあの頃のオタク歓喜なアパレル販売",
@@ -5948,25 +6047,6 @@
   "url": "https://collabo-cafe.com/events/collabo/youkaigakkou-vol22-goods-fair-animate-2026/",
   "summary": "田中まい先生による漫画「妖怪学校の先生はじめました!」の「22巻&グッズ発売記念フェア」が、12月25日から2027年1月24日まで全国のアニメイト・アニメイト通販にて開催決定!期間中は対象書籍1冊ごと、または対象グッズ税込1,100円ごとに、全10種の「扉絵カード」が1枚プレゼ",
   "image": "https://collabo-cafe.com/wp-content/uploads/youkaigakkou-vol22-fair-animate-eyecatch-768x542.jpg",
-  "addedAt": "2026-12-21T19:20:48.461332+09:00",
-  "scanned": true
- },
- {
-  "title": "なにわ男子 × ラウンドワン 12月25日よりコラボキャンペーン開催!",
-  "category": "collab",
-  "source": "コラボカフェ",
-  "platform": "wpjson",
-  "works": [],
-  "eventDate": "2026-12-25T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2027-04-23T00:00",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://collabo-cafe.com/events/collabo/naniwa-danshi-shop-tieup-round1-2026-2027/",
-  "summary": "なにわ男子とラウンドワンのコラボキャンペーンが、2026年12月25日から2027年4月23日まで全国のラウンドワンで開催されます。コラボドリンク(850円)の注文でオーロラクリアファイルがもらえ、スポッチャではメンバーを探すARスタンプラリー、ボウリングの演出やウェルカムパネル",
-  "image": "https://collabo-cafe.com/wp-content/uploads/naniwa-danshi-shop-tieup-round1-2026-2027-featured-768x432.jpg",
   "addedAt": "2026-12-21T19:20:48.461332+09:00",
   "scanned": true
  },
@@ -11274,25 +11354,6 @@
   ]
  },
  {
-  "title": "花村えい子の画とことば 原画展 in 秋田 12月26日より開催!",
-  "category": "exhibit",
-  "source": "コラボカフェ",
-  "platform": "wpjson",
-  "works": [],
-  "eventDate": "2026-12-26T00:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "2027-04-23T00:00",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://collabo-cafe.com/events/collabo/hanamuraeiko-gengaten-tenjikai-yokote-masuda-manga-museum-2026-2027/",
-  "summary": "花村えい子先生の全原画の収蔵を記念した原画展「花村えい子の画とことば」が、横手市増田まんが美術館で開催決定。2026年12月26日から2027年4月23日まで、代表作「霧のなかの少女」の原画などを展示!",
-  "image": "https://collabo-cafe.com/wp-content/uploads/hanamura-eiko-exhibition-kv-768x1086.jpg",
-  "addedAt": "2026-12-13T02:56:39.606601+09:00",
-  "scanned": true
- },
- {
   "title": "ヒロアカ in よみうりランド 2027年1月8日よりコラボ開催!",
   "category": "collab",
   "source": "コラボカフェ",
@@ -13407,88 +13468,6 @@
     "n": "現在先行抽選",
     "s": "",
     "e": "2026-12-15T00:00"
-   }
-  ]
- },
- {
-  "title": "TVアニメ『気になってる人が男じゃなかった』ep.1-ep.3先行上映会【1回目】",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-26T11:15",
-  "endDate": "",
-  "ticketOpen": "2026-11-23T20:00",
-  "deadline": "2026-12-15T23:59",
-  "venue": "新宿バルト9",
-  "ticketUrl": "https://eplus.jp/kinioto/",
-  "ticketUrls": [
-   "https://eplus.jp/kinioto/"
-  ],
-  "url": "https://anime.eiga.com/event/175044/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.690157,
-   139.705896
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-08T13:11:11.598399+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-23T20:00",
-    "e": "2026-12-15T23:59"
-   },
-   {
-    "n": "抽選",
-    "s": "2026-12-17T13:00"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-12-18T20:00"
-   }
-  ]
- },
- {
-  "title": "TVアニメ『気になってる人が男じゃなかった』ep.1-ep.3先行上映会【2回目】",
-  "category": "official",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-26T13:35",
-  "endDate": "",
-  "ticketOpen": "2026-11-23T20:00",
-  "deadline": "2026-12-15T23:59",
-  "venue": "新宿バルト9",
-  "ticketUrl": "https://eplus.jp/kinioto/",
-  "ticketUrls": [
-   "https://eplus.jp/kinioto/"
-  ],
-  "url": "https://anime.eiga.com/event/175045/",
-  "summary": "アニメ公式イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.690157,
-   139.705896
-  ],
-  "address": "東京都",
-  "addedAt": "2026-12-08T13:11:11.598399+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "チケット情報先行予約",
-    "s": "2026-11-23T20:00",
-    "e": "2026-12-15T23:59"
-   },
-   {
-    "n": "抽選",
-    "s": "2026-12-17T13:00"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-12-18T20:00"
    }
   ]
  },
@@ -15753,40 +15732,6 @@
   "image": "https://collabo-cafe.com/wp-content/uploads/06259bb680a2ada587871b522e5f4286-768x512.jpg",
   "addedAt": "2026-12-01T14:38:50.053536+09:00",
   "scanned": true
- },
- {
-  "title": "VTuber業界がついに10年の大台に　Kizuna AI、「11th Birthday Live “A.I.World” ver.2027」を豊洲PITで開催決定",
-  "category": "live",
-  "source": "PANORA",
-  "platform": "rss",
-  "works": [],
-  "eventDate": "2027-06-30T00:00",
-  "endDate": "",
-  "ticketOpen": "2026-12-05T00:00",
-  "deadline": "2026-12-06T23:59",
-  "venue": "",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://panora.tokyo/archives/165281",
-  "summary": "Kizuna AI株式会社 Kizuna AI株式会社（本社：東京都渋谷区、代表取締役：大坂武史）は、バーチャルタレント・アーティストの「Kizuna AI / キズナアイ」が、誕生日当日となる2027年6月30日(水) The post VTuber業界がついに10年の大台に ",
-  "addedAt": "2026-12-01T14:38:50.053536+09:00",
-  "scanned": true,
-  "image": "https://asset.panora.tokyo/wp-content/uploads/2026/12/01120339/56735-81-54139a33551f090844fa3c403a9f09b9-1920x1080-1.webp",
-  "phases": [
-   {
-    "n": "フィシャルSNS先行",
-    "s": "2026-12-05T00:00"
-   },
-   {
-    "n": "最速先行（抽選）",
-    "s": "",
-    "e": "2026-12-06T23:59"
-   },
-   {
-    "n": "プレイガイド一次先行",
-    "s": "2026-12-25T00:00"
-   }
-  ]
  },
  {
   "title": "ホロライブ「雪花ラミィ」の1stソロライブ「Promesse de neige」が2027年2月26日に東京ガーデンシアターで開催",
@@ -19574,94 +19519,6 @@
   "tg": "d688"
  },
  {
-  "title": "ミュージカル『バッカーノ！』【4回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-26T13:00",
-  "endDate": "",
-  "ticketOpen": "2026-09-09T12:00",
-  "deadline": "2026-09-23T23:59",
-  "venue": "シアター1010",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/174832/",
-  "summary": "舞台・2.5D",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.750848,
-   139.804595
-  ],
-  "address": "東京都",
-  "addedAt": "2026-11-13T18:55:18.378301+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "FC先行",
-    "s": "2026-09-09T12:00",
-    "e": "2026-09-23T23:59"
-   },
-   {
-    "n": "プレリクエスト先行",
-    "s": "2026-09-29T18:00",
-    "e": "2026-10-04T22:00"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-10-10T10:00",
-    "e": "2026-12-23T22:00"
-   }
-  ],
-  "title_ko": "뮤지컬 『바카노! 』【4회째】",
-  "summary_ko": "무대·2.5D",
-  "tg": "d688"
- },
- {
-  "title": "ミュージカル『バッカーノ！』【5回目】",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-26T18:00",
-  "endDate": "",
-  "ticketOpen": "2026-09-09T12:00",
-  "deadline": "2026-09-23T23:59",
-  "venue": "シアター1010",
-  "ticketUrl": "",
-  "ticketUrls": [],
-  "url": "https://anime.eiga.com/event/175007/",
-  "summary": "舞台・2.5D",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.750848,
-   139.804595
-  ],
-  "address": "東京都",
-  "addedAt": "2026-11-13T18:55:18.378301+09:00",
-  "scanned": true,
-  "phases": [
-   {
-    "n": "FC先行",
-    "s": "2026-09-09T12:00",
-    "e": "2026-09-23T23:59"
-   },
-   {
-    "n": "プレリクエスト先行",
-    "s": "2026-09-29T18:00",
-    "e": "2026-10-04T22:00"
-   },
-   {
-    "n": "一般販売",
-    "s": "2026-10-10T10:00",
-    "e": "2026-12-23T22:00"
-   }
-  ],
-  "title_ko": "뮤지컬 『바카노! 』【5회째】",
-  "summary_ko": "무대·2.5D",
-  "tg": "d688"
- },
- {
   "title": "ミュージカル『バッカーノ！』【6回目】",
   "category": "event",
   "source": "アニメハック イベント",
@@ -21842,34 +21699,6 @@
   "scanned": true,
   "title_ko": "아쿠미 내려 『주술회전』 완결전",
   "summary_ko": "전시회"
- },
- {
-  "title": "アース・スター エンターテイメント 20周年FES ～ずっと「ありがとう」、ずっと「よろしくね」！～",
-  "category": "event",
-  "source": "アニメハック イベント",
-  "platform": "ldjson",
-  "works": [],
-  "eventDate": "2026-12-26T16:00",
-  "endDate": "",
-  "ticketOpen": "",
-  "deadline": "",
-  "venue": "TFTホール",
-  "ticketUrl": "https://eplus.jp/sf/detail/4542210001-P0030001?P6=001&P1=0402&P59=1",
-  "ticketUrls": [
-   "https://eplus.jp/sf/detail/4542210001-P0030001?P6=001&P1=0402&P59=1"
-  ],
-  "url": "https://anime.eiga.com/event/174789/",
-  "summary": "総合イベント",
-  "image": "https://media.eiga.com/anime/images/common/rectlogo_anime.png",
-  "geo": [
-   35.630936,
-   139.79057
-  ],
-  "address": "東京都",
-  "addedAt": "2026-10-26T18:38:48.339174+09:00",
-  "scanned": true,
-  "title_ko": "어스 스타 엔터테인먼트 20주년 FES ～계속 「고마워」, 쭉 「좋아요」! ~",
-  "summary_ko": "종합 이벤트"
  },
  {
   "title": "『デート・ア・ライブ』布製シャツの着せ方を自由に調整可能、その内には豪奢な…！ 1/4スケールのビッグサイズも嬉しい時崎狂三の新作フィギュア",
