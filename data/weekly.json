@@ -1,243 +1,212 @@
 {
- "week": "2026-12-21",
- "range": "12/21(월) ~ 12/27(일)",
+ "week": "2026-12-28",
+ "range": "12/28(월) ~ 1/3(일)",
  "title": "이번 주 요약 · 자동 정리",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "auto": true,
  "picks": [
   {
-   "title": "「【画像】「遊☆戯☆王」初の原画展 『高橋和希原画展 YU-GI-OH! ART WORKS』 オリジナルグッズ、特別映像の情報が公開」の画像12/22 | SPICE - エンタメ特化型情報メディア スパイス",
+   "title": "遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り",
+   "works": [
+    "遊☆戯☆王"
+   ],
+   "category": "goods",
+   "tag": "유행 1위",
+   "when": "1/18(월)",
+   "where": "",
+   "desc": "최근 14일 기사 235건으로 유행 1위. 보드에 지금 소식 2건이 있어요. 대표 소식: カルビーと遊戯王OCGのコラボ商品第2弾「遊☆戯☆王チップス うすしお味」が2027年1月18日より全国のコンビニエンスストアで数量限定発売。遊戯王OCGカード1枚入りで全30種、価格は140円＋税です。",
+   "links": [
+    {
+     "label": "コラボカフェ: 遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り",
+     "url": "https://collabo-cafe.com/events/collabo/yugioh-chips-usushio-calbee-2027/"
+    },
+    {
+     "label": "コラボカフェ: 遊☆戯☆王 POP UP SHOP in 池袋スキマストア 1月20日より開催!",
+     "url": "https://collabo-cafe.com/events/collabo/yugioh-dm-senakaawase-popup-ikebukuro-sukima-store-2027/"
+    }
+   ],
+   "items": [
+    "https://collabo-cafe.com/events/collabo/yugioh-chips-usushio-calbee-2027/",
+    "https://collabo-cafe.com/events/collabo/yugioh-dm-senakaawase-popup-ikebukuro-sukima-store-2027/"
+   ]
+  },
+  {
+   "title": "ちいかわ × 紅白 第77回NHK紅白歌合戦で特別企画を放送!",
+   "works": [
+    "ちいかわ"
+   ],
+   "category": "collab",
+   "tag": "유행 2위",
+   "when": "12/31(목)",
+   "where": "",
+   "desc": "최근 14일 기사 201건으로 유행 2위. 보드에 지금 소식 16건이 있어요. 대표 소식: ナガノ先生の「ちいかわ」が、2026年12月31日に放送される「第77回NHK紅白歌合戦」の特別企画「ちいかわ × 紅白」で紅白のステージに登場します。紅白に出場するアーティストとのコラボレーションが予定されていて、家族みんなで楽しめる大みそかのステージになります。",
+   "links": [
+    {
+     "label": "コラボカフェ: ちいかわ × 紅白 第77回NHK紅白歌合戦で特別企画を放送!",
+     "url": "https://collabo-cafe.com/events/collabo/chiikawa-news-nhk-kouhaku-77th-2026/"
+    },
+    {
+     "label": "KAI-YOU: 『ちいかわ』NHK紅白歌合戦に初出場　ハチワレやうさぎたちと映画の楽曲を披露",
+     "url": "https://kai-you.net/article/97338"
+    },
+    {
+     "label": "アニメ!アニメ!: 「치이카와 베이커리」의 봉봉 드롭 씰이 1월 8일 발매 결정! 점원 모습",
+     "url": "https://animeanime.jp/article/2026/12/22/105871.html"
+    }
+   ],
+   "items": [
+    "https://collabo-cafe.com/events/collabo/chiikawa-news-nhk-kouhaku-77th-2026/",
+    "https://kai-you.net/article/97338",
+    "https://animeanime.jp/article/2026/12/22/105871.html",
+    "https://anime.eiga.com/news/128041/",
+    "https://collabo-cafe.com/events/collabo/chiikawa-9090-gal-2nd-popup-tour-2027/",
+    "https://animeanime.jp/article/2026/12/10/105502.html"
+   ]
+  },
+  {
+   "title": "ホロライブ × ららぽーと ほろぽ～と2027 1月1日より開催!",
+   "works": [
+    "ホロライブ"
+   ],
+   "category": "popup",
+   "tag": "유행 3위",
+   "when": "1/1(금) · 마감 1/21(목)",
+   "where": "",
+   "desc": "최근 14일 기사 183건으로 유행 3위. 보드에 지금 소식 26건이 있어요. 대표 소식: カバー株式会社が運営するVTuberグループ「ホロライブ」と三井ショッピングパーク ららぽーとのコラボ「ほろぽ～と 2027」が、2027年1月1日から1月21日まで開催されます。全国18施設のサイネージで角巻わためさんの新年ご挨拶動画が流れるほか、愛知東郷・和泉・新三郷・湘南平",
+   "links": [
+    {
+     "label": "コラボカフェ: ホロライブ × ららぽーと ほろぽ～と2027 1月1日より開催!",
+     "url": "https://collabo-cafe.com/events/collabo/hololive-event-lalaport-holoport-2027/"
+    },
+    {
+     "label": "PANORA: 「〈이야기〉시리즈」×「비밀 결사 holoX」체험형 전시 「X이야기 -바츠",
+     "url": "https://panora.tokyo/archives/166539"
+    },
+    {
+     "label": "PANORA: <이야기> 시리즈 × 비밀 결사 holoX 체험형 전시 \"X 이야기 - ",
+     "url": "https://panora.tokyo/archives/162757"
+    }
+   ],
+   "items": [
+    "https://collabo-cafe.com/events/collabo/hololive-event-lalaport-holoport-2027/",
+    "https://panora.tokyo/archives/166539",
+    "https://panora.tokyo/archives/162757",
+    "https://collabo-cafe.com/events/collabo/tokyu-railways-hololive-voice-rally-popup-2027/",
+    "https://panora.tokyo/archives/168481",
+    "https://dengekionline.com/article/202611/95060"
+   ]
+  },
+  {
+   "title": "高橋和希原画展 YU-GI-OH! ART WORKS",
    "works": [
     "高橋和希原画展"
    ],
    "category": "exhibit",
-   "tag": "유행 1위",
-   "when": "12/22(화)",
-   "where": "",
-   "desc": "최근 14일 기사 206건으로 유행 1위. 보드에 지금 소식 2건이 있어요.",
+   "tag": "유행 4위",
+   "when": "12/12(토) 10:00 ~ 2/21(일) · 판매·추첨 9/14(월) 10:00 · 마감 9/27(일) 23:59",
+   "where": "CREATIVE MUSEUM TOKYO",
+   "desc": "최근 14일 기사 176건으로 유행 4위. 보드에 지금 소식 1건이 있어요. 대표 소식: 展示会",
    "links": [
     {
-     "label": "エンタメ特化型情報メディア スパイス: 「【이미지】「유☆희☆왕」 최초의 원화전 「타카하시 와키 원화전 YU-GI",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
-    },
-    {
-     "label": "アニメハック イベント: 다카하시 와키 원화전 YU-GI-OH! ART WORKS",
+     "label": "アニメハック イベント: 高橋和希原画展 YU-GI-OH! ART WORKS",
      "url": "https://anime.eiga.com/event/174515/"
     }
    ],
    "items": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5",
     "https://anime.eiga.com/event/174515/"
    ]
   },
   {
-   "title": "「【画像】「遊☆戯☆王」初の原画展 『高橋和希原画展 YU-GI-OH! ART WORKS』 オリジナルグッズ、特別映像の情報が公開」の画像12/22 | SPICE - エンタメ特化型情報メディア スパイス",
-   "works": [
-    "遊☆戯☆王"
-   ],
-   "category": "exhibit",
-   "tag": "유행 2위",
-   "when": "12/22(화)",
-   "where": "",
-   "desc": "최근 14일 기사 194건으로 유행 2위. 보드에 지금 소식 1건이 있어요.",
-   "links": [
-    {
-     "label": "エンタメ特化型情報メディア スパイス: 「【이미지】「유☆희☆왕」 최초의 원화전 「타카하시 와키 원화전 YU-GI",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
-    }
-   ],
-   "items": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGQxdFc1X0ExRTBLcmg3aGFJSkxNMTU3SDVuM1RxMmN1X1JKMkVscnRUMHhzS1NoWUZYYkpIU1htV1hfTl9xOUU4SGYxTEd0S2ZoUkxTYlZFRDg4M2dqSnplaw?oc=5"
-   ]
-  },
-  {
-   "title": "「薬屋のひとりごと」猫猫＆壬氏が駅名看板に登場♪ ラッピング列車運行も 京急コラボで追加企画開催【12月23日～】",
+   "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」“親子の絆”を描いた公開後PVお披露目！ Spotifyコラボ「猫猫の音薬局」も開局",
    "works": [
     "薬屋のひとりごと"
    ],
-   "category": "collab",
-   "tag": "유행 3위",
-   "when": "12/23(수)",
+   "category": "popup",
+   "tag": "유행 5위",
+   "when": "1/8(금)",
    "where": "",
-   "desc": "최근 14일 기사 185건으로 유행 3위. 보드에 지금 소식 8건이 있어요. 대표 소식: 『劇場版 薬屋のひとりごと 亡妃の秘宝』の公開を記念する横浜市コラボキャンペーンとの連動企画として、京浜急行電鉄では「『劇場版 薬屋のひとりごと 亡妃の秘宝』×京急でキュン旅～猫猫たちの京急みちくさ探訪録～」が開催中だ。このたびその追加企画として、限定グッズとクイズラリー付きの「",
+   "desc": "최근 14일 기사 131건으로 유행 5위. 보드에 지금 소식 1건이 있어요. 대표 소식: 『劇場版 薬屋のひとりごと 亡妃の秘宝』が現在公開中だ。このたび本作より、謎解きの先に待つ切なくも愛おしい“親子の絆”を描いた「公開後PV」がお披露目となった。さらに、オーディオストリーミングサービス「Spotify」とのコラボレーションによるPOPUPイベント「猫猫の音薬局」が",
    "links": [
     {
-     "label": "アニメ!アニメ!: 「薬屋のひとりごと」猫猫＆壬氏が駅名看板に登場♪ ラッピング列車運行も 京急コラ",
-     "url": "https://animeanime.jp/article/2026/12/17/105703.html"
-    },
-    {
-     "label": "コラボカフェ: 薬屋のひとりごと POP UP SHOP in マルイ 12月25日より開催!",
-     "url": "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-toho-popup-marui-2026/"
-    },
-    {
-     "label": "アニメ!アニメ!: 「약사의 혼잣말」그라산 진시＆하프 트윈 경단 마오마오를 맞이할 수 있는♡",
-     "url": "https://animeanime.jp/article/2026/11/20/104951.html"
+     "label": "アニメ!アニメ!: 「극장판 약사의 혼잣말 Spotify 콜라보레이션 「마오마오의 음약국」도",
+     "url": "https://animeanime.jp/article/2026/12/25/105959.html"
     }
    ],
    "items": [
-    "https://animeanime.jp/article/2026/12/17/105703.html",
-    "https://collabo-cafe.com/events/collabo/kusuriya-movie-hiho-toho-popup-marui-2026/",
-    "https://animeanime.jp/article/2026/11/20/104951.html",
-    "https://dengekionline.com/article/202612/97871",
-    "https://collabo-cafe.com/events/collabo/kusuriya-anime-2nd-exhibition-matsuya-ginza-2027/",
-    "https://collabo-cafe.com/events/collabo/kusuriya-movie-shoten-collabo-campaign-2026/"
+    "https://animeanime.jp/article/2026/12/25/105959.html"
    ]
   },
   {
-   "title": "【数量限定】セブン-イレブン×「ちいかわ」コラボ恵方巻が予約開始！サラダと海老カツタルタルの2種類",
+   "title": "遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り",
    "works": [
-    "ちいかわ"
+    "遊戯王"
    ],
    "category": "goods",
-   "tag": "유행 5위",
-   "when": "12/21(월)",
-   "where": "",
-   "desc": "최근 14일 기사 169건으로 유행 5위. 보드에 지금 소식 22건이 있어요. 대표 소식: セブン-イレブンの2027年の恵方巻に「ちいかわ」コラボ商品がラインナップ！12月21日より数量限定で予約受付が始まります。",
-   "links": [
-    {
-     "label": "インサイド: 【수량 한정】세븐일레븐×「치이카와」콜라보 에카타마키가 예약 개시! 샐러드",
-     "url": "https://www.inside-games.jp/article/2026/12/21/193045.html"
-    },
-    {
-     "label": "コラボカフェ: ちいかわ 恵方巻 12月21日よりセブンイレブンで予約受付開始!",
-     "url": "https://collabo-cafe.com/events/collabo/chiikawa-shop-tieup-seven-eleven-ehoumaki-2027/"
-    },
-    {
-     "label": "インサイド: 격레어인 「치이카와」가마쿠라점 한정 상품을 온라인으로 살 수 있다! 대불",
-     "url": "https://www.inside-games.jp/article/2026/12/20/193023.html"
-    }
-   ],
-   "items": [
-    "https://www.inside-games.jp/article/2026/12/21/193045.html",
-    "https://collabo-cafe.com/events/collabo/chiikawa-shop-tieup-seven-eleven-ehoumaki-2027/",
-    "https://www.inside-games.jp/article/2026/12/20/193023.html",
-    "https://www.inside-games.jp/article/2026/12/15/192752.html",
-    "https://collabo-cafe.com/events/collabo/chiikawa-muchauma-sushi-popup-kyoto-takashimaya-2026/",
-    "https://collabo-cafe.com/events/collabo/chiikawa-muchauma-sushi-popup-maruhiro-kawagoe-2026/"
-   ]
-  },
-  {
-   "title": "ホロライブ「博衣こより」オリジナル楽曲レビュー　5年間の音楽活動を歌と共に紐解く",
-   "works": [
-    "ホロライブ"
-   ],
-   "category": "live",
    "tag": "유행 6위",
-   "when": "12/22(화)",
+   "when": "1/18(월)",
    "where": "",
-   "desc": "최근 14일 기사 159건으로 유행 6위. 보드에 지금 소식 27건이 있어요. 대표 소식: VTuberグループ・ホロライブに所属する博衣こよりさんが、12月22日（火）に自身初となるソロライブ「Dream Spark」を開催。それに先駆けて、12月2日には2ndアルバム『Chemical Spark』も発売されています。3D姿のお披露目配信をきっかけにソロライブを夢に",
+   "desc": "최근 14일 기사 96건으로 유행 6위. 보드에 지금 소식 1건이 있어요. 대표 소식: カルビーと遊戯王OCGのコラボ商品第2弾「遊☆戯☆王チップス うすしお味」が2027年1月18日より全国のコンビニエンスストアで数量限定発売。遊戯王OCGカード1枚入りで全30種、価格は140円＋税です。",
    "links": [
     {
-     "label": "KAI-YOU: ホロライブ「博衣こより」オリジナル楽曲レビュー　5年間の音楽活動を歌と共に紐解く",
-     "url": "https://kai-you.net/article/97362"
-    },
-    {
-     "label": "インサイド: ホロライブ・猫又おかゆが、”メン限衣装”でプライズフィギュア化！自然体で可愛い瞬",
-     "url": "https://www.inside-games.jp/article/2026/12/11/192517.html"
-    },
-    {
-     "label": "4Gamer: 「Desktop Mate」，ホロライブコラボ第2弾「一伊那尓栖」のDLCを12",
-     "url": "https://www.4gamer.net/games/870/G087007/20261217025/"
+     "label": "コラボカフェ: 遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り",
+     "url": "https://collabo-cafe.com/events/collabo/yugioh-chips-usushio-calbee-2027/"
     }
    ],
    "items": [
-    "https://kai-you.net/article/97362",
-    "https://www.inside-games.jp/article/2026/12/11/192517.html",
-    "https://www.4gamer.net/games/870/G087007/20261217025/",
-    "https://panora.tokyo/archives/167172",
-    "https://game.watch.impress.co.jp/docs/news/2154932.html",
-    "https://panora.tokyo/archives/162473"
+    "https://collabo-cafe.com/events/collabo/yugioh-chips-usushio-calbee-2027/"
    ]
   },
   {
-   "title": "「バイオハザード」を大特集する雑誌「サンレコ 2月号」が12月24日発売。表紙はレオン＆グレースインタビューやスタジオツアーも掲載",
+   "title": "『BLEACH』生誕25周年記念原画展「BLEACH EX. II」が2027年7月17日から渋谷ヒカリエで開催！刀を構える一護のビジュアルに注目",
    "works": [
-    "バイオハザード"
+    "BLEACH"
    ],
-   "category": "live",
-   "tag": "유행 8위",
-   "when": "12/24(목)",
-   "where": "",
-   "desc": "최근 14일 기사 79건으로 유행 8위. 보드에 지금 소식 2건이 있어요. 대표 소식: インプレスグループのリットーミュージックは、雑誌「サウンド＆レコーディング・マガジン 2027年 2月号」を12月24日に発売する。価格は1,650円。",
+   "category": "exhibit",
+   "tag": "유행 7위",
+   "when": "7/17(토)",
+   "where": "渋谷周辺",
+   "desc": "최근 14일 기사 91건으로 유행 7위. 보드에 지금 소식 1건이 있어요.",
    "links": [
     {
-     "label": "GAME Watch: 「バイオハザード」を大特集する雑誌「サンレコ 2月号」が12月24日発売。表紙は",
-     "url": "https://game.watch.impress.co.jp/docs/news/2163188.html"
-    },
-    {
-     "label": "原画展.info: 【도쿄】THE WORLD OF BIOHAZARD 30주년전：2026년 1",
-     "url": "https://gengaten.info/2026/10/11157/"
+     "label": "Excite エキサイト: 『BLEACH』生誕25周年記念原画展「BLEACH EX. II」が2027年",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iRHp4dGM3eFNtaU5SS3RTVERMR1oteUFaMG93RGJLR29TOVRINzYyc2RRbm9CSjJXS1dmUVlTandkV253d2hianM3X0t4LXdtczBtQmtCaUhMRjQtZmQ1QWFfWUFjYV93V29henB0b2g5QjhocEhCbVlFdw?oc=5"
     }
    ],
    "items": [
-    "https://game.watch.impress.co.jp/docs/news/2163188.html",
-    "https://gengaten.info/2026/10/11157/"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iRHp4dGM3eFNtaU5SS3RTVERMR1oteUFaMG93RGJLR29TOVRINzYyc2RRbm9CSjJXS1dmUVlTandkV253d2hianM3X0t4LXdtczBtQmtCaUhMRjQtZmQ1QWFfWUFjYV93V29henB0b2g5QjhocEhCbVlFdw?oc=5"
    ]
   },
   {
-   "title": "ジョジョ × パルコグランバザール&POP UP 12月28日より開催!",
-   "works": [
-    "ジョジョの奇妙な冒険"
-   ],
-   "category": "popup",
-   "tag": "유행 9위",
-   "when": "12/28(월) · 마감 1/2(토)",
-   "where": "",
-   "desc": "최근 14일 기사 70건으로 유행 9위. 보드에 지금 소식 11건이 있어요. 대표 소식: TVアニメ「ジョジョの奇妙な冒険」とタイアップしたPARCOの冬の大セール「パルコグランバザール」が、1月2日から1月11日まで全国のPARCO15店舗とサンエー浦添西海岸PARCO CITYにて開催決定!「THE★JOJO WORLD」のPOP UPも1月2日から1月31日まで",
-   "links": [
-    {
-     "label": "コラボカフェ: ジョジョ × パルコグランバザール&POP UP 12月28日より開催!",
-     "url": "https://collabo-cafe.com/events/collabo/jojo-parco-grand-bazar-2027/"
-    },
-    {
-     "label": "アニメ!アニメ!: 「죠죠」17 브랜드로부터 약 80점이 파르코에 집결 있어! 새해는 너무 ",
-     "url": "https://animeanime.jp/article/2026/12/12/105559.html"
-    },
-    {
-     "label": "アニメ!アニメ!: グレートだぜ！「ジョジョ」“ダイヤモンドは砕けない”仕様のパタパタクロック登場！",
-     "url": "https://animeanime.jp/article/2026/12/11/105533.html"
-    }
-   ],
-   "items": [
-    "https://collabo-cafe.com/events/collabo/jojo-parco-grand-bazar-2027/",
-    "https://animeanime.jp/article/2026/12/12/105559.html",
-    "https://animeanime.jp/article/2026/12/11/105533.html",
-    "https://animeanime.jp/article/2026/12/10/105519.html",
-    "https://collabo-cafe.com/events/collabo/jojo-the-jojo-world-popup-parco-2027/",
-    "https://www.inside-games.jp/article/2026/12/10/192423.html"
-   ]
-  },
-  {
-   "title": "「ハイキュー!!」日向や影山たちと“ボールと一緒”のカフェタイム♪ 描き下ろしグッズ＆コラボメニューが登場！",
+   "title": "ハイキュー!! 全国遠征 POP UP STORE  in 香川 1月15日より開催!",
    "works": [
     "ハイキュー!!"
    ],
-   "category": "collab",
-   "tag": "유행 10위",
-   "when": "12/24(목)",
+   "category": "popup",
+   "tag": "유행 8위",
+   "when": "1/15(금) · 마감 1/31(일)",
    "where": "",
-   "desc": "최근 14일 기사 69건으로 유행 10위. 보드에 지금 소식 7건이 있어요. 대표 소식: 『ハイキュー!!』より、「ハイキュー!! ボールと一緒カフェ by Production I.G」が登場。2026年12月24日から東京・大阪・宮城で期間限定開催され、描き下ろしビジュアルを使用したコラボメニューやオリジナルグッズが展開される。",
+   "desc": "최근 14일 기사 90건으로 유행 8위. 보드에 지금 소식 7건이 있어요. 대표 소식: 「ハイキュー!!」の巡回型ポップアップストア「飛び回れ!ハイキュー!!全国遠征POP UP STORE 〜セカンドラップ〜」の新たな開催地として、香川県のイオンモール綾川 1階フラワーコートでの開催が決定し、1月15日から1月31日まで実施されます。埼玉・岩手・岐阜・和歌山に続く",
    "links": [
     {
-     "label": "アニメ!アニメ!: 「하이큐!!」히나타와 카게야마들과 \"볼과 함께\"의 카페 타임 ♪ 신작 상",
-     "url": "https://animeanime.jp/article/2026/12/01/105259.html"
+     "label": "コラボカフェ: ハイキュー!! 全国遠征 POP UP STORE  in 香川 1月15日より",
+     "url": "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-aeonmall-ayagawa-2027/"
     },
     {
-     "label": "GAME Watch: 모스 버거×애니메이션 「하이큐!!」콜라보레이션, 「2027 모스 복주머니",
-     "url": "https://game.watch.impress.co.jp/docs/news/2153356.html"
+     "label": "原画展.info: 【오사카】코쇼 하루이치 하이큐!!전 도전자들:2027년 4월 24일(토)",
+     "url": "https://gengaten.info/2027/04/11326/"
     },
     {
-     "label": "コラボカフェ: 하이큐!! 축제 2027 5/15•16 요요기에서 첫 2DAYS 개최 결",
-     "url": "https://collabo-cafe.com/events/collabo/haikyu-festa-2027/"
+     "label": "コラボカフェ: ハイキュー!! 全国遠征 ストア in 大分・鹿児島 2月4日より順次開催!",
+     "url": "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-oita-kagoshima-2027/"
     }
    ],
    "items": [
-    "https://animeanime.jp/article/2026/12/01/105259.html",
-    "https://game.watch.impress.co.jp/docs/news/2153356.html",
-    "https://collabo-cafe.com/events/collabo/haikyu-festa-2027/",
-    "https://animeanime.jp/article/2026/12/20/105795.html",
+    "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-aeonmall-ayagawa-2027/",
     "https://gengaten.info/2027/04/11326/",
-    "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-aeonmall-ayagawa-2027/"
+    "https://collabo-cafe.com/events/collabo/haikyu-zenkokuensei-second-lap-popup-oita-kagoshima-2027/",
+    "https://collabo-cafe.com/events/collabo/haikyu-all-challengers-event-2027-shibuya/",
+    "https://dengekionline.com/article/202612/98114",
+    "https://collabo-cafe.com/events/collabo/haikyu-festa-2027/"
    ]
   }
  ]
