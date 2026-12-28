@@ -143,11 +143,11 @@
    "tm": "23:30",
    "st": "",
    "s": "2026-12-27",
-   "r": 33,
+   "r": 31,
    "pv": "https://www.youtube.com/watch?v=gpmQFJ8Rvh8",
    "site": "https://www.spiritcircle.jp/",
    "x": "spiritcircle_pr",
-   "w": 9401
+   "w": 10746
   },
   {
    "t": "デヴァンプス",
@@ -155,11 +155,11 @@
    "tm": "",
    "st": "",
    "s": "2026-12-11",
-   "r": 36,
+   "r": 35,
    "pv": "https://www.youtube.com/watch?v=kBmhvCPXEMg",
    "site": "https://demvamps.com/",
    "x": "Demvampspj",
-   "w": 9270
+   "w": 9365
   },
   {
    "t": "マロニエ王国の七人の騎士",
@@ -328,7 +328,7 @@
    "pv": "https://www.youtube.com/watch?v=iMyre5xXDzE",
    "site": "https://www.bn-pictures.co.jp/keroro-anime/tv/",
    "x": "keroro_anime",
-   "w": 2181
+   "w": 2188
   },
   {
    "t": "お姉ちゃんごっこ",
@@ -533,8 +533,7 @@
    "pv": "https://www.youtube.com/watch?v=A2ZuZt01_Po",
    "site": "",
    "x": "hotaru_anime_pr",
-   "w": 555,
-   "rd": 1
+   "w": 566
   },
   {
    "t": "しかるねこ",
@@ -741,29 +740,29 @@
    "w": 179
   },
   {
-   "t": "げっかん！なんものアニメ",
-   "d": 7,
-   "tm": "12:00",
-   "st": "",
-   "s": "2025-04-30",
-   "r": 102,
-   "pv": "https://www.youtube.com/watch?v=MZu8r_l_kVo",
-   "site": "https://yokomizoyuri.com/lp/nanmonoanime",
-   "x": "nandemoikimono",
-   "w": 161,
-   "rd": 4
-  },
-  {
    "t": "ぷちきゅあ～Precure Fairies～ シーズン4",
    "d": 7,
    "tm": "18:30",
    "st": "",
    "s": "2026-10-01",
-   "r": 103,
+   "r": 102,
    "pv": "",
    "site": "https://www.toei-anim.co.jp/petitcure/",
    "x": "",
-   "w": 160,
+   "w": 162,
+   "rd": 4
+  },
+  {
+   "t": "げっかん！なんものアニメ",
+   "d": 7,
+   "tm": "12:00",
+   "st": "",
+   "s": "2025-04-30",
+   "r": 103,
+   "pv": "https://www.youtube.com/watch?v=MZu8r_l_kVo",
+   "site": "https://yokomizoyuri.com/lp/nanmonoanime",
+   "x": "nandemoikimono",
+   "w": 161,
    "rd": 4
   },
   {
@@ -1209,7 +1208,7 @@
    "pv": "https://www.youtube.com/watch?v=qtIKkR-RIm4",
    "site": "https://futsutsuka.net/",
    "x": "futsutsuka_PR",
-   "w": 14693
+   "w": 14943
   },
   {
    "t": "死して生きるSSS級ハンター",
@@ -1221,7 +1220,7 @@
    "pv": "https://www.youtube.com/watch?v=AcUK2UCwxrk",
    "site": "https://sss-revival.com/",
    "x": "SSShunter_anime",
-   "w": 14398
+   "w": 14718
   },
   {
    "t": "ひらやすみ",
@@ -1277,7 +1276,7 @@
    "tm": "24:30",
    "st": "",
    "s": "2027-01-08",
-   "r": 31,
+   "r": 32,
    "pv": "https://www.youtube.com/watch?v=xQ6qdEHfIaQ",
    "site": "https://isekai-munchkin.com/",
    "x": "isekai_munchkin",
@@ -1289,7 +1288,7 @@
    "tm": "23:30",
    "st": "",
    "s": "2027-01-09",
-   "r": 32,
+   "r": 33,
    "pv": "https://www.youtube.com/watch?v=xTfYOaa6gck",
    "site": "https://akane-banashi.com/",
    "x": "akanebanashi_PR",
@@ -1313,7 +1312,7 @@
    "tm": "23:00",
    "st": "",
    "s": "2027-01-06",
-   "r": 35,
+   "r": 36,
    "pv": "https://www.youtube.com/watch?v=9M6Cojmg67g",
    "site": "https://kekkaishi-ichirinka-anime.com/",
    "x": "ichirinka_anime",
@@ -1533,7 +1532,7 @@
    "pv": "https://www.youtube.com/watch?v=lOu6cCmBgeA",
    "site": "",
    "x": "",
-   "w": 136
+   "w": 137
   }
  ]
 }
