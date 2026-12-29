@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>마토메 보드</title><link>https://davidim-dotcom.github.io/matome-board/</link><description>일본 게임·애니·버튜버·만화 공연·이벤트 소식</description><language>ja</language>
-<lastBuildDate>Mon, 28 Dec 2026 20:14:22 +0900</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:14:44 +0900</lastBuildDate>
 <item><title>[주간 요약] 이번 주 요약 · 자동 정리 12/28(월) ~ 1/3(일)</title><link>https://davidim-dotcom.github.io/matome-board/#weekly</link><guid isPermaLink="false">weekly-2026-12-28</guid><category>주간 요약</category><pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate><description>1. 遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り (1/18(월))
 2. ちいかわ × 紅白 第77回NHK紅白歌合戦で特別企画を放送! (12/31(목))
 3. ホロライブ × ららぽーと ほろぽ～と2027 1月1日より開催! (1/1(금) · 마감 1/21(목))
@@ -10,38 +10,159 @@
 6. 遊☆戯☆王チップス 2027年1月18日発売! OCGカード入り (1/18(월))
 7. 『BLEACH』生誕25周年記念原画展「BLEACH EX. II」が2027年7月17日から渋谷ヒカリエで開催！刀を構える一護のビジュアルに注目 (7/17(토))
 8. ハイキュー!! 全国遠征 POP UP STORE  in 香川 1月15日より開催! (1/15(금) · 마감 1/31(일))</description></item>
-<item><title>i☆Ris、B小町、FLOWらライブに大興奮！上坂すみれ、徳井青空、関智一らトークも…ABEMA「日本アニメトレンド大賞」【レポ】</title><link>https://animeanime.jp/article/2026/12/28/106040.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106040.html</guid><category>공연</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/26(토) 19:00
-i☆Ris, B코마치, FLOW등 라이브에 대흥분! 우에사카 스미레, 도쿠이 푸른 하늘, 세키 토모이치 등 토크도… ABEMA 「일본 애니메이션 트렌드 대상」【레포】
-国内最大級のアニメアワード『日本アニメトレンド大賞2026』が、新しい未来のテレビ「ABEMA」の「アニメSPECIALチャンネル」にて2026年12月26日19時より無料で生放送された。</description></item>
-<item><title>「転スラ」「とある科学の超電磁砲T」リムル様＆御坂美琴の“蓄光Tシャツ”で光っちゃおう☆ 【コミケ109で先行販売】</title><link>https://animeanime.jp/article/2026/12/28/106036.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106036.html</guid><category>동인</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>「전슬라」 「어느 과학의 초전자포 T」리물님＆미사카 미금의 “축광 T셔츠”로 빛나 버리자☆ 【코미케 109로 선행 판매】
-リムル様が光る！ 御坂美琴が光る！ 二次元COSPAの「蓄光Tシャツ」が光る！</description></item>
-<item><title>「ウルトラマン」あの頃のヒーローを背中に…！ 60周年記念で本革リュック登場☆ カラータイマーや怪獣たちをデザイン</title><link>https://animeanime.jp/article/2026/12/28/106033.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106033.html</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/28(월) 17:00
-「울트라맨」그때의 영웅을 등에… 60주년 기념으로 가죽 배낭 등장☆ 컬러 타이머나 괴수들을 디자인
-『ウルトラマン』より、シリーズ60周年を記念した防水本革仕様のシティリュックが登場。2026年12月28日17時よりT・S・O・G公式オンラインストアにて予約受付中だ。</description></item>
-<item><title>「シティーハンター」大人でアーバンな“夜の新宿”がコンセプト！ 新作アイテムも登場のPOP UP STORE開催【12月28日～】</title><link>https://animeanime.jp/article/2026/12/28/106028.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106028.html</guid><category>팝업</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/28(월)
-장소: 新宿周辺
-「시티 헌터」어른으로 도시인 “밤의 신주쿠”가 컨셉! 신작 아이템도 등장의 POP UP STORE 개최【12월 28일～】
-マンガ『シティーハンター』のPOP UP STORE「『CITY HUNTER POP UP STORE -Midnight Rendezvous-』in 新宿」が、2026年12月28日から2027年1月12日にかけて東京のハンズ新宿店5階にて開催される。大人でアーバンな「夜の</description></item>
+<item><title>「ひらやすみ」最終巻ついに発売！ レジ袋風トートにミニポーチ、銭湯タオルと雰囲気バツグンな完結記念グッズ登場♪</title><link>https://animeanime.jp/article/2026/12/28/106042.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106042.html</guid><category>굿즈</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>판매·추첨 시작: 12/28(월)
+「히라야스미」최종권 마침내 발매! 레지봉투풍 토트에 미니 파우치, 목욕탕 수건과 분위기 발군인 완결 기념 상품 등장♪
+『ひらやすみ』より、作品の世界観を詰め込んだ「ひらやすみ ちょっとそこまでセット」が登場。レジ袋風トート、ミニポーチ、銭湯タオルの3点セットで、2026年12月28日より発売された。</description></item>
+<item><title>「デート・ア・ライブ」十香、狂三、六喰の“でびデコパーカー”がかわいいのじゃ☆ パーカーを脱いだ精霊にドッキドキ♪【くじコレ】</title><link>https://animeanime.jp/article/2026/12/28/106016.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106016.html</guid><category>기타</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「데이트·아·라이브」토카, 광산, 육식의 “데비 데코 파커”가 귀여운 것이야☆
+『デート・ア・ライブⅤ』の夜刀神十香、時崎狂三、星宮六喰が、かわいい“でびデコパーカー”で登場！</description></item>
+<item><title>「デート・ア・ライブ」十香や狂三たちの“水着＆網タイツ”姿にドキっ☆ 魅惑的な新作グッズ登場</title><link>https://animeanime.jp/article/2026/12/27/106013.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106013.html</guid><category>굿즈</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「데이트·아·라이브」토카나 광산들의 “수영복 &amp; 그물 스타킹” 모습에 두근두근☆ 매혹적인 신작 상품 등장
+夜刀神十香、五河琴里、四糸乃、時崎狂三、七罪、崇宮澪の水着＆網タイツ姿に目が釘付けです！</description></item>
+<item><title>「ONE PIECE」ルフィ、シャンクス、エネルらとダンク!!「NBA」コラボバスケットボール＆バッグ全3アイテム登場</title><link>https://animeanime.jp/article/2026/12/27/106009.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106009.html</guid><category>콜라보</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>판매·추첨 시작: 12/25(금)
+「ONE PIECE」루피, 생크스, 에넬 등과 덩크!! 「NBA」콜라보 농구&amp;가방 전 3 아이템 등장
+『ONE PIECE』より、NBAとのスペシャルコラボアイテムが登場。描き起こしイラストをデザインしたバスケットボールやバッグなど全3アイテムが、2026年12月25日より予約受付を開始した。</description></item>
+<item><title>「ポケパーク カントー」カントー地方のポケモン大集合☆スペシャルイベント開催♪【12月28日～】</title><link>https://animeanime.jp/article/2026/12/27/106008.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106008.html</guid><category>행사</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/28(월)
+「포켓파크 칸토」칸토 지방의 포켓몬 대집합☆스페셜 이벤트 개최♪【12월 28일～】
+『ポケパーク カントー』開業1周年を記念したイベント「カントー地方のポケモン大集合！inよみうりランド＆HANA・BIYORI」の開催が決定。12月28日（月）より、「よみうりランド」と新感覚フラワーパーク「HANA・BIYORI」にて行われる。</description></item>
+<item><title>腕を見れば「ポムポムプリン」のお顔!! 色味もデザインも愛らしい30周年記念コラボウォッチ登場♪</title><link>https://animeanime.jp/article/2026/12/27/106007.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106007.html</guid><category>콜라보</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>팔을 보면 「폼 폼 푸딩」의 얼굴!! 색감도 디자인도 사랑스러운 30주년 기념 콜라보 워치 등장♪
+2026年に30周年を迎えたサンリオの人気キャラクター「ポムポムプリン」があしらわれた、ウエニ貿易の腕時計ブランド「Angel Heart（エンジェルハート）」によるコラボレーションウォッチが登場。30周年を記念したオリジナルボックスとスリーブも付属するもので、公式オンラインショ</description></item>
+<item><title>「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェーンなど、ディズニーストア新発売！</title><link>https://animeanime.jp/article/2026/12/27/106006.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106006.html</guid><category>팝업</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/25(금)
+「아나 눈」귀여운 어린 시절을 규규와 담아 ♡ 어린 스벤이나 파비의 봉제 키 체인 등, 디즈니 스토어 신발매!
+『アナと雪の女王』のアナとエルサの幼少期にフォーカスした新コレクションが登場。2026年12月25日（金）より、ディズニーストア店舗にて発売される。</description></item>
+<item><title>「名探偵コナン」安室さんが白馬の王子様に…♡ パレードをする怪盗キッドたちのアクスタやチケ風カードなど登場♪</title><link>https://animeanime.jp/article/2026/12/27/106002.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/27/106002.html</guid><category>굿즈</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「명탐정 코난」아무로씨가 하쿠바의 왕자님에게… ♡ 퍼레이드를 하는 괴도 키드들의 악스타나 치케풍 카드 등 등장♪
+『名探偵コナン』より、パレードをテーマにしたグッズコレクションが新登場。現在、ゼロジーアクトオンラインストアにて予約受付中だ。</description></item>
+<item><title>「超かぐや姫！」リアルライブ開催決定！Kアリーナ横浜で2DAYS 「超かぐやメシ！」もアニメ化</title><link>https://animeanime.jp/article/2026/12/26/105996.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/26/105996.html</guid><category>공연</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>장소: Kアリーナ横浜
+「초 가구야 공주!」리얼 라이브 개최 결정! K 아레나 요코하마에서 2DAYS 「슈퍼 카구야 메시!」도 애니메이션화
+『超かぐや姫！』の最新情報が発表された。2027年9月にKアリーナ横浜でリアルライブを開催することが明らかになり、あわせて『超かぐやメシ！』のアニメ化も決定した。</description></item>
+<item><title>新海誠監督作が大人気、日印合作「ラーマーヤナ ラーマ王子伝説」上映など アニメで盛り上がるインド・チャンディーガルの日本映画祭レポート</title><link>https://anime.eiga.com/news/128232/</link><guid isPermaLink="false">https://anime.eiga.com/news/128232/</guid><category>공연</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>신카이 마코토 감독작이 대인기, 일인 합작 「라마야나 라마 왕자 전설」상영 등 애니메이션으로 분위기가 돋보이는 인도 찬디가르의 일본 영화제 리포트
+日本映画の魅力を伝えるため、国際交流基金が世界各地で開催しているジャパニーズ・フィルム・フェスティバル（JFF）。インド国内では今年で9年目を迎え、6都市で開催された。今回初の開催地となったチャ...</description></item>
+<item><title>「転生した大聖女は、聖女であることをひた隠す」第2期の製作が決定　27年7月にメインキャスト出演のイベント開催</title><link>https://anime.eiga.com/news/128228/</link><guid isPermaLink="false">https://anime.eiga.com/news/128228/</guid><category>행사</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>7/11(일)
+「전생한 대성녀는, 성녀인 것을 숨긴다」 제2기의 제작이 결정 27년 7월에 메인 캐스트 출연의 이벤트 개최
+テレビアニメ「転生した大聖女は、聖女であることをひた隠す」の最終回放送後、第2期の製作が発表された。 また、2027年7月11日にメインキャストが出演するイベント「第1回黒竜騎士団騎士団長会議」...</description></item>
+<item><title>「推しの一途すぎる執着を、私はまだ知らない」27年4月にライトアニメ化　監督はうもとゆーじ</title><link>https://anime.eiga.com/news/128180/</link><guid isPermaLink="false">https://anime.eiga.com/news/128180/</guid><category>기타</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「추천의 일도 너무 집착을, 나는 아직 모른다」27년 4월에 라이트 애니메이션화 감독은 우모토 유지
+漫画「推しの一途すぎる執着を、私はまだ知らない」がライトアニメ化され、2027年4月からMBS、TOKYO MXで放送されることが分かった。スタッフ、キービジュアル、特報PV（https://y...</description></item>
+<item><title>「超かぐや姫！」スピンオフ漫画「超かぐやメシ！」アニメ化決定　2DAYSライブや展示会の開催も発表</title><link>https://anime.eiga.com/news/128217/</link><guid isPermaLink="false">https://anime.eiga.com/news/128217/</guid><category>공연</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「초 가구야 공주!」스핀 오프 만화 「슈퍼 카구야 메시!」애니메이션화 결정 2DAYS 라이브나 전시회의 개최도 발표
+オリジナル長編アニメ「超かぐや姫！」のスピンオフ漫画「超かぐやメシ！」のアニメ化が決定した。「超かぐや姫！」の制作陣が再集結して制作される。あわせて、記念PV（https://youtu.be/...</description></item>
+<item><title>「死神さんは余命半年」27年4月にライトアニメ化　死神が自身の死と向き合うヒューマンドラマ</title><link>https://anime.eiga.com/news/128201/</link><guid isPermaLink="false">https://anime.eiga.com/news/128201/</guid><category>기타</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>「사신씨는 여명 반년」 27년 4월에 라이트 애니메이션화 사신이 자신의 죽음과 마주하는 휴먼 드라마
+ウェブトゥーン「死神さんは余命半年」がライトアニメ化され、2027年4月から関西テレビ放送でオンエアされることが明らかになった。 栗みや氏による原作は、18～22年にウェブ漫画サービス「comi...</description></item>
+<item><title>第5期デー（命日当日）　ゲゲゲ忌2026</title><link>https://anime.eiga.com/event/174921/</link><guid isPermaLink="false">https://anime.eiga.com/event/174921/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>11/30(월) 18:30
+장소: 調布市文化会館たづくり　くすのきホール
+판매·추첨 시작: 10/5(월) 10:00
+마감: 10/12(월) 23:59
+제5기 데이(내일 당일) 게게게 2026
+アニメ公式イベント</description></item>
+<item><title>「魔法使いの夜」公開御礼舞台挨拶～生徒会＆木乃美編～【1回目】</title><link>https://anime.eiga.com/event/175021/</link><guid isPermaLink="false">https://anime.eiga.com/event/175021/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/5(토) 09:00
+장소: TOHOシネマズ日比谷
+판매·추첨 시작: 11/24(화) 18:00
+마감: 11/29(일) 23:59
+「마법사의 밤」공개 사례 무대 인사～학생회＆기노미편～【1회째】
+アニメ公式イベント</description></item>
+<item><title>「魔法使いの夜」公開御礼舞台挨拶～生徒会＆木乃美編～【2回目】</title><link>https://anime.eiga.com/event/175022/</link><guid isPermaLink="false">https://anime.eiga.com/event/175022/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/5(토) 10:20
+장소: TOHOシネマズ日比谷
+판매·추첨 시작: 11/24(화) 18:00
+마감: 11/29(일) 23:59
+「마법사의 밤」공개 사례 무대 인사～학생회＆기노미편～【2회째】
+アニメ公式イベント</description></item>
+<item><title>【TVアニメ化＆スピンオフ連載記念】「涙雨とセレナーデ」原画展　原作者・河内遙 × アニメシリーズ構成・米内山陽子 特別トークショー＆サイン会</title><link>https://anime.eiga.com/event/174974/</link><guid isPermaLink="false">https://anime.eiga.com/event/174974/</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/6(일) 12:00
+장소: 青山ブックセンター本店内 大教室
+판매·추첨 시작: 11/14(토) 12:00
+【TV 애니메이션화 &amp; 스핀 오프 연재 기념】 “눈물 비와 세레나데” 원화전 원작자·가와우치 하루 × 애니메이션 시리즈 구성·요나이 산 요코 특별 토크 쇼 &amp; 사인회
+展示会</description></item>
+<item><title>TVアニメ『カリスマ』舞台挨拶付き先行上映会 ～ちょっと先に覗いてみない？～【第1部】</title><link>https://anime.eiga.com/event/175015/</link><guid isPermaLink="false">https://anime.eiga.com/event/175015/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/6(일) 14:50
+장소: 池袋HUMAXシネマズ
+판매·추첨 시작: 11/8(일) 23:59
+마감: 12/5(토) 23:59
+TV 애니메이션 「카리스마」무대 인사 첨부 선행 상영회 ~조금 먼저 들여다 보지 않겠습니까? ～【제1부】
+アニメ公式イベント</description></item>
+<item><title>TVアニメ『カリスマ』舞台挨拶付き先行上映会 ～ちょっと先に覗いてみない？～【第2部】</title><link>https://anime.eiga.com/event/175016/</link><guid isPermaLink="false">https://anime.eiga.com/event/175016/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/6(일) 17:00
+장소: 池袋HUMAXシネマズ
+판매·추첨 시작: 11/8(일) 23:59
+마감: 12/5(토) 23:59
+TV 애니메이션 「카리스마」무대 인사 첨부 선행 상영회 ~조금 먼저 들여다 보지 않겠습니까? ～【제2부】
+アニメ公式イベント</description></item>
+<item><title>音楽詩『火垂るの墓』シンフォニー朗読劇 -中山優馬＆直田姫奈・ルネサンスクラシックスオーケストラ-</title><link>https://anime.eiga.com/event/174981/</link><guid isPermaLink="false">https://anime.eiga.com/event/174981/</guid><category>공연</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/7(월) 18:30
+장소: 新宿文化センター
+음악시 『불타는 무덤』 심포니 낭독극 -나카야마 유마 &amp; 나오타 히메나·르네상스 클래식 오케스트라-
+ライブイベント</description></item>
+<item><title>『青春ブタ野郎はディアフレンドの夢を見ない』スタッフ舞台挨拶</title><link>https://anime.eiga.com/event/175020/</link><guid isPermaLink="false">https://anime.eiga.com/event/175020/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/7(월) 19:00
+장소: 新宿バルト9
+판매·추첨 시작: 11/21(토)
+"청춘 돼지 놈은 디어 친구의 꿈을 꾸지 않는다"스탭 무대 인사
+アニメ公式イベント</description></item>
+<item><title>「真・侍伝 YAIBA」第2期プレミアム上映会</title><link>https://anime.eiga.com/event/175014/</link><guid isPermaLink="false">https://anime.eiga.com/event/175014/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/12(토) 09:50
+장소: 109シネマズプレミアム新宿
+「진·사무라이 YAIBA」 제2기 프리미엄 상영회
+アニメ公式イベント</description></item>
+<item><title>青山吉能Official FanClub「よぴぴん家DX」3rd Meeting 1部「喫茶青山'26」</title><link>https://anime.eiga.com/event/175010/</link><guid isPermaLink="false">https://anime.eiga.com/event/175010/</guid><category>행사</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/12(토) 15:30
+장소: 都内某所
+판매·추첨 시작: 5/16(토) 16:00
+마감: 5/31(일) 23:59
+아오야마 요시노 Official FanClub “요피핀가 DX” 3rd Meeting 1부 “카페 아오야마 '26”
+声優イベント</description></item>
+<item><title>青山吉能Official FanClub「よぴぴん家DX」3rd Meeting 2部「スナックよしの'26」</title><link>https://anime.eiga.com/event/175011/</link><guid isPermaLink="false">https://anime.eiga.com/event/175011/</guid><category>행사</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/12(토) 19:00
+장소: 都内某所
+판매·추첨 시작: 5/16(토) 16:00
+마감: 5/31(일) 23:59
+아오야마 요시노 Official FanClub “요피핀가 DX” 3rd Meeting 2부 “스낵 요시노 '26”
+声優イベント</description></item>
+<item><title>『機動戦士ガンダム SEED FREEDOM ZERO』 公開初日・初回スタッフトーク上映会</title><link>https://anime.eiga.com/event/175065/</link><guid isPermaLink="false">https://anime.eiga.com/event/175065/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/14(목) 23:40
+장소: 新宿ピカデリー
+판매·추첨 시작: 1/9(토)
+『기동전사 건담 SEED FREEDOM ZERO』 공개 첫날·초회 스탭 토크 상영회
+アニメ公式イベント</description></item>
+<item><title>『機動戦士ガンダム SEED FREEDOM ZERO』 公開記念舞台挨拶【昼の部】</title><link>https://anime.eiga.com/event/175066/</link><guid isPermaLink="false">https://anime.eiga.com/event/175066/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/16(토) 11:25
+장소: 丸の内ピカデリー
+판매·추첨 시작: 12/18(금) 17:00
+마감: 12/20(일) 23:59
+『기동전사 건담 SEED FREEDOM ZERO』 공개 기념 무대 인사【낮의 부】
+アニメ公式イベント</description></item>
+<item><title>『機動戦士ガンダム SEED FREEDOM ZERO』 公開記念舞台挨拶【夜の部】</title><link>https://anime.eiga.com/event/175067/</link><guid isPermaLink="false">https://anime.eiga.com/event/175067/</guid><category>공식</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/16(토) 14:25
+장소: 丸の内ピカデリー
+판매·추첨 시작: 12/18(금) 17:00
+마감: 12/20(일) 23:59
+『기동전사 건담 SEED FREEDOM ZERO』 공개 기념 무대 인사【밤의 부】
+アニメ公式イベント</description></item>
+<item><title>『ポケモン』ナムコ限定キャンペーンが開催中！キャプテンピカチュウやメガスターミーのぬいぐるみ、豪華ノベルティなど盛りだくさん</title><link>https://www.inside-games.jp/article/2026/12/29/193470.html</link><guid isPermaLink="false">https://www.inside-games.jp/article/2026/12/29/193470.html</guid><category>캠페인</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>12/18(금) ~ 2/28(일)
+「포켓몬」남코 한정 캠페인이 개최중! 캡틴 피카츄와 메가스 터미 인형, 화려한 참신 등 풍부한
+「Pokémon Colorful Pop キャンペーン in NAMCO」が2026年12月18日～2027年2月28日まで全国のアミューズメント施設「ナムコ」にて開催！</description></item>
+<item><title>ちいかわ CITEN スペシャルコレクション 1月8日12時より再販売!</title><link>https://collabo-cafe.com/events/collabo/chiikawa-citen-special-collection-resale-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/chiikawa-citen-special-collection-resale-2027/</guid><category>기타</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/8(금) 12:00
+판매·추첨 시작: 1/8(금) 12:00
+치이카와 CITEN 스페셜 컬렉션 1월 8일 12시부터 재판매!
+ナガノ先生原作「ちいかわ」とファッションブランド「CITEN（シテン）」のスペシャルコレクションが、2027年1月8日(金)12:00よりユナイテッドアローズ公式オンラインストアで再販売。ルームウェア2型・バッグ1型・ポーチ/ケース類3型の全6型が対象で、価格は2,530円〜8,</description></item>
+<item><title>仮面ライダーストア in 大丸福岡天神店 1月20日より期間限定出店!</title><link>https://collabo-cafe.com/events/collabo/kamen-rider-store-bibibi-ten-daimaru-fukuoka-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/kamen-rider-store-bibibi-ten-daimaru-fukuoka-2027/</guid><category>팝업</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/20(수) ~ 1/25(월)
+가면 라이더 스토어 in 다이마루 후쿠오카 텐진점 1월 20일부터 기간 한정 출점!
+仮面ライダーストアが「第2回ふくおか伝統工芸びびび！展」(大丸福岡天神店 本館8階催場)に2027年1月20日(水)〜1月25日(月)の期間限定で出店。仮面ライダー電王20周年記念グッズの先行販売や仮面ライダーマイスの最新グッズを販売します。</description></item>
+<item><title>テニプリ Pickup Visual Lounge 第3弾 1月16日 より福岡で開催!</title><link>https://collabo-cafe.com/events/collabo/tenipuri-pickup-visual-lounge-vol3-tower-records-fukuoka-parco-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/tenipuri-pickup-visual-lounge-vol3-tower-records-fukuoka-parco-2027/</guid><category>콜라보</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/16(토)
+마감: 1/31(일)
+테니 푸리 Pickup Visual Lounge 제 3 탄 1 월 16 일 후쿠오카에서 개최!
+アニメ『新テニスの王子様 Pickup Visual Lounge in TOWER RECORDS』第三弾が、2027年1月16日(土)から1月31日(日)までタワーレコード福岡パルコ店で開催決定。今回のピックアップメンバーは千石清純・向日岳人・丸井ブン太・忍足謙也の4名。コラ</description></item>
+<item><title>機動戦士ガンダムSEED WORLD 横浜 2027年1月15日より開催!</title><link>https://collabo-cafe.com/events/collabo/gundam-seed-world-yokohama-hakata-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/gundam-seed-world-yokohama-hakata-2027/</guid><category>행사</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/15(금)
+장소: 横浜周辺
+기동전사 건담 SEED WORLD 요코하마 2027년 1월 15일부터 개최!
+「機動戦士ガンダムSEEDシリーズ」の世界観を体験できるイベント「機動戦士ガンダムSEED WORLD」がバンダイナムコ Cross Store 横浜にて2027年1月15日より開催。入場無料で、オリジナルグッズ全9種・デザート＆フード・対話型アトラクション・ミニゲームが展開され</description></item>
+<item><title>LOWRYS FARM × mojojojo コラボアイテム 1月1日より発売!</title><link>https://collabo-cafe.com/events/collabo/lowrysfarm-mojojojo-collabo-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/lowrysfarm-mojojojo-collabo-2027/</guid><category>굿즈</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/1(금)
+판매·추첨 시작: 1/1(금)
+LOWRYS FARM × mojojojo 콜라보 아이템 1 월 1 일부터 발매!
+LOWRYS FARM(ローリーズファーム)とキャラクターブランド「mojojojo(モジョジョジョ)」の特別コラボアイテムが、2027年1月1日(金)AM0:00より発売。キンチャクポーチとポーチ付きエコBAGの全2型9アイテムが登場し、店舗では全6種のオリジナルステッカープレ</description></item>
+<item><title>桃源暗鬼 コラボカフェ Bloody Diner 2月5日より開催!</title><link>https://collabo-cafe.com/events/collabo/tougen-anki-bloody-diner-e-diner-ikebukuro-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/tougen-anki-bloody-diner-e-diner-ikebukuro-2027/</guid><category>콜라보</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>2/5(금)
+마감: 2/23(화)
+도원암귀 콜라보 카페 Bloody Diner 2월 5일부터 개최!
+TVアニメ『桃源暗鬼』のコラボカフェ「Bloody Diner」がE-DINER池袋で2027年2月5日から2月23日まで開催。ダイナー衣装の描きおこしイラストも公開。</description></item>
+<item><title>「儒烏風亭らでん」2027年2月7日に東京国立博物館にてトークショー開催決定！</title><link>https://hololivepro.com/news/20261228-%e3%80%8c%e5%84%92%e7%83%8f%e9%a2%a8%e4%ba%ad%e3%82%89%e3%81%a7%e3%82%93%e3%80%8d2027%e5%b9%b42%e6%9c%887%e6%97%a5%e3%81%ab%e6%9d%b1%e4%ba%ac%e5%9b%bd%e7%ab%8b%e5%8d%9a%e7%89%a9%e9%a4%a8%e3%81%ab/</link><guid isPermaLink="false">https://hololivepro.com/news/20261228-%e3%80%8c%e5%84%92%e7%83%8f%e9%a2%a8%e4%ba%ad%e3%82%89%e3%81%a7%e3%82%93%e3%80%8d2027%e5%b9%b42%e6%9c%887%e6%97%a5%e3%81%ab%e6%9d%b1%e4%ba%ac%e5%9b%bd%e7%ab%8b%e5%8d%9a%e7%89%a9%e9%a4%a8%e3%81%ab/</guid><category>기타</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>2/7(일)
+「유우카스테이 라덴」2027년 2월 7일에 도쿄 국립 박물관에서 토크쇼 개최 결정!
+カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、弊社が運営する女性VTuberグループ「ホロライブ」所属の「儒烏風亭らでん」のトークショー「儒烏風亭らでん 1stトークショー at 東京国立博物館」 が2027年2月7日（日 […]</description></item>
+<item><title>「【画像】ジミー大西の大規模原画展『ホームタウン』が京都で開催中ーー「キャンバスからはみ出せ」岡本太郎の言葉を胸に描いた巨大絵画も」の画像3/9 | SPICE - エンタメ特化型情報メディア スパイス</title><link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fZnBiaHJHcGc1UEhqWkFYbFJqZlZ4MTlCZHJrcy1IY196dXJVRFVBTDk1WHNCeU5xMVZCX0RtZm45M0VlcnNFSS1qOUhGSWFNb1FQaGNJcHdnWHd0dC1wSy1JRQ?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fZnBiaHJHcGc1UEhqWkFYbFJqZlZ4MTlCZHJrcy1IY196dXJVRFVBTDk1WHNCeU5xMVZCX0RtZm45M0VlcnNFSS1qOUhGSWFNb1FQaGNJcHdnWHd0dC1wSy1JRQ?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>3/9(화)</description></item>
+<item><title>「【画像】ジミー大西の大規模原画展『ホームタウン』が京都で開催中ーー「キャンバスからはみ出せ」岡本太郎の言葉を胸に描いた巨大絵画も」の画像5/9 | SPICE - エンタメ特化型情報メディア スパイス</title><link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4bzdqX1ZiQ1puMnlaSmp3cDUtam91dGF5Q250V2lrcTY2R0ZiYWZrV0w4M2JCRndfWENzRXN0d3pGTjMwcHNTUDFidEUxTnZBbG1fb0F5N1loaUFEaUo3cjZ5UQ?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4bzdqX1ZiQ1puMnlaSmp3cDUtam91dGF5Q250V2lrcTY2R0ZiYWZrV0w4M2JCRndfWENzRXN0d3pGTjMwcHNTUDFidEUxTnZBbG1fb0F5N1loaUFEaUo3cjZ5UQ?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>5/9(일)</description></item>
+<item><title>「【画像】ジミー大西の大規模原画展『ホームタウン』が京都で開催中ーー「キャンバスからはみ出せ」岡本太郎の言葉を胸に描いた巨大絵画も」の画像4/9 | SPICE - エンタメ特化型情報メディア スパイス</title><link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GTVkwNVVtWE0yT1R2TEZjeEhJMXJabDVlTVdvUm83M2dLT196VS01QVZTWkc1SWpLNGpQanEteDE4V1J4UExWX1d2UUlZTkhGWUhQS3JYaGRaTmhrNTlDelZ1SQ?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GTVkwNVVtWE0yT1R2TEZjeEhJMXJabDVlTVdvUm83M2dLT196VS01QVZTWkc1SWpLNGpQanEteDE4V1J4UExWX1d2UUlZTkhGWUhQS3JYaGRaTmhrNTlDelZ1SQ?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>4/9(금)</description></item>
+<item><title>「【画像】ジミー大西の大規模原画展『ホームタウン』が京都で開催中ーー「キャンバスからはみ出せ」岡本太郎の言葉を胸に描いた巨大絵画も」の画像2/9 | SPICE - エンタメ特化型情報メディア スパイス</title><link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE03b1lmMWdlOFhWS2l3c0RSVDYwdFJMcFFwbm02MXZka1d4LXBqWS01alBOajJmdnU3RDJTa203OXNhMHBLWk1ONDd3bnVxYUxycXJZaWh0NlJmeGpuUGtqWjR6TQ?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiY0FVX3lxTE03b1lmMWdlOFhWS2l3c0RSVDYwdFJMcFFwbm02MXZka1d4LXBqWS01alBOajJmdnU3RDJTa203OXNhMHBLWk1ONDd3bnVxYUxycXJZaWh0NlJmeGpuUGtqWjR6TQ?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>2/9(화)</description></item>
+<item><title>「【画像】ジミー大西の大規模原画展『ホームタウン』が京都で開催中ーー「キャンバスからはみ出せ」岡本太郎の言葉を胸に描いた巨大絵画も」の画像1/9 | SPICE - エンタメ特化型情報メディア スパイス</title><link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFBubzMxZEVMTW5ublRnM3VaTHZ5SUwwX3NISUlNNTVua1FSdjZDbVprcjdEYnRvUm1HSkU2S2V4RGd2QlNJWnh0dERLZWtXdDBkZm53VkRzTDItREVuYnhEZDJSUQ?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMiY0FVX3lxTFBubzMxZEVMTW5ublRnM3VaTHZ5SUwwX3NISUlNNTVua1FSdjZDbVprcjdEYnRvUm1HSkU2S2V4RGd2QlNJWnh0dERLZWtXdDBkZm53VkRzTDItREVuYnhEZDJSUQ?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>1/9(토)</description></item>
+<item><title>『しゅごキャラ！』20周年記念原画展が大阪で開催決定！2027年2月10日からあべのハルカス近鉄本店にて</title><link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNklsUXF6YUJQdmJ3X0ZhcTlzM3pjcnh5ZEdmdDR0VlVzMGNob0o0ajREV3VnQmVZZ1FQeEEzWVhZdnlGUW1FTGJ3a1UtYXZCOG9PZHF3X3dHMzB3cGVLZ1VTbmM0RVNLQ3VCVVM5bV9iLVhOQmc?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE5tNklsUXF6YUJQdmJ3X0ZhcTlzM3pjcnh5ZEdmdDR0VlVzMGNob0o0ajREV3VnQmVZZ1FQeEEzWVhZdnlGUW1FTGJ3a1UtYXZCOG9PZHF3X3dHMzB3cGVLZ1VTbmM0RVNLQ3VCVVM5bV9iLVhOQmc?oc=5</guid><category>전시</category><pubDate>Tue, 29 Dec 2026 09:08:15 +0900</pubDate><description>2/10(수)
+장소: あべのハルカス</description></item>
 <item><title>高山みなみ＆山口勝平が劇場版「名探偵コナン」5作を選出！「天国へのカウントダウン」などTOHOシネマズで期間限定上映♪</title><link>https://animeanime.jp/article/2026/12/28/106025.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106025.html</guid><category>콜라보</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>4/16(금)
 다카야마 미나미 &amp; 야마구치 카츠히라가 극장판 「명탐정 코난」5작을 선출! 「천국에의 카운트다운」등 TOHO 시네마즈로 기간 한정 상영♪
 劇場版『名探偵コナン』の30周年記念作品となる『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。このたび本作と、同じく2027年に30周年を迎えるTOHOシネマズとのコラボ企画として「名探偵コナン×TOHOシネマズ30周年記念 スペシャル・セレ</description></item>
-<item><title>「頭文字D」ハチロクはいいクルマだから…乗るだけじゃなくて“着る”！ パーカー3種が登場、藤原とうふ店デザインも</title><link>https://animeanime.jp/article/2026/12/28/106024.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106024.html</guid><category>콜라보</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>「이니셜 D」하치로크는 좋은 자동차이기 때문에… 타는 것 뿐만이 아니라 “입는다”! 파커 3종이 등장, 후지와라 토후후점 디자인도
-マンガ『頭文字D』とアパレルブランド「ARTIMATION（アーティメーション）」のコラボレーションによるパーカーが登場。主人公・藤原拓海の愛車「AE86（ハチロク）」を主役にしたデザインの全3型が、ノリモノ雑貨ブランド「CAMSHOP.JP（キャムショップ）」のオンラインショッ</description></item>
 <item><title>「ちいかわ」こんがり日焼けした姿がハワイ限定ぬいぐるみに♪ パジャマ姿の総柄生地も登場！</title><link>https://animeanime.jp/article/2026/12/28/106022.html</link><guid isPermaLink="false">https://animeanime.jp/article/2026/12/28/106022.html</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/1(금)
 “치이카와” 황갈색 태닝한 모습이 하와이 한정 봉제인형에♪ 파자마 차림의 총무늬 원단도 등장!
 『ちいかわ』より、ハワイ限定の「日焼けちいかわ ぬいぐるみ」と、アニメのシーチング生地が登場。ぬいぐるみは2027年1月1日より一部のハワイABCストアにて、生地は12月22日より全国の手芸店にて順次発売中だ。</description></item>
-<item><title>劇場版「名探偵コナン」×TOHOシネマズ30周年記念セレクション上映決定　高山みなみ、山口勝平らがセレクト</title><link>https://anime.eiga.com/news/128235/</link><guid isPermaLink="false">https://anime.eiga.com/news/128235/</guid><category>콜라보</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>극장판 「명탐정 코난」×TOHO 시네마즈 30주년 기념 셀렉션 상영 결정 다카야마 미나미, 야마구치 카츠히라가 셀렉트
-劇場版「名探偵コナン」とTOHOシネマズがそろって2027年に30周年を迎えることを記念して、コラボ企画「名探偵コナン×TOHOシネマズ30周年記念 スペシャル・セレクション上映」が始動した。あ...</description></item>
-<item><title>READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【2回目】</title><link>https://anime.eiga.com/event/174960/</link><guid isPermaLink="false">https://anime.eiga.com/event/174960/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/19(토) 18:30
-장소: 新国立劇場 中劇場
-판매·추첨 시작: 11/6(금) 19:00
-READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【2회째】
-声優イベント</description></item>
-<item><title>READING HIGH noir 「アスクレピオスの夢」シリーズ第二弾 『THANATOS～タナトス～』【3回目】</title><link>https://anime.eiga.com/event/174961/</link><guid isPermaLink="false">https://anime.eiga.com/event/174961/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/20(일) 13:00
-장소: 新国立劇場 中劇場
-판매·추첨 시작: 11/6(금) 19:00
-READING HIGH noir 「아스클레피오스의 꿈」시리즈 제2탄 「THANATOS～타나토스～」【3회째】
-声優イベント</description></item>
 <item><title>『ユーリ!!! on ICE』テーマカフェが1月8日より銀座で開催！ ヴィクトルのかつ丼やマッカチンのポテサラが味わえる</title><link>https://dengekionline.com/article/202612/98796</link><guid isPermaLink="false">https://dengekionline.com/article/202612/98796</guid><category>기타</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/8(금)
 장소: 銀座周辺
 『유리!!! on ICE』 테마 카페가 1월 8일부터 긴자에서 개최! 빅토르의 가다랭이 덮밥과 마카틴의 감자를 맛볼 수 있습니다.</description></item>
@@ -72,9 +193,6 @@ XBOX Japan公式アカウントは、「XBOX Series X25 限定エディション
 마감: 1/5(화)
 iPhone이나 Mac이 이득! 애플의 '초매매' 2027년 1월 2일부터 개최
 Appleは、お正月向けの限定オファー「Appleの初売り」を2027年1月2日より開催する。期間は2027年1月5日まで。</description></item>
-<item><title>ホロじゃん「ゆくホロうつホロ 2027」12月29日より開催!</title><link>https://collabo-cafe.com/events/collabo/holojong-yukuholo-utsuholo-2027-newyear/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/holojong-yukuholo-utsuholo-2027-newyear/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/29(화)
-호로 짱 "유쿠 호로 우츠 호로 2027"12 월 29 일부터 개최!
-ホロライブプロダクション公式のオンライン麻雀ゲーム『ホロライブ麻雀 -ホロじゃん-』で、2026年12月29日(火)より期間限定イベント「ゆくホロうつホロ 2027」が開催されます。お正月限定衣装をまとったホロライブタレ…</description></item>
 <item><title>ミセス「Harmony2」オフィシャルグッズ 全ラインナップ公開!</title><link>https://collabo-cafe.com/events/collabo/mrs-green-apple-harmony2-official-goods-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/mrs-green-apple-harmony2-official-goods-2027/</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>2/20(토)
 장소: Kアリーナ横浜
 미세스 「Harmony2」오피셜 상품 전 라인업 공개!
@@ -104,98 +222,4 @@ TVアニメ「転生した大聖女は、聖女であることをひた隠す」
 마감: 2/7(일)
 주술회전 사멸회부 오사라이 페어 2 in 애니메이트 1월 16일 개최!
 TVアニメ「呪術廻戦」第3期「死滅回游」の「おさらいフェア Part2 in アニメイト」が、2027年1月16日から2月7日まで全国のアニメイト・アニメイト通販にて開催決定!期間中は「呪術廻戦」関連商品の購入・予約で虎杖悠仁・伏黒恵ら全7種のイラストカードが1枚プレゼントされ、</description></item>
-<item><title>わたゆり 10周年記念 POP UP SHOP in 溝口 1月15日より開催!</title><link>https://collabo-cafe.com/events/collabo/watayuri-10th-anniv-popup-marui-family-mizonokuchi-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/watayuri-10th-anniv-popup-marui-family-mizonokuchi-2027/</guid><category>팝업</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/15(금)
-마감: 1/24(일)
-와타유리 10주년 기념 POP UP SHOP in 미조구치 1월 15일부터 개최!
-「私の百合はお仕事です！」の連載10周年を記念した「10周年記念POP UP SHOP」が、1月15日から1月24日までマルイファミリー溝口 4F 溝ノ口テラスにて開催決定!未幡先生が本イベントのために新たに描き下ろしたイラストを使用した新作グッズが多数販売されるほか、さまざまな</description></item>
-<item><title>仮面ライダーマイス 新春グッズ 1.1より仮面ライダーストアで発売!</title><link>https://collabo-cafe.com/events/collabo/kamen-rider-myth-new-year-goods-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/kamen-rider-myth-new-year-goods-2027/</guid><category>팝업</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/27(일)
-판매·추첨 시작: 1/1(금)
-가면 라이더 마이스 신춘 상품 1.1부터 가면 라이더 스토어에서 발매!
-「仮面ライダーストア」から、2027年のお正月に合わせた『仮面ライダーマイス』の新春オリジナルグッズが登場します。発売日は2027年1月1日(金)。公式X(@KamenRiderStore)が2026年12月27日に発表…</description></item>
-<item><title>バーチャルアーティスト・OИE 初ワンマンライブ一般チケット発売開始　OИE × 後藤真希、新曲コラボも決定</title><link>https://panora.tokyo/archives/169277</link><guid isPermaLink="false">https://panora.tokyo/archives/169277</guid><category>공연</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/9(토)
-마감: 1/8(금) 23:59
-가상 아티스트 · OIE 첫 원맨 라이브 일반 티켓 발매 개시 OIE × 고토 마키, 신곡 콜라보레이션도 결정
-1st PLACE株式会社 バーチャルアーティスト・OИE（オネ）が、2027年1月9日（土）にヒューリックホール東京にて開催する初のワンマンライブ「OИE 1st LIVE 111 -BLOSSOM-」の一般チケット販 The post バーチャルアーティスト・OИE 初ワンマ</description></item>
-<item><title>にじさんじから「Card Supply MODE+」グッズが登場　1/1 12時より販売開始</title><link>https://panora.tokyo/archives/169256</link><guid isPermaLink="false">https://panora.tokyo/archives/169256</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/1(금) 12:00
-판매·추첨 시작: 1/1(금) 12:00
-니지산지로부터 「Card Supply MODE+」 상품이 등장 　1/1 12시부터 판매 개시
-ANYCOLOR株式会社 2027年1月1日(金・祝)12時から「Card Supply MODE+」グッズの販売を開始！ VTuberグループ「にじさんじ」から「Card Supply MODE+」グッズの販売が決定！ The post にじさんじから「Card Supply </description></item>
-<item><title>にじさんじから「LizeLulu Naisho-Log」グッズが登場　1/1 12時より販売開始</title><link>https://panora.tokyo/archives/169240</link><guid isPermaLink="false">https://panora.tokyo/archives/169240</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>1/1(금) 12:00
-판매·추첨 시작: 1/1(금) 12:00
-니지산지로부터 「LizeLulu Naisho-Log」 상품이 등장 　1/1 12시부터 판매 개시
-ANYCOLOR株式会社 2027年1月1日(金・祝)12時から「LizeLulu Naisho-Log」グッズの販売を開始！ VTuberグループ「にじさんじ」所属のリゼ・ヘルエスタ、鈴原るるによる、ないしょのパジャマ The post にじさんじから「LizeLulu Nai</description></item>
-<item><title>「ホロライブ麻雀 -ホロじゃん-」期間限定イベント「ゆくホロうつホロ 2027」12/29より開催　限定衣装の響咲リオナ、水宮枢らが登場</title><link>https://panora.tokyo/archives/169230</link><guid isPermaLink="false">https://panora.tokyo/archives/169230</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/29(화)
-「홀로라이브 마작 -호로쨩-」기간 한정 이벤트 「유쿠호로 우츠호로 2027」
-カバー株式会社 カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭、以下「カバー」）と、株式会社Aiming（本社：東京都渋谷区、代表取締役社長：椎葉忠志、以下「Aiming」）の協業新作ゲーム『ホロライブ麻雀 The post 「ホロライブ麻雀 -ホロじゃん-」期間限定</description></item>
-<item><title>国書刊行会、海外文学の福袋を発表　魔術や哲学、音楽などをテーマにした全5種の書籍セット</title><link>https://kai-you.net/article/97571</link><guid isPermaLink="false">https://kai-you.net/article/97571</guid><category>기타</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>마감: 1/6(수)
-국서 간행회, 해외 문학의 복주머니를 발표 마술이나 철학, 음악 등을 테마로 한 전 5종의 서적 세트
-出版社・国書刊行会が、2027年の新春福袋の販売を公式オンラインショップで開始した。「再び夢を見るための書」「灼熱への誘い」「オカルトことはじめ」など、テーマごとに既刊書を詰め合わせた全5種類を用意。価格は1万円、2万円、3万円の3段階（すべて税込）。それぞれ5〜10セット限定で</description></item>
-<item><title>「コミックマーケット109」にホロじゃんブース初出展決定！</title><link>https://hololivepro.com/news/20261228-01-325/</link><guid isPermaLink="false">https://hololivepro.com/news/20261228-01-325/</guid><category>동인</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>12/29(화)
-장소: 東京ビッグサイト
-「코믹 마켓 109」에 호로짱 부스 첫 출전 결정!
-いつも『ホロライブ麻雀 -ホロじゃん-』をお楽しみいただき、誠にありがとうございます。 2026年12月29日（火） ～ 31日（木）に東京ビッグサイトで開催される「コミックマーケット109」に、『ホロライブ麻雀 -ホロじゃん-』が初出展い […]</description></item>
-<item><title>にじさんじから「Card Supply MODE+」グッズが登場！2027年1月1日(金・祝)12時より販売開始！</title><link>https://www.nijisanji.jp/news/iekcgacewq</link><guid isPermaLink="false">https://www.nijisanji.jp/news/iekcgacewq</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>판매·추첨 시작: 1/1(금) 12:00
-니지산지로부터 「Card Supply MODE+」 상품이 등장! 2027년 1월 1일(금·축) 12시부터 판매 개시!</description></item>
-<item><title>にじさんじから「LizeLulu Naisho-Log」グッズが登場！2027年1月1日(金・祝)12時より販売開始！</title><link>https://www.nijisanji.jp/news/o-5l-6frwsf</link><guid isPermaLink="false">https://www.nijisanji.jp/news/o-5l-6frwsf</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 20:06:15 +0900</pubDate><description>판매·추첨 시작: 1/1(금) 12:00
-니지산지로부터 「LizeLulu Naisho-Log」 상품이 등장! 2027년 1월 1일(금·축) 12시부터 판매 개시!</description></item>
-<item><title>しまむら・アベイルで「サンリオキャラクターズ」グッズが1月1日発売！ハローキティたちの「いちごアート」が可愛いバッグ類はじめ、豊富なデザイン</title><link>https://www.inside-games.jp/article/2026/12/28/193432.html</link><guid isPermaLink="false">https://www.inside-games.jp/article/2026/12/28/193432.html</guid><category>굿즈</category><pubDate>Mon, 28 Dec 2026 09:50:55 +0900</pubDate><description>1/1(금)
-판매·추첨 시작: 1/1(금)
-시마무라・아베일로 「산리오 캐릭터즈」 상품이 1월 1일 발매! 헬로 키티들의 「딸기 아트」가 귀여운 가방류 시작, 풍부한 디자인
-アベイル店舗にて、「サンリオキャラクターズ」のグッズが2027年1月1日より発売！1月4日12時よりオンラインストアでも取り扱われます。</description></item>
-<item><title>名探偵コナン × TOHOシネマズ 30周年記念セレクション上映 1月29日より開催!</title><link>https://collabo-cafe.com/events/collabo/conan-toho-cinemas-30th-special-selection-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/conan-toho-cinemas-30th-special-selection-2027/</guid><category>기타</category><pubDate>Mon, 28 Dec 2026 09:50:55 +0900</pubDate><description>1/29(금)
-마감: 3/4(목)
-명탐정 코난 × TOHO 시네마즈 30주년 기념 셀렉션 상영 1월 29일부터 개최!
-劇場版『名探偵コナン』とTOHOシネマズがともに30周年。2027年1月29日(金)から3月4日(木)まで、歴代劇場版5作品を週替わりで上映する「スペシャル・セレクション上映」が全国70館で開催されます。</description></item>
-<item><title>にじたうん 11ちょうめ 1月1日よりにじストアで販売開始!</title><link>https://collabo-cafe.com/events/collabo/nijitown-11choume-nuigurumi-mascot-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/nijitown-11choume-nuigurumi-mascot-2027/</guid><category>팝업</category><pubDate>Mon, 28 Dec 2026 09:50:55 +0900</pubDate><description>1/1(금) 12:00
-판매·추첨 시작: 1/1(금)
-니지타 응 11 쵸메 1 월 1 일부터 니지 스토어에서 판매 개시!
-【この記事で分かること】にじさんじのオリジナル企画「にじたうん」の最新弾、『にじたうん 11ちょうめ』のぬいぐるみマスコットが、2027年1月1日(金・祝)12:00よりにじさんじオフィシャルストア(にじストア)で販売さ…</description></item>
-<item><title>TVアニメ「ダイヤのA」大感謝祭2027 4月25日東京ガーデンシアターで開催!</title><link>https://collabo-cafe.com/events/collabo/diaace-daikanshasai-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/diaace-daikanshasai-2027/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 09:50:55 +0900</pubDate><description>4/25(일)
-장소: 東京ガーデンシアター
-판매·추첨 시작: 2/4(목) 19:00
-TV 애니메이션 「다이아의 A」대 추수 감사절 2027 4 월 25 일 도쿄 가든 극장에서 개최!
-TVアニメ『ダイヤのA』公式が2026年12月27日、スペシャルイベント「TVアニメ『ダイヤのA』大感謝祭2027」の開催を発表しました。 開催日は2027年4月25日(日)、会場は東京ガーデンシアター(東京都江東区有明…</description></item>
-<item><title>勝利の女神:NIKKE × 狭山スキー場 3月5日よりコラボ開催!</title><link>https://collabo-cafe.com/events/collabo/nikke-sayama-ski-resort-collabo-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/nikke-sayama-ski-resort-collabo-2027/</guid><category>콜라보</category><pubDate>Mon, 28 Dec 2026 09:50:55 +0900</pubDate><description>3/5(금)
-마감: 3/28(일)
-승리의 여신: 니케 × 사야마 스키장 3월 5일부터 콜라보레이션 개최!
-スマホゲーム『勝利の女神：NIKKE』と埼玉・所沢の屋内型スキー場「狭山スキー場」のコラボ「OPERATION：SNOWFALL」が、2027年3月5日(金)から3月28日(日)まで開催決定。描き下ろしコラボグッズやコラボフード＆ドリンク、コラボルーム・ミニゲームが登場する。</description></item>
-<item><title>『グラブル』13周年イベントは“救克の四騎士”。2027年2月26日より開催</title><link>https://dengekionline.com/article/202612/98740</link><guid isPermaLink="false">https://dengekionline.com/article/202612/98740</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>2/26(금)</description></item>
-<item><title>『アナザーエデン』オルレイア（CV：和氣あず未）のES「フレイヤ」登場＆ナギが星導覚醒！合計101回出逢えるキャンペーンも1月1日から開催</title><link>https://www.inside-games.jp/article/2026/12/27/193428.html</link><guid isPermaLink="false">https://www.inside-games.jp/article/2026/12/27/193428.html</guid><category>캠페인</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/1(금)
-新コンテンツ「廻生 連なる刃と追憶の果し合い」の追加や、最大1万円分のQUOカードが当たる「お年玉チャレンジ」も実施されます。</description></item>
-<item><title>ウマ娘 × ひらかたパーク 2027年1月16日よりコラボ開催!</title><link>https://collabo-cafe.com/events/collabo/umamusume-hirakatapark-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/umamusume-hirakatapark-2027/</guid><category>콜라보</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/16(토) ~ 3/28(일)
-『ウマ娘 プリティーダービー』とひらかたパークのコラボイベントが2027年1月16日(土)〜3月28日(日)に開催。オリジナルグッズやコラボスイーツ・ドリンク、ボイスガイド、園内放送を展開します。</description></item>
-<item><title>カラフルピーチ 初の日本武道館イベント 2027年3月6日開催決定!</title><link>https://collabo-cafe.com/events/collabo/colorful-peach-pitchipitchi-budokan-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/colorful-peach-pitchipitchi-budokan-2027/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>3/6(토)
-장소: 日本武道館
-판매·추첨 시작: 12/27(일) 17:30
-カラフルピーチがパーソナリティを務める『オールナイトニッポンPODCAST カラフルピーチのぴっちぴち!!』初の公開収録イベントが、2027年3月6日(土)に日本武道館で開催決定。全席指定7,900円(税込)で、FC先行(抽選)は12月27日17:30から受付開始です。</description></item>
-<item><title>『桃源暗鬼』バレンタインフェア in アニメイト 1月23日より開催!</title><link>https://collabo-cafe.com/events/collabo/tougen-anki-valentine-fair-animate-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/tougen-anki-valentine-fair-animate-2027/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/23(토)
-마감: 2/14(일)
-TVアニメ『桃源暗鬼』の「バレンタインフェア in アニメイト」が、1月23日から2月14日まで全国のアニメイト・アニメイト通販にて開催決定!期間中は関連商品の購入・予約で「メッセージカード風ミニカード(全8種)」が1枚プレゼントされるほか、ムービックからバレンタインをテーマにし</description></item>
-<item><title>ガンダムSEED FREEDOM ZERO アニメイトフェア 1月14日開催!</title><link>https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-release-fair-animate-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/gundam-seed-freedom-zero-release-fair-animate-2027/</guid><category>행사</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/14(목)
-마감: 2/14(일)
-「『機動戦士ガンダムSEED FREEDOM ZERO』劇場公開記念フェアinアニメイト」が、1月14日から2月14日まで全国のアニメイト・アニメイト通販にて開催決定!「機動戦士ガンダムSEEDシリーズ」関連商品の購入・予約で描き下ろしイラストを使用したクリアカード(全8種)がプ</description></item>
-<item><title>佐々木と宮野 10周年記念展 in 3都市 1月29日より順次開催!</title><link>https://collabo-cafe.com/events/collabo/sasamiya-10th-anniversary-exhibition-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/sasamiya-10th-anniversary-exhibition-2027/</guid><category>전시</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/29(금)
-春園ショウ先生による人気漫画「佐々木と宮野」のシリーズ10周年記念展が、東京 / 大阪 / 福岡のマルイで開催が決定。2027年1月29日の有楽町マルイを皮切りに、「平野と鍵浦」を含む名シーン原稿やカラーイラストが3都市を順次巡回!</description></item>
-<item><title>自主制作アニメ映画『砂塵ノ中デ』劇場公開決定　未完の卒業制作をほぼ一人でつくり直す</title><link>https://kai-you.net/article/97570</link><guid isPermaLink="false">https://kai-you.net/article/97570</guid><category>기타</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>1/22(금)
-映像作家・三縁エイトさんが監督をつとめる自主制作アニメーション映画『砂塵ノ中デ』が、2027年1月22日（金）から東京・下北沢トリウッドで2週間限定公開される。『砂塵ノ中デ』は、1998年生まれの三縁エイトさんが、学生時代の卒業制作をもとに、ほぼ一人で映像を制作した約20分の短編</description></item>
-<item><title>『ウマ娘 シンデレラグレイ』原画展、大阪での追加開催が決定！2027年3月13日から大丸梅田店で</title><link>https://news.google.com/rss/articles/CBMie0FVX3lxTE1PMkx4SG43NVBEcXVnTU5jdDZKcW5IaXNqZ0d6OVdrSHVXOWVjTzQxQVRlNThqZ0pOVEpvQ2RwTjg2LTdYcnR2R2o1blliUG05Wl9RVTY5UG52Mzk2X080dUZBM1BCMmtZUG1LZXV6R0FBTXgwcGpQaG82cw?oc=5</link><guid isPermaLink="false">https://news.google.com/rss/articles/CBMie0FVX3lxTE1PMkx4SG43NVBEcXVnTU5jdDZKcW5IaXNqZ0d6OVdrSHVXOWVjTzQxQVRlNThqZ0pOVEpvQ2RwTjg2LTdYcnR2R2o1blliUG05Wl9RVTY5UG52Mzk2X080dUZBM1BCMmtZUG1LZXV6R0FBTXgwcGpQaG82cw?oc=5</guid><category>전시</category><pubDate>Mon, 28 Dec 2026 04:33:02 +0900</pubDate><description>3/13(토)
-장소: 梅田周辺</description></item>
-<item><title>『ダイヤのA』最終回後初の単独イベント“大感謝祭2027”開催決定</title><link>https://dengekionline.com/article/202612/98720</link><guid isPermaLink="false">https://dengekionline.com/article/202612/98720</guid><category>행사</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>판매·추첨 시작: 2/4(목) 19:00</description></item>
-<item><title>『フリーレン』×『ぷにぷに』コラボ第2弾には晴れ着姿のフリーレンたちが！ ログインで“迷宮ミミック＆フリーレン”もらえる【1月1日開催】</title><link>https://dengekionline.com/article/202612/98678</link><guid isPermaLink="false">https://dengekionline.com/article/202612/98678</guid><category>콜라보</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>1/1(금)</description></item>
-<item><title>『ONE PIECE トレクル』超スゴい“麦わらの一味”など新登場！ 最大100連無料超スゴフェスなどのキャンペーンも開催</title><link>https://dengekionline.com/article/202612/98591</link><guid isPermaLink="false">https://dengekionline.com/article/202612/98591</guid><category>공연</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>판매·추첨 시작: 1/13(수)</description></item>
-<item><title>VRChatの「バーチャルピューロ」で12/31に年越しイベント　新年の幕開けにサンリオキャラクターの花火</title><link>https://panora.tokyo/archives/169175</link><guid isPermaLink="false">https://panora.tokyo/archives/169175</guid><category>행사</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>12/31(목)
-サンリオは12月26日、VRChat上のテーマパーク「Virtual Sanrio Puroland」（バーチャルピューロ）で、年越しイベント「Virtual Sanrio Puroland Happy New Year The post VRChatの「バーチャルピューロ」で1</description></item>
-<item><title>【C109】ぶいすぽっ！関連イラストレーターのコミケサークル／頒布物一覧まとめ</title><link>https://kai-you.net/article/97550</link><guid isPermaLink="false">https://kai-you.net/article/97550</guid><category>동인</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>장소: 東京ビッグサイト
-마감: 12/29(화)
-2026年の締めくくりを飾る同人誌即売会「コミックマーケット109」（C109）が、12月29日（火）から31日（木）までの3日間、東京ビッグサイトで開催される。今回は8年ぶりに日程が3日間に延び、さらなる盛り上がりにも注目が集まっている。そんな会場で、VTuberグループもまた</description></item>
-<item><title>【C109】ホロライブ関連イラストレーターのサークル／コミケ頒布物一覧まとめ</title><link>https://kai-you.net/article/97534</link><guid isPermaLink="false">https://kai-you.net/article/97534</guid><category>동인</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>장소: 東京ビッグサイト
-마감: 12/29(화)
-年末恒例の同人誌即売会「コミックマーケット109」(C109)が、12月29日（火）から31日（木）までの3日間、東京ビッグサイトで開催される。3日間にわたり開催されるのは8年ぶりだ。参加者の層が広がり続けるコミケにおいて、VTuberも年々存在感が高まっているジャンルの一つ。企</description></item>
-<item><title>【C109】にじさんじ関連イラストレーターのコミケサークル／頒布物一覧まとめ</title><link>https://kai-you.net/article/97500</link><guid isPermaLink="false">https://kai-you.net/article/97500</guid><category>동인</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>장소: 東京ビッグサイト
-마감: 12/29(화)
-12月29日（火）から31日（木）までの3日間にわたって、東京ビッグサイトの東・西・南展示棟他で開催される同人誌即売会「コミックマーケット109」（C109）。同人誌や同人グッズが並ぶ年末の祭典で、いまやVTuberは常連ジャンルの一つ。VTuberのキャラクターデザインを手がけ</description></item>
-<item><title>にじさんじから「にじたうん 11ちょうめ」グッズが登場！2027年1月1日(金・祝)12時より販売開始！</title><link>https://www.nijisanji.jp/news/cl102gea0</link><guid isPermaLink="false">https://www.nijisanji.jp/news/cl102gea0</guid><category>굿즈</category><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><description>판매·추첨 시작: 1/1(금) 12:00</description></item>
-<item><title>ウマ娘シングレ × 笠松町 コラボ第3弾 2027年2月11日より開催!</title><link>https://collabo-cafe.com/events/collabo/umamusume-cinderellagray-kasamatsu-town-collabo3-2027/</link><guid isPermaLink="false">https://collabo-cafe.com/events/collabo/umamusume-cinderellagray-kasamatsu-town-collabo3-2027/</guid><category>콜라보</category><pubDate>Sun, 27 Dec 2026 09:30:23 +0900</pubDate><description>2/11(목)
-우마무스메우마무스메 × 가사마쓰초 콜라보레이션 제3탄 2027년 2월 11일부터 개최!
-アニメ『ウマ娘 シンデレラグレイ』と岐阜県笠松町のコラボ第3弾が2027年2月11日(木・祝)より開催。コラボキービジュアル「ようこそ、カサマツへ」が解禁され、町内対象店舗では全14種のコラボトレーディングカード配布が実施されます。</description></item>
 </channel></rss>
