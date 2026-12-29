@@ -1,6 +1,6 @@
 {
  "v": 6,
- "updated": "2026-12-29T09:13:38.722595+09:00",
+ "updated": "2026-12-29T19:45:17.201345+09:00",
  "gallery": "comic_new6",
  "series": [
   {
@@ -1200,7 +1200,7 @@
    ],
    "rec": 251,
    "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767984543d877af6d26b1221b19042ad4fed7baa2538474b6068b12cec15e450f34d1022ba7f4058de22b396fe9d1fef4b5874703fc3d8dbfd",
-   "seenTo": 7713599,
+   "seenTo": 7718276,
    "coverNo": "comic_new6/7693804",
    "updatedAt": "2026-12-27T19:21"
   },
@@ -2489,16 +2489,21 @@
      "no": 7711593,
      "title": "번역) 나니와 금융도 256화",
      "date": "2026-12-29T02:41"
+    },
+    {
+     "no": 7716893,
+     "title": "번역) 나니와 금융도 257화",
+     "date": "2026-12-29T14:56"
     }
    ],
    "rec": 343,
-   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e76778454015df8ffae7f682c1a10959554f1f4b81b887af12fcac24dd74e7a113007a0040b4e8ab1e02529fb8f019ee05a0ac692305ac6c0b5",
+   "cover": "https://dccdn11.dcinside.co.kr/viewimage.php?no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e76778454015df8ffae7f682c1a10959554f1f5ecb69004ef9439e433ee9d317fed7e29b874036e3d5e8db85b5ba5fc10cedf35d87893a654d0",
    "name": "나니와 금융도",
    "title": "나니와 금융도",
    "author": "",
-   "seenTo": 7713599,
-   "coverNo": "comic_new6/7711593",
-   "updatedAt": "2026-12-29T02:41"
+   "seenTo": 7718276,
+   "coverNo": "comic_new6/7716893",
+   "updatedAt": "2026-12-29T14:56"
   },
   {
    "id": "닌자슬레이어|",
@@ -6407,7 +6412,7 @@
      ]
     }
    ],
-   "updatedAt": "2026-12-29T09:14",
+   "updatedAt": "2026-12-29T19:46",
    "links": {
     "https://m.dcinside.com/mini/yukiyogo/1": {
      "u": "https://m.dcinside.com/mini/yukiyogo/1",
@@ -8330,7 +8335,8 @@
   7693804,
   7697733,
   7702387,
-  7711593
+  7711593,
+  7716893
  ],
  "bad": [
   "comic_new6/6742384",
